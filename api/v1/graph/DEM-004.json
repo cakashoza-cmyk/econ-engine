@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "DEM-004",
+"from_name": "Rural consumption growth",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,780 @@
+title: Starting economic relationship networks
+version: '1.0'
+updated: '2026-12-06'
+note: Five starting networks. All edges have validation_status=pending. sensitivity_coefficient is always
+  null in this file; no coefficients are invented.
+networks:
+- energy_commodity
+- monetary_credit
+- currency_trade
+- demand_capacity
+- liquidity_wc
+edges:
+- edge_id: E-ENE001-ENE010
+  source_variable_id: ENE-001
+  dest_variable_id: ENE-010
+  direction: positive
+  mechanism: Crude is the main feedstock for petrol and diesel. A rise in Brent typically raises the official
+    Indian retail fuel prices with a lag, subject to official pricing and tax decisions.
+  strength: high
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 30
+  lag_label: days to about one month
+  geography: India / international as on the variables
+  conditions:
+  - Pass-through is not automatic; official taxes and pricing policy can delay or mute the move.
+  classification: root
+  network: energy_commodity
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: Standard petroleum-product cost chain; official prices are set in India and also reflect
+    tax and pricing policy. No coefficient is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-ENE002-ENE010
+  source_variable_id: ENE-002
+  dest_variable_id: ENE-010
+  direction: positive
+  mechanism: The Indian Basket is the official India-relevant crude cost benchmark and is the more direct
+    crude driver of Indian product prices than Brent.
+  strength: high
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 30
+  lag_label: days to about one month
+  geography: India / international as on the variables
+  conditions:
+  - Same policy-mute condition as the Brent-to-product link.
+  classification: root
+  network: energy_commodity
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: PPAC publishes both the Indian Basket and RSP series. No coefficient is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-ENE001-COM008
+  source_variable_id: ENE-001
+  dest_variable_id: COM-008
+  direction: positive
+  mechanism: Crude oil is the start of the petrochemical chain (naphtha and other feedstocks) that feeds
+    industrial chemical prices.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 90
+  lag_label: about 1-3 months
+  geography: India / international as on the variables
+  conditions:
+  - Transmission runs through intermediates (including PTA and MEG) that have no official India Rs/kg
+    series in this register.
+  classification: root
+  network: energy_commodity
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: Standard energy-to-petrochemicals chain. Intermediate India PTA/MEG Rs/kg series are
+    not officially available; the edge is therefore not a measured pass-through.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-ENE001-COM006
+  source_variable_id: ENE-001
+  dest_variable_id: COM-006
+  direction: positive
+  mechanism: Crude moves polyester intermediates (PTA, MEG) and, with a lag, polyester filament yarn prices.
+    The official India yarn measure is a WPI index, not a Rs/kg list.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 90
+  lag_label: about 1-3 months
+  geography: India / international as on the variables
+  conditions:
+  - PTA and MEG have no official India Rs/kg series; this path is incomplete as official evidence.
+  classification: root
+  network: energy_commodity
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: Industry cost chain used in the MMF pilot design; PTA and MEG official Rs/kg series
+    are Unknown. No coefficient is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-COM008-COM006
+  source_variable_id: COM-008
+  dest_variable_id: COM-006
+  direction: positive
+  mechanism: Petrochemical and polymer intermediate costs feed polyester yarn costs.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 7
+  time_lag_max_days: 60
+  lag_label: weeks to about two months
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: energy_commodity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Same polyester chain. COM-008 is itself a broad proxy basket in this register.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-ENE005-ENE004
+  source_variable_id: ENE-005
+  dest_variable_id: ENE-004
+  direction: positive
+  mechanism: International seaborne thermal coal is a reference for Indian import-parity coal costs and
+    can influence the domestic coal price index when imports bind.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 14
+  time_lag_max_days: 90
+  lag_label: weeks to a quarter
+  geography: India / international as on the variables
+  conditions:
+  - Relationship is weaker when domestic administered or contract prices dominate.
+  classification: intermediate
+  network: energy_commodity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Import-parity argument; conditional on India being on the margin of imports. No coefficient
+    is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-ENE004-ENE006
+  source_variable_id: ENE-004
+  dest_variable_id: ENE-006
+  direction: positive
+  mechanism: Thermal coal is a major input to Indian thermal electricity. Fuel-cost adjustments (including
+    FPPAS under official electricity rules) transmit coal-cost changes into power prices with a lag.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 120
+  lag_label: about one to four months
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: energy_commodity
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: Electricity (Amendment) Rules 2022 provide for automatic fuel-cost adjustments; the
+    mapped ENE-006 series is a WPI proxy, not a tariff.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-ENE003-ENE006
+  source_variable_id: ENE-003
+  dest_variable_id: ENE-006
+  direction: conditional
+  mechanism: Gas-fired generation and some industrial captive power transmit LNG or domestic gas prices
+    into electricity costs, where gas is in the mix.
+  strength: low
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 120
+  lag_label: about one to four months
+  geography: India / international as on the variables
+  conditions:
+  - Applies where gas is a material fuel in the relevant power or industrial mix. Asia LNG is not the
+    PPAC domestic price.
+  classification: intermediate
+  network: energy_commodity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Conditional on the gas share of generation and on whether the mapped gas series is
+    the relevant contract price.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP001-CAP002
+  source_variable_id: CAP-001
+  dest_variable_id: CAP-002
+  direction: positive
+  mechanism: A change in the policy repo rate is transmitted, with a lag, into banks' weighted average
+    lending rates on rupee loans.
+  strength: high
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 14
+  time_lag_max_days: 180
+  lag_label: weeks to about two quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: root
+  network: monetary_credit
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: Standard monetary-transmission description used by central banks; the WALR series
+    itself is official but not ingested in Sprint 1. No coefficient is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-FIN001-CAP001
+  source_variable_id: FIN-001
+  dest_variable_id: CAP-001
+  direction: positive
+  mechanism: Headline CPI inflation is a statutory input to India's inflation-targeting framework and
+    therefore a driver of repo-rate decisions, with a lag of policy meetings and subject to the MPC's
+    judgement.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: one to several policy meetings
+  geography: India / international as on the variables
+  conditions:
+  - The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy
+    reaction.
+  classification: root
+  network: monetary_credit
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: RBI inflation-targeting mandate. The link is not mechanical. No coefficient is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP002-CAP003
+  source_variable_id: CAP-002
+  dest_variable_id: CAP-003
+  direction: negative
+  mechanism: Higher lending rates raise the cost of MSME borrowing and can slow MSME credit growth, with
+    a lag.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 90
+  time_lag_max_days: 270
+  lag_label: about one to three quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: monetary_credit
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard credit-demand channel. Other supply and guarantee-scheme conditions also
+    bind.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP002-CAP004
+  source_variable_id: CAP-002
+  dest_variable_id: CAP-004
+  direction: negative
+  mechanism: Higher lending rates raise the cost of industrial borrowing and can slow industrial credit
+    growth, with a lag.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 90
+  time_lag_max_days: 270
+  lag_label: about one to three quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: monetary_credit
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard credit-demand channel.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP002-FIN007
+  source_variable_id: CAP-002
+  dest_variable_id: FIN-007
+  direction: negative
+  mechanism: Higher lending rates can slow aggregate bank credit growth. FIN-007 has broader coverage
+    than CAP-003 or CAP-004.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 90
+  time_lag_max_days: 270
+  lag_label: about one to three quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: monetary_credit
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard credit-demand channel at the system level.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP002-DEM009
+  source_variable_id: CAP-002
+  dest_variable_id: DEM-009
+  direction: negative
+  mechanism: Higher lending rates raise the cost of personal loans and can slow retail credit growth.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 90
+  time_lag_max_days: 270
+  lag_label: about one to three quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: monetary_credit
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard household-credit channel.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP002-DEM001
+  source_variable_id: CAP-002
+  dest_variable_id: DEM-001
+  direction: negative
+  mechanism: Higher borrowing costs can weigh on interest-sensitive private consumption, with a lag.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 90
+  time_lag_max_days: 365
+  lag_label: about one to four quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: outcome
+  network: monetary_credit
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard consumption channel. Many other drivers of PFCE exist.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP002-DEM002
+  source_variable_id: CAP-002
+  dest_variable_id: DEM-002
+  direction: negative
+  mechanism: Higher borrowing costs can weigh on gross fixed capital formation, with a lag.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 90
+  time_lag_max_days: 365
+  lag_label: about one to four quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: outcome
+  network: monetary_credit
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard investment channel. Public capex and internal funds also matter.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-TRA001-TRA002
+  source_variable_id: TRA-001
+  dest_variable_id: TRA-002
+  direction: conditional
+  mechanism: A change in USD/INR is one component of the RBI real effective exchange rate, which also
+    depends on other bilateral rates and relative inflation.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 60
+  lag_label: same month to about two months
+  geography: India / international as on the variables
+  conditions:
+  - REER can move differently from USD/INR when other currencies or relative inflation dominate.
+  classification: root
+  network: currency_trade
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: REER definition. The link is not one-for-one.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-TRA001-TRA003
+  source_variable_id: TRA-001
+  dest_variable_id: TRA-003
+  direction: conditional
+  mechanism: A weaker rupee can raise rupee export realisations and, in some products, export competitiveness.
+    Merchandise exports are often published in US dollars, so the measured USD value need not rise.
+  strength: low
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to six months
+  geography: India / international as on the variables
+  conditions:
+  - Direction on a USD export series is conditional on volume versus price and on invoicing.
+  classification: intermediate
+  network: currency_trade
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard trade-elasticity argument; sign on a USD official series is conditional.
+    No coefficient is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-TRA001-TRA004
+  source_variable_id: TRA-001
+  dest_variable_id: TRA-004
+  direction: conditional
+  mechanism: A weaker rupee raises the rupee cost of dollar-invoiced imports and can reduce import volumes.
+    The official merchandise-import series is typically in US dollars, so the measured USD value is not
+    a rupee cost.
+  strength: low
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to six months
+  geography: India / international as on the variables
+  conditions:
+  - Do not treat a USD import series as the rupee cost of imports.
+  classification: intermediate
+  network: currency_trade
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard import-price channel; sign on a USD official series is conditional.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-TRA003-TRA005
+  source_variable_id: TRA-003
+  dest_variable_id: TRA-005
+  direction: negative
+  mechanism: The merchandise trade deficit is imports minus exports at the same official vintage. Higher
+    exports reduce the deficit, other things equal.
+  strength: high
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 0
+  lag_label: same period (definitional)
+  geography: India / international as on the variables
+  conditions: []
+  classification: outcome
+  network: currency_trade
+  evidence_class: model
+  confidence: high
+  validation_status: pending
+  source_reference: Definitional identity, once both official legs exist at the same vintage.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-TRA004-TRA005
+  source_variable_id: TRA-004
+  dest_variable_id: TRA-005
+  direction: positive
+  mechanism: The merchandise trade deficit is imports minus exports at the same official vintage. Higher
+    imports increase the deficit, other things equal.
+  strength: high
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 0
+  lag_label: same period (definitional)
+  geography: India / international as on the variables
+  conditions: []
+  classification: outcome
+  network: currency_trade
+  evidence_class: model
+  confidence: high
+  validation_status: pending
+  source_reference: Definitional identity, once both official legs exist at the same vintage.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-DEM001-DEM005
+  source_variable_id: DEM-001
+  dest_variable_id: DEM-005
+  direction: positive
+  mechanism: Stronger private consumption supports manufacturing orders, with a lag and only for consumption-facing
+    industry.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to six months
+  geography: India / international as on the variables
+  conditions: []
+  classification: root
+  network: demand_capacity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Demand-to-orders channel. DEM-005 is a manufacturing survey, not a census.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-DEM005-IND003
+  source_variable_id: DEM-005
+  dest_variable_id: IND-003
+  direction: positive
+  mechanism: Rising new orders, if sustained, tend to raise capacity utilisation in the same official
+    OBICUS survey family.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 180
+  lag_label: same quarter to about two quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: demand_capacity
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: Both series come from RBI OBICUS. Still an inference about timing, not a measured
+    elasticity.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-IND003-IND001
+  source_variable_id: IND-003
+  dest_variable_id: IND-001
+  direction: positive
+  mechanism: Higher capacity utilisation is typically associated with higher industrial production, other
+    things equal.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 90
+  lag_label: same quarter to about one quarter
+  geography: India / international as on the variables
+  conditions: []
+  classification: outcome
+  network: demand_capacity
+  evidence_class: inference
+  confidence: medium
+  validation_status: pending
+  source_reference: Utilisation and IIP are different official compilers (RBI survey vs MoSPI). No coefficient
+    is estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-DEM001-IND010
+  source_variable_id: DEM-001
+  dest_variable_id: IND-010
+  direction: negative
+  mechanism: A rise in demand tends to draw down the inventory-to-sales ratio; a demand slowdown tends
+    to raise it, if production adjusts slowly.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to two quarters
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: demand_capacity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard inventory cycle. IND-010 is a survey ratio.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-DEM005-IND010
+  source_variable_id: DEM-005
+  dest_variable_id: IND-010
+  direction: negative
+  mechanism: Stronger new orders tend to be associated with a lower inventory-to-sales ratio in the same
+    OBICUS family, other things equal.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 90
+  lag_label: same quarter to about one quarter
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: demand_capacity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Same official survey family; still unvalidated as a stable relationship.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-IND003-IND006
+  source_variable_id: IND-003
+  dest_variable_id: IND-006
+  direction: conditional
+  mechanism: High utilisation can eventually prompt actual industrial capex, with a long lag and only
+    above a firm-specific threshold. The reverse need not hold in a downturn.
+  strength: low
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 180
+  time_lag_max_days: 1095
+  lag_label: about two to twelve quarters
+  geography: India / international as on the variables
+  conditions:
+  - Long lag; depends on demand outlook, finance and policy. IND-006 is proxy-only in this register.
+  classification: outcome
+  network: demand_capacity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard accelerator idea. IND-006 has no direct official series (proxy only). OBICUS
+    asks about a threshold utilisation for expansion.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-DEM002-IND006
+  source_variable_id: DEM-002
+  dest_variable_id: IND-006
+  direction: positive
+  mechanism: Economy-wide GFCF and industrial capex are related official and proxy concepts; a rise in
+    GFCF is often associated with higher industrial investment, but GFCF also includes dwellings and public
+    capital.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 0
+  time_lag_max_days: 90
+  lag_label: same quarter to about one quarter
+  geography: India / international as on the variables
+  conditions: []
+  classification: intermediate
+  network: demand_capacity
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Overlapping official/proxy constructs; not an identity.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-IND010-FIN010
+  source_variable_id: IND-010
+  dest_variable_id: FIN-010
+  direction: positive
+  mechanism: Inventory accumulation and a rising inventory-to-sales ratio can coincide with receivable
+    pressure and slower customer payments. FIN-010 has no official series; the destination is unobserved
+    in this register.
+  strength: low
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to two quarters
+  geography: India / international as on the variables
+  conditions:
+  - FIN-010 has no official series; this edge cannot be validated against an official destination until
+    one exists.
+  classification: intermediate
+  network: liquidity_wc
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Working-capital chain in the PRD. Destination series is Unknown. No coefficient is
+    estimated.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-FIN010-FIN008
+  source_variable_id: FIN-010
+  dest_variable_id: FIN-008
+  direction: negative
+  mechanism: Payment delays tighten cash and can weaken interest coverage. Both variables lack official
+    timely aggregates in this register.
+  strength: low
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to two quarters
+  geography: India / international as on the variables
+  conditions:
+  - Neither end has an official timely series; the edge is recorded for the network and remains unvalidated.
+  classification: outcome
+  network: liquidity_wc
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Working-capital chain in the PRD. Both ends are Unknown as official series.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-CAP002-FIN008
+  source_variable_id: CAP-002
+  dest_variable_id: FIN-008
+  direction: negative
+  mechanism: Higher lending rates raise interest expense and, other things equal, can lower interest coverage.
+  strength: medium
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to two quarters
+  geography: India / international as on the variables
+  conditions:
+  - FIN-008 has no official timely series.
+  classification: outcome
+  network: liquidity_wc
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Standard coverage-ratio arithmetic, if official coverage existed. FIN-008 is Unknown
+    as an official aggregate.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+- edge_id: E-FIN010-CAP003
+  source_variable_id: FIN-010
+  dest_variable_id: CAP-003
+  direction: conditional
+  mechanism: Payment delays can raise working-capital borrowing need among MSMEs and show up in MSME credit,
+    or they can lead to tighter lending if risk rises. The sign is therefore conditional.
+  strength: low
+  sensitivity_coefficient: null
+  coefficient_method: null
+  time_lag_min_days: 30
+  time_lag_max_days: 180
+  lag_label: about one to two quarters
+  geography: India / international as on the variables
+  conditions:
+  - Sign is conditional; origin series is Unknown.
+  classification: intermediate
+  network: liquidity_wc
+  evidence_class: inference
+  confidence: low
+  validation_status: pending
+  source_reference: Working-capital borrowing channel in the PRD. Origin series is Unknown.
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null

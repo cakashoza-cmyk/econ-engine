@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TEC-004",
+"from_name": "Production yield",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

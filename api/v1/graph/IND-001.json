@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "IND-001",
+"from_name": "Index of Industrial Production",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

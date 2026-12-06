@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "GOV-008",
+"name": "Government infrastructure spending",
+"family": "GOV",
+"definition": "Union expenditure of named infrastructure ministries (Roads, Railways, Power, Jal Shakti, and any others listed on the series). Distinct from DEM-010 total Union capex.",
+"economic_meaning": "Public spending specifically on infrastructure, not all government capital expenditure.",
+"unit": "INR crore",
+"measurement_frequency": "monthly or annual",
+"geographic_applicability": "India (Union government)",
+"product_or_grade": "Named ministries on the series",
+"data_availability": "available_unverified",
+"data_reliability": "medium",
+"update_frequency": "monthly or annual",
+"transformation_method": "A documented ministry list; no undocumented residual.",
+"historical_coverage": "CGA ministry-wise accounts, if the cut can be documented. Not ingested in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"infra_spending\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"infra_spending"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

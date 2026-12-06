@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TRA-009",
+"from_name": "Trade restrictions and tariffs",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LAB-006",
+"name": "Industrial labour productivity",
+"family": "LAB",
+"definition": "A derived ratio of real GVA to employment, not a primary official series.",
+"economic_meaning": "Output per worker in industry, computed from official legs if both exist.",
+"unit": "derived ratio",
+"measurement_frequency": "annual or quarterly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "medium",
+"update_frequency": "annual or quarterly",
+"transformation_method": "Computed only from named official NAS and employment series.",
+"historical_coverage": "Depends on the official legs.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

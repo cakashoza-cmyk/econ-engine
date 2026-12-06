@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "IND-009",
+"from_name": "Machinery imports",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

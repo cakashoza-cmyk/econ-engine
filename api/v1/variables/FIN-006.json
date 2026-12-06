@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "FIN-006",
+"name": "Banking system deposit growth",
+"family": "FIN",
+"definition": "Year-on-year growth of aggregate deposits of all scheduled commercial banks, RBI Section 42.",
+"economic_meaning": "How fast bank deposits are growing.",
+"unit": "percent y/y",
+"measurement_frequency": "fortnightly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "fortnightly",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"deposit_growth\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"deposit_growth"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

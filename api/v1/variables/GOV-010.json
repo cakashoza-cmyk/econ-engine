@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "GOV-010",
+"name": "Government procurement orders",
+"family": "GOV",
+"definition": "Government procurement. GeM GMV, if used, is not the whole of government procurement and must be labelled as such.",
+"economic_meaning": "Official demand through government buying.",
+"unit": "INR crore, as on the series",
+"measurement_frequency": "monthly if GeM",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "low",
+"update_frequency": "monthly if GeM",
+"transformation_method": "Coverage limits must stay on the series.",
+"historical_coverage": "Unknown until a series is mapped.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

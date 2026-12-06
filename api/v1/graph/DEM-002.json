@@ -1,0 +1,39 @@
+{
+"example": false,
+"from_variable": "DEM-002",
+"from_name": "Gross fixed capital formation",
+"paths": [
+{
+"edges": [
+"E-DEM002-IND006"
+],
+"nodes": [
+"DEM-002",
+"IND-006"
+],
+"names": [
+"Gross fixed capital formation",
+"Actual industrial capital expenditure"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "0-90 days",
+"destination": "IND-006",
+"destination_name": "Actual industrial capital expenditure",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [],
+"overlap_group": "demand_capacity"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "medium",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,6478 @@
+{
+"example": false,
+"variable_id": "TRA-001",
+"as_of_publication": null,
+"note": "All stored vintages, latest revision per observation_date. Missing official publication dates are flagged publication_date_unknown; the pull date is stored as publication_date.",
+"points": [
+{
+"observation_date": "1973-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0041,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7538,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.5465,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.5462,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.4927,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.2719,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.351,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.5643,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7271,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.834,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.11,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.4377,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2444,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0567,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.8655,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7855,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.849,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.8345,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.9841,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.121,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0505,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0644,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0952,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.13,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.9717,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.75,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.8841,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.07,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.1914,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.4895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.7895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8648,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8945,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8994,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9827,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9471,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9389,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9648,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9918,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.0265,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.1109,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9233,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9755,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.0614,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.896,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9658,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8535,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9052,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8626,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8417,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8429,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8338,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8605,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.8163,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.7213,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.73,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.615,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.6405,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.5371,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.201,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.1094,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2078,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.465,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.5827,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.4041,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.1665,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0139,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0365,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.911,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0335,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.216,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2091,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.25,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2418,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2062,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2891,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.119,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.9067,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0113,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.1358,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2259,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.1926,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.0995,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.9882,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.9816,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.1519,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.07,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.8586,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.8424,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7664,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7824,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7495,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7323,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.7712,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.9314,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.9576,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2211,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2432,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.2918,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.4045,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.5564,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.9065,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.0605,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.1152,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.1348,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.135,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.1305,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.1525,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.2144,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.2935,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.3923,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.2965,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.4668,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.5633,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.5741,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.6495,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.7005,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.7968,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.6926,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.7938,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.9184,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.9652,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.9824,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.9895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.0491,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.0875,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.1874,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.2005,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.229,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.3784,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.4895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.7152,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.7437,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.7145,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.82,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.0168,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.0638,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.3714,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.5561,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.8584,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.0268,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.0784,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.2925,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.6119,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.9217,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.8614,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.4005,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.5005,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.4405,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.0314,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.8977,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.1255,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.0332,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.1011,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.1524,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.2433,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.37,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.289,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.3932,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.4657,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.5986,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.5077,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.5667,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.6757,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.8486,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.0761,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.1486,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.0295,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.0621,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.9236,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.8145,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.666,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.8368,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.0126,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.0852,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.9933,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.0429,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.9721,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.9345,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.0395,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.065,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.9791,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.1576,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.3157,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13.7859,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 14.0795,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 14.217,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 14.4895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 14.72,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 14.966,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 15.019,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 15.0925,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 15.2405,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 15.4674,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 15.718,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.1018,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.4195,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.416,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.6091,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.745,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.819,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.9248,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.932,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.9633,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.9895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 17.1164,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 17.2943,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 17.3245,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 17.421,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 17.4119,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 17.3465,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 17.8595,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.0736,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.0975,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.1272,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.339,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.86,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 19.2429,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 19.9064,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 20.5186,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 21.062,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.6127,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "1991-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.8457,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.8335,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.7973,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.8021,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.818,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.8629,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 25.9921,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.3777,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.8962,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.5415,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.5186,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.5639,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.4635,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.4757,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.4767,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.4737,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 28.9786,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.0432,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 30.0421,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.9391,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.6095,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.6125,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.6682,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.6,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.6123,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.5776,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.505,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.4335,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.44,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.44,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.4489,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.4147,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3914,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3754,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3845,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3764,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3727,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3723,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3726,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.394,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3894,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3736,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3795,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.5865,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.4073,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.4179,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.4037,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.3853,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 31.5923,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 33.3098,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 34.6564,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 34.71,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 34.9663,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8117,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 36.5945,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 34.4852,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 34.3195,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.025,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.0995,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.6673,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.87,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8036,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8392,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8815,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.9037,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8905,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8848,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8281,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8248,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.8202,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.7474,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 36.0085,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 36.4756,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 36.302,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 37.2889,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.4,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.391,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.0079,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.5686,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.7029,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 40.4687,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3668,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.6118,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.8429,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.579,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3943,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.4284,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.5909,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.5453,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.5316,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.5161,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.7968,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.859,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.2127,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.3567,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5032,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5981,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5528,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.458,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5239,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.654,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.6383,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.6847,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.0759,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.7605,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.8405,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.7687,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.968,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.4252,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.8214,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.7845,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.6138,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.5616,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.6532,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.7886,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.9473,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.0424,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.1781,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.1665,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.7511,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.0514,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.043,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.9345,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.3533,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.7168,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.7667,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.9386,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.0168,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.984,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.7877,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.615,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.4625,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.3882,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.2853,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.1495,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.9571,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.7474,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.6767,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.3909,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.11,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.6995,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.22,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.9557,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.8467,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.4036,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.5544,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.5741,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.456,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.2726,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.9693,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.8918,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.1755,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.5027,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.0557,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.322,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.0548,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.7355,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.0325,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.847,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.615,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5758,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5861,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.6419,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.4095,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.5245,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.434,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.55,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.8462,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.7575,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.6315,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.5633,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.201,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.23,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.3378,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.8245,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.1959,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.8886,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.3675,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.4461,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.0105,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.3552,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.7257,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.4835,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.2062,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.0195,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 43.7936,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.0176,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 40.5686,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 40.5905,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 40.2738,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 40.6791,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 40.1735,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.3661,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.3267,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.375,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.2676,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.6735,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 40.1452,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 39.9668,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.0019,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.7633,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.7027,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.9057,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.53,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.6155,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2008-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.8517,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.5132,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.6995,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.2484,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 51.1291,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.9655,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.51,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.6736,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.3624,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.2426,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 48.2924,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.6524,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.5305,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.5273,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.8944,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.2732,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.4509,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.444,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.769,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.4983,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.7617,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 46.4605,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.8729,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.354,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.9315,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.1,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.375,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.3795,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.9143,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.301,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.9024,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.8109,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44.396,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 45.3135,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 47.6905,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.202,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 50.6785,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 52.3824,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 51.0015,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.1812,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 50.3635,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 51.69,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.3314,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 55.9424,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 55.4248,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 55.4935,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.35,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 53.0995,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.7845,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.647,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.229,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 53.8079,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.4229,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.3236,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 54.9845,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 58.3835,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2013-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.7609,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.8109,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2013-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 63.648,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 61.6059,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.5179,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 61.811,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.1057,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.1642,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.9476,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.3464,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.2843,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.7367,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.0956,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.8738,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.8976,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 61.3668,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 61.6828,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.7071,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.13,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 61.9905,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.4805,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.6414,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 63.715,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 63.7809,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 63.6045,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.0971,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.1667,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.0262,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.1,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.5023,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.3332,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 68.2395,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.8909,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.4219,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.8895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.2655,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.158,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.9035,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.7138,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.7415,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.6395,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.8052,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 68.0474,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.9726,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8009,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.536,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.4195,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.4482,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.424,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 63.9683,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.4775,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.0357,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8435,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.2445,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 63.6452,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.43,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.0455,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.6729,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.51,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.79,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 68.6867,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 69.6317,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 72.2779,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.5609,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.738,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 70.8331,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 70.71,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.1739,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 69.4895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 69.4068,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 69.7827,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 69.388,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 68.7391,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.1891,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.311,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.0086,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.4942,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.1567,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.279,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.5295,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.5482,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2020-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 76.1682,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 75.6575,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 75.7077,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.9286,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.5657,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.5233,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.5648,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.2311,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.6195,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.1106,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 72.8053,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 72.8196,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.5186,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.2065,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.5782,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.539,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.1155,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 73.6357,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.92,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.477,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 75.3948,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.4075,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 74.9695,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 76.1896,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 76.1719,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 77.2933,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 78.09,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 79.5915,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 79.5065,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 80.2538,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.2915,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.6805,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.4738,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.741,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.5995,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.2665,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.9685,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.2977,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.2252,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.1565,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.8122,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.07,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.2162,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.266,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.254,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.1119,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.9485,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.0214,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.3968,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.3873,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.46,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.5895,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.8855,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.791,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 84.005,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 84.3326,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 84.9686,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 86.2652,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.0637,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 86.5214,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.5768,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.2462,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.8765,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 86.1714,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5695,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.3214,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.3691,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.8444,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.035,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.9025,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.7458,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.8182,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 93.4805,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.5335,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 94.96,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.8573,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.4443,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.5124,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.5167,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 93.9027,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+]
+}

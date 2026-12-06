@@ -1,0 +1,8138 @@
+{
+"example": false,
+"variable": {
+"variable_id": "COM-010",
+"name": "Fertiliser prices",
+"family": "COM",
+"definition": "World prices of urea and DAP (World Bank Pink Sheet), as separate series. India MRP is administered and is a different construct; it must not be mixed into these series.",
+"economic_meaning": "International fertiliser prices, relevant for import cost and subsidy gaps, not the same as the farm-gate MRP.",
+"unit": "USD per tonne",
+"measurement_frequency": "monthly",
+"geographic_applicability": "international",
+"product_or_grade": "Urea and DAP, separate series",
+"data_availability": "available_verified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "None. Urea and DAP are not averaged unless a documented, labelled basket series is added later.",
+"historical_coverage": "Pink Sheet history, stored at ingest.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"fertiliser\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"fertiliser"
+],
+"series": [
+{
+"source_series_id": "WB-PINK-DAP",
+"variable_id": "COM-010",
+"source_id": "WB-PINK",
+"series_identifier": "DAP",
+"series_name": "World Bank Pink Sheet: DAP",
+"unit_native": "USD per tonne",
+"frequency": "monthly",
+"geography": "international",
+"product_or_grade": "DAP",
+"is_primary": 0,
+"is_proxy": 0,
+"transformation_to_canonical": "None; second official series under COM-010",
+"ingest_adapter": "pink_sheet",
+"ingest_key": "DAP",
+"start_date": null,
+"end_date": null,
+"status": "active",
+"last_updated_at": "2026-12-06 09:14",
+"n": 719,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 779.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+},
+{
+"source_series_id": "WB-PINK-UREA",
+"variable_id": "COM-010",
+"source_id": "WB-PINK",
+"series_identifier": "Urea",
+"series_name": "World Bank Pink Sheet: Urea",
+"unit_native": "USD per tonne",
+"frequency": "monthly",
+"geography": "international",
+"product_or_grade": "Urea",
+"is_primary": 1,
+"is_proxy": 0,
+"transformation_to_canonical": "None; not averaged with DAP",
+"ingest_adapter": "pink_sheet",
+"ingest_key": "Urea",
+"start_date": null,
+"end_date": null,
+"status": "active",
+"last_updated_at": "2026-12-06 09:14",
+"n": 803,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 414.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+}
+],
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 414.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"history": [
+{
+"observation_date": "1960-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1960-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1961-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1962-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1963-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 42.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1964-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 60.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1965-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1966-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 59.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1967-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 49.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1968-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 35.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1969-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 26.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1970-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 18.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1971-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1972-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 29.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1973-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "1974-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1974-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 285.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1975-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1976-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 100.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 100.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 109.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 123.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 129.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 131.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 137.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1977-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 134.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 133.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 134.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 134.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 134.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 142.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 142.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 134.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 140.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1978-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 141.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 143.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 143.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 131.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 135.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 141.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 148.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 155.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 163.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 167.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 170.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1979-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 176.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 187.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 187.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 187.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 196.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 207.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 207.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 207.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1980-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 207.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 207.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 242.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 242.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 135.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 215.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 215.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 180.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 136.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1981-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 136.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 125.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 125.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 127.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 127.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1982-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 124.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 124.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 109.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 101.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 109.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 110.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 110.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1983-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 118.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 141.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 127.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 147.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 155.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 162.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 165.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 165.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 172.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 166.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1984-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 166.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 168.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 127.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 109.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 97.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 80.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1985-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 77.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 77.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 72.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 72.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 72.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 71.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1986-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 68.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 70.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 77.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1987-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 97.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 97.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 110.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 110.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 110.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 72.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 86.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 98.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 104.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 136.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 144.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 147.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 151.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 151.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 145.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 143.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 138.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 135.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 134.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 131.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 103.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 102.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 102.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 86.2,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 81.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 82.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 98.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 103.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 103.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 103.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 159.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 177.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 191.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 159.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 169.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 172.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 184.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 187.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 181.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 172.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 172.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 174.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 173.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 148.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 135.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 108.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 102.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 86.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 77.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 84.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 100.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 86.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 75.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 70.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 75.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 64.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 63.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 62.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 67.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 65.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 66.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 77.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 83.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 91.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 121.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 133.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 99.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 96.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 121.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 98.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 87.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 88.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 94.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 96.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 96.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 101.2,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 104.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 99.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 90.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 84.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 85.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 94.2,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 93.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 92.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 99.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 132.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 138.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 118.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 128.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 133.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 142.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 141.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 146.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 150.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 153.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 159.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 134.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 130.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 128.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 135.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 158.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 185.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 196.2,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 218.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 242.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 224.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 185.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 184.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 185.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 217.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 242.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 256.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 217.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 221.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 208.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 210.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 215.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 235.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 213.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 202.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 213.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 243.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 229.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 210.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 210.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 215.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 209.2,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 227.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 251.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 265.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 299.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 318.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 291.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 293.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 291.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 269.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 260.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 323.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 366.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 401.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 376.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 328.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 371.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 462.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 633.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2008-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 642.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 733.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 785.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 744.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 575.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2008-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 287.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2008-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 240.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 273.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 281.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 268.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 245.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 236.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 239.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 243.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 251.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 234.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 243.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 266.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 297.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 278.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 253.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 234.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 226.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 259.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 308.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 332.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 365.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 380.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 378.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 297.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 278.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 253.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 234.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 478.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2011-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 483.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 475.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 508.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 493.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 481.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 423.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 368.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 375.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 393.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 494.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 513.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 456.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 307.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2012-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 382.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 384.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 349.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 383.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 375.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 380.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 415.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 395.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 365.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 358.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 329.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 312.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 310.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 301.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 296.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 330.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 353.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 327.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 260.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 265.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 288.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 311.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 317.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 317.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 317.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 308.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 295.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 260.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 265.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 288.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 283.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 274.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 279.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 250.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 264.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 191.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 201.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 196.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 198.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 142.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 181.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 186.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 187.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 187.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 217.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 191.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 223.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 207.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 178.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 191.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 181.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 192.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 219.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 280.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 214.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 219.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 230.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 221.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 224.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 260.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 267.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 270.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 276.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 260.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 250.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 237.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 237.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 224.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 217.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 215.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 214.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 235.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 201.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 202.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 214.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 250.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 245.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 245.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 245.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 265.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 335.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 352.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 328.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 331.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 393.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 441.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 446.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 418.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 695.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2021-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 900.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2021-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 890.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 846.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 744.2,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 872.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 925.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 707.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2022-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 690.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 601.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 591.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 678.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 636.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 588.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 519.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 443.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 357.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 313.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 313.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 329.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 287.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 334.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 385.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 380.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 411.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 385.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 354.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 335.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 351.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 330.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 320.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 284.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 336.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 342.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 342.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 337.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 374.8,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 352.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 352.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 380.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 436.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 394.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 386.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 392.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 420.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 496.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 507.7,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 461.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 394.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 409.3,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 392.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 415.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 472.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 725.6,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2026-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 856.9,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 770.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 453.1,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2026-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 400.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 390.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 407.5,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 420.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 414.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+],
+"upstream": [],
+"downstream": [],
+"gaps": []
+}

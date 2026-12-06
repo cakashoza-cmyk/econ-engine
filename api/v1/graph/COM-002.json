@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "COM-002",
+"from_name": "Aluminium prices",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

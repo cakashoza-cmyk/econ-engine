@@ -1,0 +1,103 @@
+{
+"example": false,
+"from_variable": "IND-010",
+"from_name": "Inventory-to-sales ratio",
+"paths": [
+{
+"edges": [
+"E-IND010-FIN010"
+],
+"nodes": [
+"IND-010",
+"FIN-010"
+],
+"names": [
+"Inventory-to-sales ratio",
+"Corporate payment delays"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "FIN-010",
+"destination_name": "Corporate payment delays",
+"direction": "positive",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"FIN-010 has no official series; this edge cannot be validated against an official destination until one exists."
+],
+"overlap_group": "liquidity_wc"
+},
+{
+"edges": [
+"E-IND010-FIN010",
+"E-FIN010-CAP003"
+],
+"nodes": [
+"IND-010",
+"FIN-010",
+"CAP-003"
+],
+"names": [
+"Inventory-to-sales ratio",
+"Corporate payment delays",
+"MSME credit growth"
+],
+"directions": [
+"positive",
+"conditional"
+],
+"accumulated_lag_label": "60-360 days",
+"destination": "CAP-003",
+"destination_name": "MSME credit growth",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"FIN-010 has no official series; this edge cannot be validated against an official destination until one exists.",
+"Sign is conditional; origin series is Unknown."
+],
+"overlap_group": "liquidity_wc"
+},
+{
+"edges": [
+"E-IND010-FIN010",
+"E-FIN010-FIN008"
+],
+"nodes": [
+"IND-010",
+"FIN-010",
+"FIN-008"
+],
+"names": [
+"Inventory-to-sales ratio",
+"Corporate payment delays",
+"Corporate interest coverage"
+],
+"directions": [
+"positive",
+"negative"
+],
+"accumulated_lag_label": "60-360 days",
+"destination": "FIN-008",
+"destination_name": "Corporate interest coverage",
+"direction": "negative",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"FIN-010 has no official series; this edge cannot be validated against an official destination until one exists.",
+"Neither end has an official timely series; the edge is recorded for the network and remains unvalidated."
+],
+"overlap_group": "liquidity_wc"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "low",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

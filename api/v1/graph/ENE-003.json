@@ -1,0 +1,41 @@
+{
+"example": false,
+"from_variable": "ENE-003",
+"from_name": "Natural gas price",
+"paths": [
+{
+"edges": [
+"E-ENE003-ENE006"
+],
+"nodes": [
+"ENE-003",
+"ENE-006"
+],
+"names": [
+"Natural gas price",
+"Industrial electricity tariff"
+],
+"directions": [
+"conditional"
+],
+"accumulated_lag_label": "30-120 days",
+"destination": "ENE-006",
+"destination_name": "Industrial electricity tariff",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"Applies where gas is a material fuel in the relevant power or industrial mix. Asia LNG is not the PPAC domestic price."
+],
+"overlap_group": "energy_commodity"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "low",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

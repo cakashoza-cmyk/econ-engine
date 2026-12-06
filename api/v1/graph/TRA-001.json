@@ -1,0 +1,153 @@
+{
+"example": false,
+"from_variable": "TRA-001",
+"from_name": "USD/INR",
+"paths": [
+{
+"edges": [
+"E-TRA001-TRA002"
+],
+"nodes": [
+"TRA-001",
+"TRA-002"
+],
+"names": [
+"USD/INR",
+"Real effective exchange rate"
+],
+"directions": [
+"conditional"
+],
+"accumulated_lag_label": "0-60 days",
+"destination": "TRA-002",
+"destination_name": "Real effective exchange rate",
+"direction": "conditional",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"REER can move differently from USD/INR when other currencies or relative inflation dominate."
+],
+"overlap_group": "currency_trade"
+},
+{
+"edges": [
+"E-TRA001-TRA003"
+],
+"nodes": [
+"TRA-001",
+"TRA-003"
+],
+"names": [
+"USD/INR",
+"Merchandise exports"
+],
+"directions": [
+"conditional"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "TRA-003",
+"destination_name": "Merchandise exports",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"Direction on a USD export series is conditional on volume versus price and on invoicing."
+],
+"overlap_group": "currency_trade"
+},
+{
+"edges": [
+"E-TRA001-TRA003",
+"E-TRA003-TRA005"
+],
+"nodes": [
+"TRA-001",
+"TRA-003",
+"TRA-005"
+],
+"names": [
+"USD/INR",
+"Merchandise exports",
+"Trade deficit"
+],
+"directions": [
+"conditional",
+"negative"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "TRA-005",
+"destination_name": "Trade deficit",
+"direction": "negative",
+"qualitative_strength": "high",
+"evidence_class": "model",
+"conditions_applied": [
+"Direction on a USD export series is conditional on volume versus price and on invoicing."
+],
+"overlap_group": "currency_trade"
+},
+{
+"edges": [
+"E-TRA001-TRA004"
+],
+"nodes": [
+"TRA-001",
+"TRA-004"
+],
+"names": [
+"USD/INR",
+"Merchandise imports"
+],
+"directions": [
+"conditional"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "TRA-004",
+"destination_name": "Merchandise imports",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"Do not treat a USD import series as the rupee cost of imports."
+],
+"overlap_group": "currency_trade"
+},
+{
+"edges": [
+"E-TRA001-TRA004",
+"E-TRA004-TRA005"
+],
+"nodes": [
+"TRA-001",
+"TRA-004",
+"TRA-005"
+],
+"names": [
+"USD/INR",
+"Merchandise imports",
+"Trade deficit"
+],
+"directions": [
+"conditional",
+"positive"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "TRA-005",
+"destination_name": "Trade deficit",
+"direction": "positive",
+"qualitative_strength": "high",
+"evidence_class": "model",
+"conditions_applied": [
+"Do not treat a USD import series as the rupee cost of imports."
+],
+"overlap_group": "currency_trade"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "high",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

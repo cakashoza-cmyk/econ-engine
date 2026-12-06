@@ -1,0 +1,84 @@
+{
+"example": false,
+"variable": {
+"variable_id": "TRA-004",
+"name": "Merchandise imports",
+"family": "TRA",
+"definition": "India merchandise imports, Ministry of Commerce / DGCI&S (preferred), same family as TRA-003.",
+"economic_meaning": "The value of goods India buys from abroad.",
+"unit": "USD, as published",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "Merchandise goods",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"imports\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"imports"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-TRA001-TRA004",
+"source_variable_id": "TRA-001",
+"dest_variable_id": "TRA-004",
+"source_name": "USD/INR",
+"dest_name": "Merchandise imports",
+"direction": "conditional",
+"mechanism": "A weaker rupee raises the rupee cost of dollar-invoiced imports and can reduce import volumes. The official merchandise-import series is typically in US dollars, so the measured USD value is not a rupee cost.",
+"strength": "low",
+"sensitivity_coefficient": null,
+"lag_label": "about one to six months",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"Do not treat a USD import series as the rupee cost of imports."
+],
+"classification": "intermediate",
+"network": "currency_trade",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard import-price channel; sign on a USD official series is conditional."
+}
+],
+"downstream": [
+{
+"edge_id": "E-TRA004-TRA005",
+"source_variable_id": "TRA-004",
+"dest_variable_id": "TRA-005",
+"source_name": "Merchandise imports",
+"dest_name": "Trade deficit",
+"direction": "positive",
+"mechanism": "The merchandise trade deficit is imports minus exports at the same official vintage. Higher imports increase the deficit, other things equal.",
+"strength": "high",
+"sensitivity_coefficient": null,
+"lag_label": "same period (definitional)",
+"time_lag_min_days": 0,
+"time_lag_max_days": 0,
+"conditions": [],
+"classification": "outcome",
+"network": "currency_trade",
+"evidence_class": "model",
+"confidence": "high",
+"validation_status": "pending",
+"source_reference": "Definitional identity, once both official legs exist at the same vintage."
+}
+],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

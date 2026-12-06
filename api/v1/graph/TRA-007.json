@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TRA-007",
+"from_name": "Export dependency by industry",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

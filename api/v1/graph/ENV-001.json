@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENV-001",
+"from_name": "Rainfall deviation",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

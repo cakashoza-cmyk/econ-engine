@@ -1,0 +1,62 @@
+{
+"example": false,
+"variable": {
+"variable_id": "TRA-002",
+"name": "Real effective exchange rate",
+"family": "TRA",
+"definition": "RBI 40-currency real effective exchange rate, with the official base year stated. Not the same as TRA-001.",
+"economic_meaning": "The rupee's inflation-adjusted value against a basket of currencies.",
+"unit": "index",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India vs trading partners, official basket",
+"product_or_grade": "RBI 40-currency REER",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "RBI monthly REER; ingest not confirmed in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"reer\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"reer"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-TRA001-TRA002",
+"source_variable_id": "TRA-001",
+"dest_variable_id": "TRA-002",
+"source_name": "USD/INR",
+"dest_name": "Real effective exchange rate",
+"direction": "conditional",
+"mechanism": "A change in USD/INR is one component of the RBI real effective exchange rate, which also depends on other bilateral rates and relative inflation.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "same month to about two months",
+"time_lag_min_days": 0,
+"time_lag_max_days": 60,
+"conditions": [
+"REER can move differently from USD/INR when other currencies or relative inflation dominate."
+],
+"classification": "root",
+"network": "currency_trade",
+"evidence_class": "inference",
+"confidence": "medium",
+"validation_status": "pending",
+"source_reference": "REER definition. The link is not one-for-one."
+}
+],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

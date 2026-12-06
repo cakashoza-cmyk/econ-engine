@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LOG-010",
+"from_name": "Industrial infrastructure occupancy",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

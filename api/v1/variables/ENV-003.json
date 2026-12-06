@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENV-003",
+"name": "Groundwater levels",
+"family": "ENV",
+"definition": "Central Ground Water Board groundwater levels. Typically infrequent; not a monthly monitor unless the official release is monthly.",
+"economic_meaning": "The state of groundwater, a constraint in water-stressed industrial clusters.",
+"unit": "as published (metres below ground level, or official index)",
+"measurement_frequency": "seasonal / irregular",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "medium",
+"update_frequency": "seasonal / irregular",
+"transformation_method": "None. Do not treat it as monthly.",
+"historical_coverage": "CGWB; sparse; no ingest in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

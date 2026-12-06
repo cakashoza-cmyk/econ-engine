@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENV-008",
+"from_name": "Extreme weather disruption days",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

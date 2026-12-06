@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENV-002",
+"name": "Reservoir storage",
+"family": "ENV",
+"definition": "Central Water Commission weekly reservoir storage, as percent of live capacity or as published, all-India or basin as specified.",
+"economic_meaning": "Stored surface water, relevant for irrigation, hydropower and some industrial water.",
+"unit": "percent of live capacity, or BCM, as published",
+"measurement_frequency": "weekly",
+"geographic_applicability": "India, CWC monitored reservoirs",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "weekly",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "CWC weekly bulletins; no ingest in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"reservoirs\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"reservoirs"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

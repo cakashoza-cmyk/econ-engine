@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LOG-007",
+"from_name": "Logistics cost as percentage of GDP",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

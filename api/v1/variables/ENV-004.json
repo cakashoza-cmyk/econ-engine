@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENV-004",
+"name": "Water stress index",
+"family": "ENV",
+"definition": "A composite water-stress index. Occasional studies exist; no regular official series was identified.",
+"economic_meaning": "A composite view of water stress, if officially produced on a regular basis.",
+"unit": "Unknown as a regular official series",
+"measurement_frequency": "unknown",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "unknown",
+"data_reliability": "unvalidated",
+"update_frequency": "unknown",
+"transformation_method": "Not applicable as a regular official series.",
+"historical_coverage": "No regular official series identified.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"No reliable public official series has been identified for this variable.",
+"Current value is Unknown — not zero."
+]
+}

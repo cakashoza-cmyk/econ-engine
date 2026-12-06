@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TRA-006",
+"from_name": "Import dependency by commodity",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

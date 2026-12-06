@@ -1,0 +1,51 @@
+name: Refresh official data
+
+on:
+  schedule:
+    # 07:17 IST (01:47 UTC). Macro Core uses 06:47 IST; this slot is kept distinct.
+    - cron: "47 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - config/**
+      - scripts/**
+      - schema/**
+      - requirements.txt
+      - .github/workflows/refresh.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-official-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Ingest official sources and export static JSON
+        run: python3 scripts/build.py
+
+      - name: Commit artefacts if they changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A api/v1 data/econ.sqlite data/last_build.json data/raw
+          if git diff --staged --quiet; then
+            echo "No data or API changes to commit."
+          else
+            git commit -m "data: official ingest $(date -u +%Y-%m-%d)"
+            git push
+          fi

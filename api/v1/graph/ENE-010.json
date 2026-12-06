@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENE-010",
+"from_name": "Petroleum product prices",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

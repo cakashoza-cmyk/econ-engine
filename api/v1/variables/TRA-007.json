@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "TRA-007",
+"name": "Export dependency by industry",
+"family": "TRA",
+"definition": "Industry export share of output from the MoSPI Supply-Use Table. Annual, not monthly. This is a matrix by industry, not a single all-India number, so Sprint 1 does not invent a scalar observation.",
+"economic_meaning": "How exposed an industry is to export demand, at the official SUT vintage.",
+"unit": "share of industry output",
+"measurement_frequency": "annual",
+"geographic_applicability": "India, by industry",
+"product_or_grade": "",
+"data_availability": "available_verified",
+"data_reliability": "high",
+"update_frequency": "annual (when a new SUT is released)",
+"transformation_method": "SUT export share as published. No single headline observation is stored in Sprint 1; industry shares belong with industry mappings in a later sprint.",
+"historical_coverage": "MoSPI SUT 2023-24 is the current official table.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"export_dependency\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"export_dependency"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"The official source is verified, but this build stored no live observation (the fetcher failed or the source is not machine-readable).",
+"Current value is Unknown — not zero."
+]
+}

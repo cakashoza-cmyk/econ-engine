@@ -1,0 +1,221 @@
+{
+"example": false,
+"from_variable": "DEM-005",
+"from_name": "Manufacturing order growth",
+"paths": [
+{
+"edges": [
+"E-DEM005-IND003"
+],
+"nodes": [
+"DEM-005",
+"IND-003"
+],
+"names": [
+"Manufacturing order growth",
+"Manufacturing capacity utilisation"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "0-180 days",
+"destination": "IND-003",
+"destination_name": "Manufacturing capacity utilisation",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-DEM005-IND003",
+"E-IND003-IND001"
+],
+"nodes": [
+"DEM-005",
+"IND-003",
+"IND-001"
+],
+"names": [
+"Manufacturing order growth",
+"Manufacturing capacity utilisation",
+"Index of Industrial Production"
+],
+"directions": [
+"positive",
+"positive"
+],
+"accumulated_lag_label": "0-270 days",
+"destination": "IND-001",
+"destination_name": "Index of Industrial Production",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-DEM005-IND003",
+"E-IND003-IND006"
+],
+"nodes": [
+"DEM-005",
+"IND-003",
+"IND-006"
+],
+"names": [
+"Manufacturing order growth",
+"Manufacturing capacity utilisation",
+"Actual industrial capital expenditure"
+],
+"directions": [
+"positive",
+"conditional"
+],
+"accumulated_lag_label": "180-1275 days",
+"destination": "IND-006",
+"destination_name": "Actual industrial capital expenditure",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"Long lag; depends on demand outlook, finance and policy. IND-006 is proxy-only in this register."
+],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-DEM005-IND010"
+],
+"nodes": [
+"DEM-005",
+"IND-010"
+],
+"names": [
+"Manufacturing order growth",
+"Inventory-to-sales ratio"
+],
+"directions": [
+"negative"
+],
+"accumulated_lag_label": "0-90 days",
+"destination": "IND-010",
+"destination_name": "Inventory-to-sales ratio",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-DEM005-IND010",
+"E-IND010-FIN010"
+],
+"nodes": [
+"DEM-005",
+"IND-010",
+"FIN-010"
+],
+"names": [
+"Manufacturing order growth",
+"Inventory-to-sales ratio",
+"Corporate payment delays"
+],
+"directions": [
+"negative",
+"positive"
+],
+"accumulated_lag_label": "30-270 days",
+"destination": "FIN-010",
+"destination_name": "Corporate payment delays",
+"direction": "positive",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"FIN-010 has no official series; this edge cannot be validated against an official destination until one exists."
+],
+"overlap_group": "liquidity_wc"
+},
+{
+"edges": [
+"E-DEM005-IND010",
+"E-IND010-FIN010",
+"E-FIN010-CAP003"
+],
+"nodes": [
+"DEM-005",
+"IND-010",
+"FIN-010",
+"CAP-003"
+],
+"names": [
+"Manufacturing order growth",
+"Inventory-to-sales ratio",
+"Corporate payment delays",
+"MSME credit growth"
+],
+"directions": [
+"negative",
+"positive",
+"conditional"
+],
+"accumulated_lag_label": "60-450 days",
+"destination": "CAP-003",
+"destination_name": "MSME credit growth",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"FIN-010 has no official series; this edge cannot be validated against an official destination until one exists.",
+"Sign is conditional; origin series is Unknown."
+],
+"overlap_group": "liquidity_wc"
+},
+{
+"edges": [
+"E-DEM005-IND010",
+"E-IND010-FIN010",
+"E-FIN010-FIN008"
+],
+"nodes": [
+"DEM-005",
+"IND-010",
+"FIN-010",
+"FIN-008"
+],
+"names": [
+"Manufacturing order growth",
+"Inventory-to-sales ratio",
+"Corporate payment delays",
+"Corporate interest coverage"
+],
+"directions": [
+"negative",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "60-450 days",
+"destination": "FIN-008",
+"destination_name": "Corporate interest coverage",
+"direction": "negative",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"FIN-010 has no official series; this edge cannot be validated against an official destination until one exists.",
+"Neither end has an official timely series; the edge is recorded for the network and remains unvalidated."
+],
+"overlap_group": "liquidity_wc"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "medium",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

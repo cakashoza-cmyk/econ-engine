@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LAB-001",
+"from_name": "Average industrial wages",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

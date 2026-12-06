@@ -1,0 +1,81 @@
+{
+"example": false,
+"variable": {
+"variable_id": "IND-006",
+"name": "Actual industrial capital expenditure",
+"family": "IND",
+"definition": "Realised industrial capex. The closest official stand-in is NAS GFCF (machinery and equipment) or a corporate-sample survey, both labelled proxies.",
+"economic_meaning": "What industry actually spent on capacity, not what it announced.",
+"unit": "INR crore, as on the proxy series",
+"measurement_frequency": "quarterly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "medium",
+"update_frequency": "quarterly",
+"transformation_method": "If NAS GFCF is used, it is labelled a proxy for this construct.",
+"historical_coverage": "Depends on the official proxy.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-DEM002-IND006",
+"source_variable_id": "DEM-002",
+"dest_variable_id": "IND-006",
+"source_name": "Gross fixed capital formation",
+"dest_name": "Actual industrial capital expenditure",
+"direction": "positive",
+"mechanism": "Economy-wide GFCF and industrial capex are related official and proxy concepts; a rise in GFCF is often associated with higher industrial investment, but GFCF also includes dwellings and public capital.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "same quarter to about one quarter",
+"time_lag_min_days": 0,
+"time_lag_max_days": 90,
+"conditions": [],
+"classification": "intermediate",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Overlapping official/proxy constructs; not an identity."
+},
+{
+"edge_id": "E-IND003-IND006",
+"source_variable_id": "IND-003",
+"dest_variable_id": "IND-006",
+"source_name": "Manufacturing capacity utilisation",
+"dest_name": "Actual industrial capital expenditure",
+"direction": "conditional",
+"mechanism": "High utilisation can eventually prompt actual industrial capex, with a long lag and only above a firm-specific threshold. The reverse need not hold in a downturn.",
+"strength": "low",
+"sensitivity_coefficient": null,
+"lag_label": "about two to twelve quarters",
+"time_lag_min_days": 180,
+"time_lag_max_days": 1095,
+"conditions": [
+"Long lag; depends on demand outlook, finance and policy. IND-006 is proxy-only in this register."
+],
+"classification": "outcome",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard accelerator idea. IND-006 has no direct official series (proxy only). OBICUS asks about a threshold utilisation for expansion."
+}
+],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

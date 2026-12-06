@@ -1,0 +1,82 @@
+{
+"example": false,
+"variable": {
+"variable_id": "DEM-002",
+"name": "Gross fixed capital formation",
+"family": "DEM",
+"definition": "MoSPI National Accounts GFCF. Not the same as Union budget capex (DEM-010).",
+"economic_meaning": "Economy-wide investment in fixed assets.",
+"unit": "INR crore, or growth, as labelled",
+"measurement_frequency": "quarterly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "quarterly",
+"transformation_method": "None.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"gfcf\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"gfcf"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-CAP002-DEM002",
+"source_variable_id": "CAP-002",
+"dest_variable_id": "DEM-002",
+"source_name": "Weighted average lending rate",
+"dest_name": "Gross fixed capital formation",
+"direction": "negative",
+"mechanism": "Higher borrowing costs can weigh on gross fixed capital formation, with a lag.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to four quarters",
+"time_lag_min_days": 90,
+"time_lag_max_days": 365,
+"conditions": [],
+"classification": "outcome",
+"network": "monetary_credit",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard investment channel. Public capex and internal funds also matter."
+}
+],
+"downstream": [
+{
+"edge_id": "E-DEM002-IND006",
+"source_variable_id": "DEM-002",
+"dest_variable_id": "IND-006",
+"source_name": "Gross fixed capital formation",
+"dest_name": "Actual industrial capital expenditure",
+"direction": "positive",
+"mechanism": "Economy-wide GFCF and industrial capex are related official and proxy concepts; a rise in GFCF is often associated with higher industrial investment, but GFCF also includes dwellings and public capital.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "same quarter to about one quarter",
+"time_lag_min_days": 0,
+"time_lag_max_days": 90,
+"conditions": [],
+"classification": "intermediate",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Overlapping official/proxy constructs; not an identity."
+}
+],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

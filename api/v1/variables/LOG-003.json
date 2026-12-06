@@ -1,0 +1,4690 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LOG-003",
+"name": "Container freight index",
+"family": "LOG",
+"definition": "A named global container freight index is not India inland freight. A US BLS deep-sea freight PPI, if mapped, is a labelled foreign proxy.",
+"economic_meaning": "International ocean container or deep-sea freight cost pressure, not domestic trucking.",
+"unit": "index, as published",
+"measurement_frequency": "monthly",
+"geographic_applicability": "international (not India inland)",
+"product_or_grade": "Named index or PPI on the series",
+"data_availability": "proxy_only",
+"data_reliability": "medium",
+"update_frequency": "monthly",
+"transformation_method": "If FRED PCU483111483111 is mapped, it is labelled a US PPI proxy.",
+"historical_coverage": "Depends on the mapped proxy.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[\"container_freight\", \"freight\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"container_freight",
+"freight"
+],
+"series": [
+{
+"source_series_id": "FRED-PCU483111483111",
+"variable_id": "LOG-003",
+"source_id": "FRED",
+"series_identifier": "PCU483111483111",
+"series_name": "US BLS PPI deep-sea freight transportation, via FRED (labelled foreign proxy)",
+"unit_native": "index",
+"frequency": "monthly",
+"geography": "United States (not India inland)",
+"product_or_grade": "Deep-sea freight PPI",
+"is_primary": 1,
+"is_proxy": 1,
+"transformation_to_canonical": "None; labelled proxy",
+"ingest_adapter": "fred",
+"ingest_key": "PCU483111483111",
+"start_date": null,
+"end_date": null,
+"status": "active",
+"last_updated_at": "2026-12-06 09:14",
+"n": 461,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 572.968,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+}
+],
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 572.968,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"history": [
+{
+"observation_date": "1988-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 100.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 104.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 102.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 101.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 102.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1988-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 105.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1989-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 106.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 107.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1990-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 119.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 119.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 118.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 119.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 118.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 121.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 121.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 121.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1991-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 121.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 119.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 119.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1992-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1993-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1994-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 112.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1995-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1996-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 116.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 113.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 110.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1997-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 110.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 111.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 109.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 109.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 117.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 119.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 120.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 118.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1998-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 115.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 114.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 140.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 146.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 145.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 144.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 145.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 142.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 142.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "1999-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 141.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 141.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 141.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 143.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 145.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 160.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 161.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 162.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 164.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 165.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 164.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 158.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2000-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 159.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 162.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 164.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 162.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 158.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 171.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 170.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 183.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 182.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 184.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 182.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 172.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2001-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 171.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 170.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 170.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 169.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 167.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 176.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 185.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 188.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 188.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 198.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 202.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 204.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2002-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 205.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 207.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 201.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 201.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 199.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 223.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 223.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 223.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2003-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 223.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 220.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 220.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 222.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 223.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 224.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 224.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 226.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 227.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 229.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 229.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 230.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2004-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 230.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 230.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 230.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 229.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2005-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 235.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 234.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 235.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 232.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2006-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 227.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 228.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 228.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 227.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 226.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 233.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2007-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 231.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 234.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 234.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 237.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 241.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 256.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 267.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 281.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 284.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 279.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2008-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 258.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 234.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 225.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 225.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 226.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 208.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 209.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 210.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 212.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 215.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 217.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 219.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2009-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 221.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 227.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 229.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 229.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 236.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 244.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 254.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 254.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 254.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2010-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 253.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 256.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 265.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 267.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 265.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 254.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 239.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 244.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2011-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 239.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 239.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 242.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 251.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 253.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 253.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 248.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2012-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 250.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 250.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 244.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 248.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 248.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 248.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 247.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 257.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 264.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 264.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 261.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 261.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 260.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 259.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 267.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 268.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 269.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 269.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 258.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 257.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 242.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 240.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 236.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 238.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 237.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 237.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 239.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 237.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 240.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 240.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 249.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 252.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 254.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 258.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 256.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 259.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 262.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 264.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 264.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 264.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 263.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 272.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 270.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 275.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 275.4,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 275.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 278.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 286.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 294.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 300.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 300.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 301.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 304.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 304.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 307.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 306.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 308.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 309.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 310.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 309.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 313.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 304.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 305.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 302.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 316.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 320.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 320.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 304.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 302.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 286.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 287.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 287.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 288.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 288.8,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 288.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 284.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 281.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 284.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 286.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 294.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 299.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 309.5,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 322.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 336.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 340.299,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 334.857,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 346.891,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 356.86,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 353.44,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 365.693,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 367.044,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 367.258,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 356.471,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 386.914,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 437.537,
+"unit": "index",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2022-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 429.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 444.804,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 458.815,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 468.156,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 468.11,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 461.904,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 459.372,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 433.237,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 446.935,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 403.374,
+"unit": "index",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2023-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 400.943,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 434.42,
+"unit": "index",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2023-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 411.803,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 436.784,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 452.689,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 432.525,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 408.92,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 396.223,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 408.436,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 420.196,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 410.193,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 398.465,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 400.708,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 414.552,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 434.674,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 439.668,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 432.687,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 414.282,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 409.49,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 396.571,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 394.191,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 428.44,
+"unit": "index",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+{
+"observation_date": "2025-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 437.603,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 415.837,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 410.34,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 399.524,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 404.766,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 392.604,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 392.827,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 390.95,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 420.696,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 402.725,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 415.302,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 445.272,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 441.81,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 451.353,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 462.08,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 475.059,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 504.328,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 521.184,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 544.261,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 573.44,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 572.968,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct."
+]
+}

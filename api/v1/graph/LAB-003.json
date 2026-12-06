@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LAB-003",
+"from_name": "Labour force participation rate",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

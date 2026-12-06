@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "IND-002",
+"name": "Manufacturing production index",
+"family": "IND",
+"definition": "MoSPI IIP Manufacturing component, distinct from IIP General (IND-001).",
+"economic_meaning": "Official monthly measure of manufacturing output, a subset of IIP.",
+"unit": "index, or y/y percent if a growth series is mapped",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "IIP Manufacturing",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "Same family as IND-001, manufacturing category only.",
+"historical_coverage": "Same publication as IND-001; not separately mapped in the first ingest pass unless the API returns the category.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

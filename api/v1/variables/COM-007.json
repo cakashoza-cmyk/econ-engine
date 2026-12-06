@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "COM-007",
+"name": "Viscose staple fibre prices",
+"family": "COM",
+"definition": "India VSF price. No official series was identified this turn; a WPI item code must be found before mapping.",
+"economic_meaning": "Viscose fibre cost, a substitute/complement to polyester and cotton in some textiles.",
+"unit": "Unknown",
+"measurement_frequency": "unknown",
+"geographic_applicability": "India",
+"product_or_grade": "Viscose staple fibre",
+"data_availability": "unknown",
+"data_reliability": "unvalidated",
+"update_frequency": "unknown",
+"transformation_method": "Not applicable until a series is identified.",
+"historical_coverage": "Unknown. No official series identified.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"vsf\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"vsf"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"No reliable public official series has been identified for this variable.",
+"Current value is Unknown — not zero."
+]
+}

@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TRA-010",
+"from_name": "FDI inflows",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

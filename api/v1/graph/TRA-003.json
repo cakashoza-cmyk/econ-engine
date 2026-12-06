@@ -1,0 +1,39 @@
+{
+"example": false,
+"from_variable": "TRA-003",
+"from_name": "Merchandise exports",
+"paths": [
+{
+"edges": [
+"E-TRA003-TRA005"
+],
+"nodes": [
+"TRA-003",
+"TRA-005"
+],
+"names": [
+"Merchandise exports",
+"Trade deficit"
+],
+"directions": [
+"negative"
+],
+"accumulated_lag_label": "same period (definitional)",
+"destination": "TRA-005",
+"destination_name": "Trade deficit",
+"direction": "negative",
+"qualitative_strength": "high",
+"evidence_class": "model",
+"conditions_applied": [],
+"overlap_group": "currency_trade"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "high",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

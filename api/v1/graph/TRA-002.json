@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TRA-002",
+"from_name": "Real effective exchange rate",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

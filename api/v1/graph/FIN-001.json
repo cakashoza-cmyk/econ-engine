@@ -1,0 +1,424 @@
+{
+"example": false,
+"from_variable": "FIN-001",
+"from_name": "CPI inflation",
+"paths": [
+{
+"edges": [
+"E-FIN001-CAP001"
+],
+"nodes": [
+"FIN-001",
+"CAP-001"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "CAP-001",
+"destination_name": "RBI repo rate",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate"
+],
+"directions": [
+"positive",
+"positive"
+],
+"accumulated_lag_label": "44-360 days",
+"destination": "CAP-002",
+"destination_name": "Weighted average lending rate",
+"direction": "positive",
+"qualitative_strength": "high",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-CAP003"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"CAP-003"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"MSME credit growth"
+],
+"directions": [
+"positive",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "134-630 days",
+"destination": "CAP-003",
+"destination_name": "MSME credit growth",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-CAP004"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"CAP-004"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Industrial credit growth"
+],
+"directions": [
+"positive",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "134-630 days",
+"destination": "CAP-004",
+"destination_name": "Industrial credit growth",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-DEM001"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"DEM-001"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Private final consumption expenditure"
+],
+"directions": [
+"positive",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "134-725 days",
+"destination": "DEM-001",
+"destination_name": "Private final consumption expenditure",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-DEM001",
+"E-DEM001-DEM005"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"DEM-001",
+"DEM-005"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Private final consumption expenditure",
+"Manufacturing order growth"
+],
+"directions": [
+"positive",
+"positive",
+"negative",
+"positive"
+],
+"accumulated_lag_label": "164-905 days",
+"destination": "DEM-005",
+"destination_name": "Manufacturing order growth",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-DEM001",
+"E-DEM001-IND010"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"DEM-001",
+"IND-010"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Private final consumption expenditure",
+"Inventory-to-sales ratio"
+],
+"directions": [
+"positive",
+"positive",
+"negative",
+"negative"
+],
+"accumulated_lag_label": "164-905 days",
+"destination": "IND-010",
+"destination_name": "Inventory-to-sales ratio",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-DEM002"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"DEM-002"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Gross fixed capital formation"
+],
+"directions": [
+"positive",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "134-725 days",
+"destination": "DEM-002",
+"destination_name": "Gross fixed capital formation",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-DEM002",
+"E-DEM002-IND006"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"DEM-002",
+"IND-006"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Gross fixed capital formation",
+"Actual industrial capital expenditure"
+],
+"directions": [
+"positive",
+"positive",
+"negative",
+"positive"
+],
+"accumulated_lag_label": "134-815 days",
+"destination": "IND-006",
+"destination_name": "Actual industrial capital expenditure",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-DEM009"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"DEM-009"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Retail credit growth"
+],
+"directions": [
+"positive",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "134-630 days",
+"destination": "DEM-009",
+"destination_name": "Retail credit growth",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-FIN007"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"FIN-007"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Banking system credit growth"
+],
+"directions": [
+"positive",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "134-630 days",
+"destination": "FIN-007",
+"destination_name": "Banking system credit growth",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"overlap_group": "monetary_credit"
+},
+{
+"edges": [
+"E-FIN001-CAP001",
+"E-CAP001-CAP002",
+"E-CAP002-FIN008"
+],
+"nodes": [
+"FIN-001",
+"CAP-001",
+"CAP-002",
+"FIN-008"
+],
+"names": [
+"CPI inflation",
+"RBI repo rate",
+"Weighted average lending rate",
+"Corporate interest coverage"
+],
+"directions": [
+"positive",
+"positive",
+"negative"
+],
+"accumulated_lag_label": "74-540 days",
+"destination": "FIN-008",
+"destination_name": "Corporate interest coverage",
+"direction": "negative",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction.",
+"FIN-008 has no official timely series."
+],
+"overlap_group": "liquidity_wc"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "high",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

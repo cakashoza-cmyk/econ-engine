@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "CAP-005",
+"from_name": "Corporate bond yield",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

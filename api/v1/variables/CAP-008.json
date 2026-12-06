@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "CAP-008",
+"name": "External commercial borrowing cost",
+"family": "CAP",
+"definition": "All-in cost of Indian external commercial borrowing. The RBI publishes ECB amounts, not a single all-in cost index. A US-yield-plus-spread construct would be a labelled proxy only.",
+"economic_meaning": "The cost of foreign-currency borrowing for Indian firms.",
+"unit": "Unknown as official",
+"measurement_frequency": "unknown as official",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "low",
+"update_frequency": "unknown as official",
+"transformation_method": "No official all-in series identified.",
+"historical_coverage": "Unknown as official.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[\"ecb_cost\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"ecb_cost"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

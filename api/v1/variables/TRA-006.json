@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "TRA-006",
+"name": "Import dependency by commodity",
+"family": "TRA",
+"definition": "A computed ratio of imports to apparent consumption for a named commodity, not a single official series.",
+"economic_meaning": "How much of a commodity's use is imported.",
+"unit": "percent, derived",
+"measurement_frequency": "monthly or annual",
+"geographic_applicability": "India, by commodity",
+"product_or_grade": "Named commodity on each derived series",
+"data_availability": "proxy_only",
+"data_reliability": "medium",
+"update_frequency": "monthly or annual",
+"transformation_method": "Derived from official trade and production legs, when both exist.",
+"historical_coverage": "Depends on the official legs. Not a scalar national series in Sprint 1.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

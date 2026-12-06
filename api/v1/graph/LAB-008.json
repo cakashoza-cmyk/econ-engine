@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LAB-008",
+"from_name": "Labour turnover",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

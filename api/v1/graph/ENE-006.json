@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENE-006",
+"from_name": "Industrial electricity tariff",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

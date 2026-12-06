@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "CAP-010",
+"from_name": "Corporate debt issuance",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

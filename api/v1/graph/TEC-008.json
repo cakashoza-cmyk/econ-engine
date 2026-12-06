@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TEC-008",
+"from_name": "Machinery replacement cycle",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

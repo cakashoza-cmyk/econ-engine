@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LOG-002",
+"name": "Rail freight cost",
+"family": "LOG",
+"definition": "Indian Railways freight rate notifications, by commodity class — a tariff schedule, not a market price index.",
+"economic_meaning": "Official rail freight tariffs.",
+"unit": "as in the tariff (for example INR per tonne-km), by class",
+"measurement_frequency": "event",
+"geographic_applicability": "India",
+"product_or_grade": "Commodity class as stated",
+"data_availability": "available_unverified",
+"data_reliability": "medium",
+"update_frequency": "event",
+"transformation_method": "None. A schedule, not an index.",
+"historical_coverage": "Rate circulars; no automated ingest in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"rail_freight\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"rail_freight"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

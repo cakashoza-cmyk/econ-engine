@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "TEC-007",
+"name": "Technology import dependence",
+"family": "TEC",
+"definition": "Dependence on imported technology. A derived idea. Machinery imports (IND-009) may be shown only as a labelled proxy.",
+"economic_meaning": "How much industrial technology is imported rather than produced domestically.",
+"unit": "as on the proxy series",
+"measurement_frequency": "monthly if using IND-009",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "low",
+"update_frequency": "monthly if using IND-009",
+"transformation_method": "If IND-009 is shown, it is labelled a proxy.",
+"historical_coverage": "Depends on the proxy.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

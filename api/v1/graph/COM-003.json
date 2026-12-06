@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "COM-003",
+"from_name": "Copper prices",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

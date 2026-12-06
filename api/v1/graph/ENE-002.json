@@ -1,0 +1,41 @@
+{
+"example": false,
+"from_variable": "ENE-002",
+"from_name": "Indian crude basket",
+"paths": [
+{
+"edges": [
+"E-ENE002-ENE010"
+],
+"nodes": [
+"ENE-002",
+"ENE-010"
+],
+"names": [
+"Indian crude basket",
+"Petroleum product prices"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "0-30 days",
+"destination": "ENE-010",
+"destination_name": "Petroleum product prices",
+"direction": "positive",
+"qualitative_strength": "high",
+"evidence_class": "inference",
+"conditions_applied": [
+"Same policy-mute condition as the Brent-to-product link."
+],
+"overlap_group": "energy_commodity"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "high",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

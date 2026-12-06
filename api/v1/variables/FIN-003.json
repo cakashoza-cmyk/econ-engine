@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "FIN-003",
+"name": "Core inflation",
+"family": "FIN",
+"definition": "CPI excluding food and fuel. MoSPI does not publish an official core rate. The canonical official presentation is the RBI staff series in the RBI Bulletin memo, or an in-engine calculation from MoSPI item indices with a documented method. It is never presented as a MoSPI official series.",
+"economic_meaning": "Underlying consumer-price inflation excluding food and fuel, as defined by the chosen official or documented method.",
+"unit": "percent y/y",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "CPI excluding food and fuel, RBI staff definition unless another method is documented",
+"data_availability": "available_verified",
+"data_reliability": "medium",
+"update_frequency": "monthly",
+"transformation_method": "No machine-readable Bulletin ingest in Sprint 1; no in-engine calculation is performed until the method is coded and reviewed. No values are stored until then.",
+"historical_coverage": "RBI Bulletin memo series; not stored in Sprint 1 without a machine-readable source.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"core_inflation\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"core_inflation"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"The official source is verified, but this build stored no live observation (the fetcher failed or the source is not machine-readable).",
+"Current value is Unknown — not zero."
+]
+}

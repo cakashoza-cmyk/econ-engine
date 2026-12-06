@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LAB-002",
+"from_name": "Minimum wages",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

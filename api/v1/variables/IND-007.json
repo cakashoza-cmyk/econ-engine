@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "IND-007",
+"name": "Manufacturing PMI",
+"family": "IND",
+"definition": "A commercial manufacturing purchasing-managers' survey (HSBC / S&P Global India Manufacturing PMI). It is not manufacturing output (IND-001 or IND-002) and is not an official government series.",
+"economic_meaning": "A survey indicator of manufacturing conditions.",
+"unit": "diffusion index, 50 = no change, as published by the compiler",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "medium",
+"update_frequency": "monthly",
+"transformation_method": "Not ingested in Sprint 1 (commercial). If added later it remains labelled commercial.",
+"historical_coverage": "Not stored until a licensed official or delayed official reprint is mapped.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[\"pmi\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"pmi"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

@@ -1,0 +1,444 @@
+title: Source series mapped to canonical variables
+version: '1.0'
+updated: '2026-12-06'
+note: One variable may have several series. Ingest adapters are listed where a Sprint 1 fetcher exists;
+  otherwise status remains active but adapter is none.
+series:
+- id: WB-PINK-BRENT
+  variable_id: ENE-001
+  source_id: WB-PINK
+  series_identifier: Crude oil, Brent
+  series_name: 'World Bank Pink Sheet: Crude oil, Brent'
+  unit_native: USD per barrel
+  frequency: monthly
+  geography: international
+  product_or_grade: Brent
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None
+  ingest_adapter: pink_sheet
+  ingest_key: Crude oil, Brent
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: FRED-DCOILBRENTEU
+  variable_id: ENE-001
+  source_id: FRED
+  series_identifier: DCOILBRENTEU
+  series_name: US EIA Brent spot via FRED (DCOILBRENTEU)
+  unit_native: USD per barrel
+  frequency: daily
+  geography: international
+  product_or_grade: Brent
+  is_primary: false
+  is_proxy: false
+  transformation_to_canonical: None; daily official series alongside the monthly Pink Sheet primary
+  ingest_adapter: fred
+  ingest_key: DCOILBRENTEU
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: PPAC-ICB
+  variable_id: ENE-002
+  source_id: PPAC
+  series_identifier: Indian Basket
+  series_name: PPAC Indian Crude Basket
+  unit_native: USD per barrel
+  frequency: daily
+  geography: India
+  product_or_grade: Indian Basket
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None, if a table can be parsed; otherwise no observations are stored
+  ingest_adapter: ppac_icb
+  ingest_key: Indian Basket
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WB-PINK-LNG-JAPAN
+  variable_id: ENE-003
+  source_id: WB-PINK
+  series_identifier: Liquefied natural gas, Japan
+  series_name: 'World Bank Pink Sheet: Liquefied natural gas, Japan'
+  unit_native: USD per million BTU
+  frequency: monthly
+  geography: Asia (Japan)
+  product_or_grade: LNG, Japan
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None
+  ingest_adapter: pink_sheet
+  ingest_key: Liquefied natural gas, Japan
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-NONCOKING-COAL
+  variable_id: ENE-004
+  source_id: MOSPI-WPI
+  series_identifier: 1201000000|non-coking coal|
+  series_name: 'OEA WPI: non-coking coal (base 2022-23, 2011-12 history joined where official overlap
+    exists)'
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: Non-coking coal
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: WPI item as published; a base join is flagged spliced
+  ingest_adapter: wpi_item
+  ingest_key: 1201000000|non-coking coal|
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WB-PINK-COAL-AUS
+  variable_id: ENE-005
+  source_id: WB-PINK
+  series_identifier: Coal, Australian
+  series_name: 'World Bank Pink Sheet: Coal, Australian'
+  unit_native: USD per tonne
+  frequency: monthly
+  geography: international (Australia)
+  product_or_grade: Coal, Australian
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None
+  ingest_adapter: pink_sheet
+  ingest_key: Coal, Australian
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-THERMAL-POWER
+  variable_id: ENE-006
+  source_id: MOSPI-WPI
+  series_identifier: 1203000000|thermal electricity|thermal coal electricity
+  series_name: 'OEA WPI: thermal electricity (proxy for industrial electricity tariff)'
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: Thermal coal electricity
+  is_primary: true
+  is_proxy: true
+  transformation_to_canonical: WPI item as published; labelled proxy, not a Rs/kWh tariff
+  ingest_adapter: wpi_item
+  ingest_key: 1203000000|thermal electricity|thermal coal electricity
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-HRC
+  variable_id: COM-001
+  source_id: MOSPI-WPI
+  series_identifier: 1314000000|manufacture of basic iron and steel|hot rolled steel coils/sheets/strips
+  series_name: 'OEA WPI: hot rolled steel coils/sheets/strips'
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: HR coil/sheet/strip
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: WPI item as published
+  ingest_adapter: wpi_item
+  ingest_key: 1314000000|manufacture of basic iron and steel|hot rolled steel coils/sheets/strips
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WB-PINK-ALUMINUM
+  variable_id: COM-002
+  source_id: WB-PINK
+  series_identifier: Aluminum
+  series_name: 'World Bank Pink Sheet: Aluminum'
+  unit_native: USD per tonne
+  frequency: monthly
+  geography: international
+  product_or_grade: Aluminum
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None
+  ingest_adapter: pink_sheet
+  ingest_key: Aluminum
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WB-PINK-COPPER
+  variable_id: COM-003
+  source_id: WB-PINK
+  series_identifier: Copper
+  series_name: 'World Bank Pink Sheet: Copper'
+  unit_native: USD per tonne
+  frequency: monthly
+  geography: international
+  product_or_grade: Copper
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None
+  ingest_adapter: pink_sheet
+  ingest_key: Copper
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-RAW-COTTON
+  variable_id: COM-004
+  source_id: MOSPI-WPI
+  series_identifier: 1102000000|fibres|raw cotton
+  series_name: 'OEA WPI: raw cotton'
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: Raw cotton
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: WPI item as published
+  ingest_adapter: wpi_item
+  ingest_key: 1102000000|fibres|raw cotton
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WB-PINK-COTTON-A
+  variable_id: COM-004
+  source_id: WB-PINK
+  series_identifier: Cotton, A Index
+  series_name: 'World Bank Pink Sheet: Cotton, A Index'
+  unit_native: USD per kg
+  frequency: monthly
+  geography: international
+  product_or_grade: Cotton A Index
+  is_primary: false
+  is_proxy: false
+  transformation_to_canonical: None; a different market from India WPI raw cotton
+  ingest_adapter: pink_sheet
+  ingest_key: Cotton, A Index
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-POLY-YARN
+  variable_id: COM-006
+  source_id: MOSPI-WPI
+  series_identifier: 1310000000|manufacture of man-made fibres|synthetic polyster yarn
+  series_name: 'OEA WPI: synthetic polyster yarn (official spelling)'
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: Synthetic polyester yarn, POY/FDY/DTY not distinguished
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: WPI item as published
+  ingest_adapter: wpi_item
+  ingest_key: 1310000000|manufacture of man-made fibres|synthetic polyster yarn
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-POLY-YARN-PROXY-PSF
+  variable_id: COM-005
+  source_id: MOSPI-WPI
+  series_identifier: 1310000000|manufacture of man-made fibres|synthetic polyster yarn
+  series_name: OEA WPI synthetic polyster yarn, labelled proxy for PSF (not the construct)
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: Proxy only — yarn index, not PSF Rs/kg
+  is_primary: true
+  is_proxy: true
+  transformation_to_canonical: Same official WPI series as COM-006; labelled proxy for COM-005
+  ingest_adapter: wpi_item
+  ingest_key: 1310000000|manufacture of man-made fibres|synthetic polyster yarn
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-PP
+  variable_id: COM-008
+  source_id: MOSPI-WPI
+  series_identifier: 1310000000|manufacture of plastics and synthetic rubber in primary forms|polypropylene
+    incl. co-polymer
+  series_name: 'OEA WPI: polypropylene incl. co-polymer (member series, not a full chemicals basket)'
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: Polypropylene incl. co-polymer
+  is_primary: true
+  is_proxy: true
+  transformation_to_canonical: WPI item as published; a member of the unresolved chemicals basket
+  ingest_adapter: wpi_item
+  ingest_key: 1310000000|manufacture of plastics and synthetic rubber in primary forms|polypropylene incl.
+    co-polymer
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WPI-OPC
+  variable_id: COM-009
+  source_id: MOSPI-WPI
+  series_identifier: 1313000000|manufacture of cement, lime and plaster|ordinary portland cement (opc)
+  series_name: 'OEA WPI: ordinary Portland cement (OPC)'
+  unit_native: index
+  frequency: monthly
+  geography: India
+  product_or_grade: OPC
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: WPI item as published
+  ingest_adapter: wpi_item
+  ingest_key: 1313000000|manufacture of cement, lime and plaster|ordinary portland cement (opc)
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WB-PINK-UREA
+  variable_id: COM-010
+  source_id: WB-PINK
+  series_identifier: Urea
+  series_name: 'World Bank Pink Sheet: Urea'
+  unit_native: USD per tonne
+  frequency: monthly
+  geography: international
+  product_or_grade: Urea
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None; not averaged with DAP
+  ingest_adapter: pink_sheet
+  ingest_key: Urea
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: WB-PINK-DAP
+  variable_id: COM-010
+  source_id: WB-PINK
+  series_identifier: DAP
+  series_name: 'World Bank Pink Sheet: DAP'
+  unit_native: USD per tonne
+  frequency: monthly
+  geography: international
+  product_or_grade: DAP
+  is_primary: false
+  is_proxy: false
+  transformation_to_canonical: None; second official series under COM-010
+  ingest_adapter: pink_sheet
+  ingest_key: DAP
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: BIS-IN-REPO
+  variable_id: CAP-001
+  source_id: BIS-CBPOL
+  series_identifier: D.IN
+  series_name: 'BIS central bank policy rates: India (RBI repo)'
+  unit_native: percent per annum
+  frequency: daily
+  geography: India
+  product_or_grade: ''
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None
+  ingest_adapter: bis_policy
+  ingest_key: D.IN
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: FRED-EXINUS
+  variable_id: TRA-001
+  source_id: FRED
+  series_identifier: EXINUS
+  series_name: FRED EXINUS (Federal Reserve H.10, monthly USD/INR)
+  unit_native: INR per USD
+  frequency: monthly
+  geography: India / United States
+  product_or_grade: ''
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None
+  ingest_adapter: fred
+  ingest_key: EXINUS
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: FRED-XTEXVA01INM667S
+  variable_id: TRA-003
+  source_id: FRED
+  series_identifier: XTEXVA01INM667S
+  series_name: OECD India merchandise exports of goods, US dollars, seasonally adjusted, via FRED
+  unit_native: USD
+  frequency: monthly
+  geography: India
+  product_or_grade: Merchandise goods
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None; labelled as the OECD/FRED official-source ingest until a MoC series
+    is mapped as primary
+  ingest_adapter: fred
+  ingest_key: XTEXVA01INM667S
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: OECD-IND-CPI-YOY
+  variable_id: FIN-001
+  source_id: OECD-PRICES
+  series_identifier: IND.M.N.CPI.PA._T.N.GY
+  series_name: 'OECD Prices: India CPI all-items, percent change y/y (from MoSPI)'
+  unit_native: percent y/y
+  frequency: monthly
+  geography: India
+  product_or_grade: All items
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: None; y/y series, not the index level
+  ingest_adapter: oecd_cpi
+  ingest_key: IND.M.N.CPI.PA._T.N.GY
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: MOSPI-IIP-GENERAL
+  variable_id: IND-001
+  source_id: MOSPI-IIP
+  series_identifier: IIP General
+  series_name: MoSPI IIP General (index or official growth field as returned by the API, labelled on each
+    observation)
+  unit_native: as published
+  frequency: monthly
+  geography: India
+  product_or_grade: General
+  is_primary: true
+  is_proxy: false
+  transformation_to_canonical: Store the official field returned (index preferred; growth labelled if
+    that is what the API provides)
+  ingest_adapter: iip
+  ingest_key: General
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'
+- id: FRED-PCU483111483111
+  variable_id: LOG-003
+  source_id: FRED
+  series_identifier: PCU483111483111
+  series_name: US BLS PPI deep-sea freight transportation, via FRED (labelled foreign proxy)
+  unit_native: index
+  frequency: monthly
+  geography: United States (not India inland)
+  product_or_grade: Deep-sea freight PPI
+  is_primary: true
+  is_proxy: true
+  transformation_to_canonical: None; labelled proxy
+  ingest_adapter: fred
+  ingest_key: PCU483111483111
+  status: active
+  start_date: null
+  end_date: null
+  last_updated_at: '2026-12-06'

@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "GOV-003",
+"from_name": "Customs duty changes",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

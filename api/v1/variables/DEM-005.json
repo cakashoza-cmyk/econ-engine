@@ -1,0 +1,103 @@
+{
+"example": false,
+"variable": {
+"variable_id": "DEM-005",
+"name": "Manufacturing order growth",
+"family": "DEM",
+"definition": "RBI OBICUS new-order-book growth, a quarterly survey of manufacturing companies, not a census of all factories.",
+"economic_meaning": "Surveyed growth of new manufacturing orders.",
+"unit": "percent",
+"measurement_frequency": "quarterly",
+"geographic_applicability": "India (survey sample)",
+"product_or_grade": "",
+"data_availability": "available_verified",
+"data_reliability": "medium",
+"update_frequency": "quarterly",
+"transformation_method": "As published by RBI. Sprint 1 may not ingest this until a machine-readable table is confirmed.",
+"historical_coverage": "OBICUS from 2008, subject to official Excel availability.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"orders\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"orders"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-DEM001-DEM005",
+"source_variable_id": "DEM-001",
+"dest_variable_id": "DEM-005",
+"source_name": "Private final consumption expenditure",
+"dest_name": "Manufacturing order growth",
+"direction": "positive",
+"mechanism": "Stronger private consumption supports manufacturing orders, with a lag and only for consumption-facing industry.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to six months",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [],
+"classification": "root",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Demand-to-orders channel. DEM-005 is a manufacturing survey, not a census."
+}
+],
+"downstream": [
+{
+"edge_id": "E-DEM005-IND003",
+"source_variable_id": "DEM-005",
+"dest_variable_id": "IND-003",
+"source_name": "Manufacturing order growth",
+"dest_name": "Manufacturing capacity utilisation",
+"direction": "positive",
+"mechanism": "Rising new orders, if sustained, tend to raise capacity utilisation in the same official OBICUS survey family.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "same quarter to about two quarters",
+"time_lag_min_days": 0,
+"time_lag_max_days": 180,
+"conditions": [],
+"classification": "intermediate",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "medium",
+"validation_status": "pending",
+"source_reference": "Both series come from RBI OBICUS. Still an inference about timing, not a measured elasticity."
+},
+{
+"edge_id": "E-DEM005-IND010",
+"source_variable_id": "DEM-005",
+"dest_variable_id": "IND-010",
+"source_name": "Manufacturing order growth",
+"dest_name": "Inventory-to-sales ratio",
+"direction": "negative",
+"mechanism": "Stronger new orders tend to be associated with a lower inventory-to-sales ratio in the same OBICUS family, other things equal.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "same quarter to about one quarter",
+"time_lag_min_days": 0,
+"time_lag_max_days": 90,
+"conditions": [],
+"classification": "intermediate",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Same official survey family; still unvalidated as a stable relationship."
+}
+],
+"gaps": [
+"The official source is verified, but this build stored no live observation (the fetcher failed or the source is not machine-readable).",
+"Current value is Unknown — not zero."
+]
+}

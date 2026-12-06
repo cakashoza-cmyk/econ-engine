@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENV-010",
+"from_name": "Crop yield",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,71 @@
+{
+"example": false,
+"from_variable": "ENE-005",
+"from_name": "International coal price",
+"paths": [
+{
+"edges": [
+"E-ENE005-ENE004"
+],
+"nodes": [
+"ENE-005",
+"ENE-004"
+],
+"names": [
+"International coal price",
+"Domestic coal price"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "14-90 days",
+"destination": "ENE-004",
+"destination_name": "Domestic coal price",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"Relationship is weaker when domestic administered or contract prices dominate."
+],
+"overlap_group": "energy_commodity"
+},
+{
+"edges": [
+"E-ENE005-ENE004",
+"E-ENE004-ENE006"
+],
+"nodes": [
+"ENE-005",
+"ENE-004",
+"ENE-006"
+],
+"names": [
+"International coal price",
+"Domestic coal price",
+"Industrial electricity tariff"
+],
+"directions": [
+"positive",
+"positive"
+],
+"accumulated_lag_label": "44-210 days",
+"destination": "ENE-006",
+"destination_name": "Industrial electricity tariff",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"Relationship is weaker when domestic administered or contract prices dominate."
+],
+"overlap_group": "energy_commodity"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "medium",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

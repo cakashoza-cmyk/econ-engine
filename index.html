@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Economic Intelligence Engine — Variable explorer</title>
+  <meta name="description" content="A common register of Indian and global economic variables, official observations with vintages, and a starting relationship graph. Educational. Official sources only.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3a4b'/%3E%3Cpath d='M7 22 L13 12 L19 17 L25 8' fill='none' stroke='%23e8d5a3' stroke-width='2.4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ee-theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6"/><path d="M7 22 L13 12 L19 17 L25 8"/></svg>
+        <span>
+          <strong>Economic Intelligence Engine</strong>
+          <em>Variable explorer</em>
+        </span>
+      </a>
+      <button class="theme" id="themeBtn" type="button" aria-label="Toggle colour theme">Theme</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1>One register of common economic variables</h1>
+      <p class="lede">Official observations, dated vintages, and a starting relationship graph. A missing value is shown as Unknown, never as zero. Educational research tool — not a forecast of prices or credit decisions.</p>
+      <p class="meta" id="buildMeta">Loading the catalog…</p>
+    </section>
+
+    <section class="explorer">
+      <div class="filters" role="search">
+        <label class="search">
+          <span>Search</span>
+          <input id="q" type="search" placeholder="Name, ID or alias" autocomplete="off">
+        </label>
+        <label>
+          <span>Family</span>
+          <select id="family">
+            <option value="all">All families</option>
+          </select>
+        </label>
+        <label>
+          <span>Availability</span>
+          <select id="avail">
+            <option value="all">All statuses</option>
+            <option value="available_verified">Available-verified</option>
+            <option value="available_unverified">Available-unverified</option>
+            <option value="proxy_only">Proxy only</option>
+            <option value="unknown">Unknown</option>
+            <option value="live">Has live data</option>
+            <option value="nolive">No live data</option>
+          </select>
+        </label>
+      </div>
+      <p class="count" id="listCount"></p>
+      <div class="split">
+        <div class="list-pane">
+          <ul class="var-list" id="varList"></ul>
+        </div>
+        <article class="detail" id="detail" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Official sources only. Revisions are stored as new vintages and are not overwritten. Relationship edges in this first version are unvalidated and carry no estimated coefficients.</p>
+    <p class="small">No employer branding. No confidential borrower data. Configuration is YAML in git — see README and CONTRIBUTING.</p>
+  </footer>
+  <noscript><p class="wrap">This page needs JavaScript to load the official catalog.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>

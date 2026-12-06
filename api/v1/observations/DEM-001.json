@@ -1,0 +1,7 @@
+{
+"example": false,
+"variable_id": "DEM-001",
+"as_of_publication": null,
+"note": "All stored vintages, latest revision per observation_date. Missing official publication dates are flagged publication_date_unknown; the pull date is stored as publication_date.",
+"points": []
+}

@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENV-009",
+"name": "Agricultural production",
+"family": "ENV",
+"definition": "Ministry of Agriculture / DES agricultural production estimates, with the crop and season named.",
+"economic_meaning": "Official crop production, a driver of food prices, rural incomes and some agro-industry.",
+"unit": "tonnes, or as published",
+"measurement_frequency": "seasonal",
+"geographic_applicability": "India",
+"product_or_grade": "Named crop, or official aggregate, as labelled",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "seasonal (advance and final estimates)",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "Official estimates; no ingest in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"agri_production\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"agri_production"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

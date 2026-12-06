@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LOG-004",
+"from_name": "Port cargo throughput",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

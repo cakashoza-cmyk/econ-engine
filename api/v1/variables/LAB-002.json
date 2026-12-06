@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LAB-002",
+"name": "Minimum wages",
+"family": "LAB",
+"definition": "State-notified minimum wage floors, not one national monthly series.",
+"economic_meaning": "Statutory wage floor, event-driven and jurisdiction-specific.",
+"unit": "INR per day or month, as notified",
+"measurement_frequency": "event",
+"geographic_applicability": "India, state-level",
+"product_or_grade": "",
+"data_availability": "unknown",
+"data_reliability": "unvalidated",
+"update_frequency": "event",
+"transformation_method": "Not applicable as a single national series.",
+"historical_coverage": "Unknown as a compiled official time series.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"No reliable public official series has been identified for this variable.",
+"Current value is Unknown — not zero."
+]
+}

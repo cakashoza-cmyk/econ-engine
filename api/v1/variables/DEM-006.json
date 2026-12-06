@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "DEM-006",
+"name": "Consumer durables sales",
+"family": "DEM",
+"definition": "Sales of consumer durables. MoSPI IIP consumer durables is production, not sales, and is a labelled proxy only. Industry-association sales (for example SIAM) are not MoSPI official data.",
+"economic_meaning": "Selling-side demand for durables, not factory output.",
+"unit": "as published on the chosen series",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "low",
+"update_frequency": "monthly",
+"transformation_method": "If IIP durables is shown, it is labelled a production proxy.",
+"historical_coverage": "Depends on the mapped proxy.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

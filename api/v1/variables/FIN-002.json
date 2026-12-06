@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "FIN-002",
+"name": "WPI inflation",
+"family": "FIN",
+"definition": "Office of the Economic Adviser headline wholesale price inflation, with the base year labelled. Distinct from the commodity item indices used under COM and ENE.",
+"economic_meaning": "Official headline wholesale-price inflation.",
+"unit": "index, or percent y/y as labelled",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "All commodities, official headline",
+"data_availability": "available_verified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "Prefer the official headline series. Item indices are not a substitute for the headline.",
+"historical_coverage": "OEA / MoSPI WPI history; Sprint 1 stores the headline if the official API returns it.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"wpi\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"wpi"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"The official source is verified, but this build stored no live observation (the fetcher failed or the source is not machine-readable).",
+"Current value is Unknown — not zero."
+]
+}

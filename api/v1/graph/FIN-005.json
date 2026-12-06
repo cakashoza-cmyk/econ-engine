@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "FIN-005",
+"from_name": "Current account deficit",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

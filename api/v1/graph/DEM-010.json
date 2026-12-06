@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "DEM-010",
+"from_name": "Government capital expenditure",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "IND-008",
+"name": "Industrial closures",
+"family": "IND",
+"definition": "Count or rate of industrial unit closures. No official timely national series was identified.",
+"economic_meaning": "Exit of industrial capacity or firms.",
+"unit": "Unknown",
+"measurement_frequency": "unknown",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "unknown",
+"data_reliability": "unvalidated",
+"update_frequency": "unknown",
+"transformation_method": "Not applicable.",
+"historical_coverage": "Unknown. No official series identified.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"No reliable public official series has been identified for this variable.",
+"Current value is Unknown — not zero."
+]
+}

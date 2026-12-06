@@ -1,0 +1,81 @@
+{
+"example": false,
+"variable": {
+"variable_id": "TRA-005",
+"name": "Trade deficit",
+"family": "TRA",
+"definition": "Merchandise imports minus merchandise exports, from the same official vintage and the same compiler. A derived official relationship, not a separately collected series.",
+"economic_meaning": "The goods-trade balance, deficit when imports exceed exports.",
+"unit": "USD, as on the parent series",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "Derived only from TRA-003 and TRA-004 at the same vintage. Not computed in Sprint 1 until both official legs are stored.",
+"historical_coverage": "Depends on the official legs.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"trade_deficit\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"trade_deficit"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-TRA003-TRA005",
+"source_variable_id": "TRA-003",
+"dest_variable_id": "TRA-005",
+"source_name": "Merchandise exports",
+"dest_name": "Trade deficit",
+"direction": "negative",
+"mechanism": "The merchandise trade deficit is imports minus exports at the same official vintage. Higher exports reduce the deficit, other things equal.",
+"strength": "high",
+"sensitivity_coefficient": null,
+"lag_label": "same period (definitional)",
+"time_lag_min_days": 0,
+"time_lag_max_days": 0,
+"conditions": [],
+"classification": "outcome",
+"network": "currency_trade",
+"evidence_class": "model",
+"confidence": "high",
+"validation_status": "pending",
+"source_reference": "Definitional identity, once both official legs exist at the same vintage."
+},
+{
+"edge_id": "E-TRA004-TRA005",
+"source_variable_id": "TRA-004",
+"dest_variable_id": "TRA-005",
+"source_name": "Merchandise imports",
+"dest_name": "Trade deficit",
+"direction": "positive",
+"mechanism": "The merchandise trade deficit is imports minus exports at the same official vintage. Higher imports increase the deficit, other things equal.",
+"strength": "high",
+"sensitivity_coefficient": null,
+"lag_label": "same period (definitional)",
+"time_lag_min_days": 0,
+"time_lag_max_days": 0,
+"conditions": [],
+"classification": "outcome",
+"network": "currency_trade",
+"evidence_class": "model",
+"confidence": "high",
+"validation_status": "pending",
+"source_reference": "Definitional identity, once both official legs exist at the same vintage."
+}
+],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

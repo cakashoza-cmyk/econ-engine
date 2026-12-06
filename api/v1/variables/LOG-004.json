@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LOG-004",
+"name": "Port cargo throughput",
+"family": "LOG",
+"definition": "All-India major-port cargo throughput in tonnes, Ministry of Ports or Indian Ports Association, as published.",
+"economic_meaning": "Physical volume of cargo through official ports.",
+"unit": "tonnes",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India, major ports as defined",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

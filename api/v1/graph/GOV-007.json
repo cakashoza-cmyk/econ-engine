@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "GOV-007",
+"from_name": "Industrial approvals timeline",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

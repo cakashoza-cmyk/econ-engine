@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "FIN-003",
+"from_name": "Core inflation",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

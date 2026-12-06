@@ -1,0 +1,65 @@
+{
+"example": false,
+"from_variable": "IND-003",
+"from_name": "Manufacturing capacity utilisation",
+"paths": [
+{
+"edges": [
+"E-IND003-IND001"
+],
+"nodes": [
+"IND-003",
+"IND-001"
+],
+"names": [
+"Manufacturing capacity utilisation",
+"Index of Industrial Production"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "0-90 days",
+"destination": "IND-001",
+"destination_name": "Index of Industrial Production",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [],
+"overlap_group": "demand_capacity"
+},
+{
+"edges": [
+"E-IND003-IND006"
+],
+"nodes": [
+"IND-003",
+"IND-006"
+],
+"names": [
+"Manufacturing capacity utilisation",
+"Actual industrial capital expenditure"
+],
+"directions": [
+"conditional"
+],
+"accumulated_lag_label": "180-1095 days",
+"destination": "IND-006",
+"destination_name": "Actual industrial capital expenditure",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"Long lag; depends on demand outlook, finance and policy. IND-006 is proxy-only in this register."
+],
+"overlap_group": "demand_capacity"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "medium",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

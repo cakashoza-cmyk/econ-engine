@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LOG-009",
+"name": "Industrial water availability",
+"family": "LOG",
+"definition": "Water available to industry. No industrial-specific official series was identified. Reservoir storage (ENV-002) is a labelled proxy only.",
+"economic_meaning": "Physical availability of water for industrial use, distinct from the tariff.",
+"unit": "as on the proxy series, if used",
+"measurement_frequency": "weekly if using ENV-002",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "low",
+"update_frequency": "weekly if using ENV-002",
+"transformation_method": "If ENV-002 is shown, it is labelled a proxy and is not 'industrial water availability'.",
+"historical_coverage": "Depends on the proxy.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

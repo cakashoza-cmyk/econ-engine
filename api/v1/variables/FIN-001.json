@@ -1,0 +1,1761 @@
+{
+"example": false,
+"variable": {
+"variable_id": "FIN-001",
+"name": "CPI inflation",
+"family": "FIN",
+"definition": "MoSPI CPI Combined, all items, with the official base year labelled (base 2024=100 in the 2026 releases). Distinct from core (FIN-003). An OECD CPI year-on-year series sourced from MoSPI is a working alternate ingest and is labelled as such.",
+"economic_meaning": "Official headline consumer-price inflation.",
+"unit": "index, or percent y/y as labelled on the series",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India, all-India combined",
+"product_or_grade": "All items",
+"data_availability": "available_verified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "None. Index and y/y are separate series if both are mapped.",
+"historical_coverage": "Official CPI history; the OECD y/y ingest covers the period returned by that API.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"cpi\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"cpi"
+],
+"series": [
+{
+"source_series_id": "OECD-IND-CPI-YOY",
+"variable_id": "FIN-001",
+"source_id": "OECD-PRICES",
+"series_identifier": "IND.M.N.CPI.PA._T.N.GY",
+"series_name": "OECD Prices: India CPI all-items, percent change y/y (from MoSPI)",
+"unit_native": "percent y/y",
+"frequency": "monthly",
+"geography": "India",
+"product_or_grade": "All items",
+"is_primary": 1,
+"is_proxy": 0,
+"transformation_to_canonical": "None; y/y series, not the index level",
+"ingest_adapter": "oecd_cpi",
+"ingest_key": "IND.M.N.CPI.PA._T.N.GY",
+"start_date": null,
+"end_date": null,
+"status": "active",
+"last_updated_at": "2026-12-06 09:14",
+"n": 166,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.093432,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+}
+],
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.093432,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"history": [
+{
+"observation_date": "2013-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.61616,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 12.0603,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.44279,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.2439,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.67961,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.05769,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.84906,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.74766,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 10.69767,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.05991,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 11.46789,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2013-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.132421,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.239819,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.726458,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.696429,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.079646,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.017544,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.493506,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.234043,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.751055,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.302521,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.979253,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.115226,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2014-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.85774,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.172996,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.302521,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.276151,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.785124,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.737705,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.097561,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.365079,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.347826,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.13834,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.324111,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.719368,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2015-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.324111,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.905512,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.533597,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.511811,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.859375,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.589147,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.130268,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.463878,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.30303,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.135338,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.345725,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.592592,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2016-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.230483,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 1.858736,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.621723,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.61194,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.214022,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 1.090909,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 1.083032,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 1.785714,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.517986,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.888087,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.23741,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.971119,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2017-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.0,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.109489,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.744525,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.363636,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.971119,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.956835,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.928571,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.614035,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.614035,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.614035,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.226481,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.861111,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2018-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.244755,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.597222,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.968641,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.665505,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.333333,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.650519,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.591065,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.980066,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.312293,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.976744,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.615894,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 8.609271,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2019-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 9.634551,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.491857,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.840391,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.501618,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.448718,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.095541,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.063291,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.329154,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.625,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.636574,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.902163,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.284787,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2020-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.686636,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.162966,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.494493,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.665658,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.13986,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.257646,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.577841,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.26388,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.811442,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.403048,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.518828,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.837365,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2021-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.555555,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.837564,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.042017,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.351171,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.32806,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.965174,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.162695,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.781759,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.853659,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.48824,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.084868,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.409706,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2022-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.502392,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.155076,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.16,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.793651,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.090055,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.418605,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.572755,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 7.544265,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.912442,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.722011,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.45283,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.981132,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2023-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.913076,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.593373,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-02-29",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.898267,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.20105,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.874814,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.86043,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.665689,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.147459,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.442529,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.218182,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.407515,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.882099,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2024-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.530259,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.095752,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.586207,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.951764,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.941176,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.930665,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.545969,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.662929,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.15568,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.791347,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.214533,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 2.560554,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2025-12-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.131524,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-01-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.77095,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-02-28",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3.991597,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-03-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.265734,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-04-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.45993,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-05-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.722222,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-06-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.758621,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-07-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.573379,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-08-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 4.96261,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.56687,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.093432,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+}
+],
+"upstream": [],
+"downstream": [
+{
+"edge_id": "E-FIN001-CAP001",
+"source_variable_id": "FIN-001",
+"dest_variable_id": "CAP-001",
+"source_name": "CPI inflation",
+"dest_name": "RBI repo rate",
+"direction": "positive",
+"mechanism": "Headline CPI inflation is a statutory input to India's inflation-targeting framework and therefore a driver of repo-rate decisions, with a lag of policy meetings and subject to the MPC's judgement.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "one to several policy meetings",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"The Monetary Policy Committee can look through temporary shocks; the edge is conditional on the policy reaction."
+],
+"classification": "root",
+"network": "monetary_credit",
+"evidence_class": "inference",
+"confidence": "medium",
+"validation_status": "pending",
+"source_reference": "RBI inflation-targeting mandate. The link is not mechanical. No coefficient is estimated."
+}
+],
+"gaps": []
+}

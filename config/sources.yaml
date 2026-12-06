@@ -1,0 +1,171 @@
+title: Data sources
+version: '1.0'
+updated: '2026-12-06'
+sources:
+- id: WB-PINK
+  institution: World Bank
+  dataset_name: Commodity Price Data (Pink Sheet), monthly
+  homepage_url: https://www.worldbank.org/en/research/commodity-markets
+  endpoint_url: https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+  access_method: xlsx
+  licence_or_terms: World Bank open data, as published
+  machine_readable: true
+  notes: The live URL is resolved from the World Bank commodity-markets page when possible; the thedocs
+    URL is the documented fallback.
+- id: FRED
+  institution: Federal Reserve Bank of St. Louis
+  dataset_name: FRED
+  homepage_url: https://fred.stlouisfed.org/
+  endpoint_url: https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}
+  access_method: csv
+  licence_or_terms: FRED terms of use
+  machine_readable: true
+  notes: Individual series identifiers are on source_series_mapping.
+- id: BIS-CBPOL
+  institution: Bank for International Settlements
+  dataset_name: Central bank policy rates (WS_CBPOL)
+  homepage_url: https://data.bis.org/topics/CBPOL
+  endpoint_url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.IN?startPeriod=2012-01-01&format=csv
+  access_method: csv
+  licence_or_terms: BIS statistics terms
+  machine_readable: true
+  notes: India policy rate (RBI repo) is the D.IN series.
+- id: OECD-PRICES
+  institution: OECD (underlying data from MoSPI)
+  dataset_name: OECD Prices, India CPI all-items year-on-year
+  homepage_url: https://data-explorer.oecd.org/
+  endpoint_url: https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/IND.M.N.CPI.PA._T.N.GY?startPeriod=2013-01&format=csv
+  access_method: csv
+  licence_or_terms: OECD data terms
+  machine_readable: true
+  notes: An official-source republish of India CPI y/y. MoSPI remains the canonical compiler for FIN-001.
+- id: MOSPI-WPI
+  institution: Office of the Economic Adviser / MoSPI
+  dataset_name: Wholesale Price Index item and headline series
+  homepage_url: https://esankhyiki.mospi.gov.in/
+  endpoint_url: https://api.mospi.gov.in/api/wpi/getWpiRecords
+  access_method: api
+  licence_or_terms: Government of India open data, as published
+  machine_readable: true
+  notes: Item keys are group|sub_group|item as returned by the official API.
+- id: MOSPI-IIP
+  institution: Ministry of Statistics and Programme Implementation
+  dataset_name: Index of Industrial Production
+  homepage_url: https://esankhyiki.mospi.gov.in/macroindicators?product=iip
+  endpoint_url: https://api.mospi.gov.in/api/iip/getIIPMonthly
+  access_method: api
+  licence_or_terms: Government of India open data, as published
+  machine_readable: true
+  notes: General and manufacturing categories, base year as labelled.
+- id: MOSPI-CPI
+  institution: Ministry of Statistics and Programme Implementation
+  dataset_name: Consumer Price Index
+  homepage_url: https://esankhyiki.mospi.gov.in/
+  endpoint_url: ''
+  access_method: api / press table
+  licence_or_terms: Government of India open data, as published
+  machine_readable: false
+  notes: Canonical compiler for FIN-001. Direct MoSPI ingest is not in the first Sprint 1 adapter set;
+    OECD y/y is the working ingest.
+- id: PPAC
+  institution: Petroleum Planning and Analysis Cell, Ministry of Petroleum and Natural Gas
+  dataset_name: Indian Crude Basket and retail petroleum product prices
+  homepage_url: https://ppac.gov.in/
+  endpoint_url: https://ppac.gov.in/prices/international-prices-of-crude-oil
+  access_method: html / pdf
+  licence_or_terms: Government of India, as published
+  machine_readable: false
+  notes: Official pages confirmed. The Indian Basket page is dynamically rendered; Sprint 1 attempts a
+    fetch and records a gap if a table cannot be parsed. No values are invented.
+- id: RBI-SIBC
+  institution: Reserve Bank of India
+  dataset_name: Sectoral Deployment of Bank Credit
+  homepage_url: https://rbi.org.in/
+  endpoint_url: https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64074
+  access_method: press / pdf / bulletin table
+  licence_or_terms: RBI, as published
+  machine_readable: false
+  notes: Official source for CAP-003, CAP-004, DEM-009 and the Section-42 context for FIN-007. No machine-readable
+    ingest in Sprint 1.
+- id: RBI-OBICUS
+  institution: Reserve Bank of India
+  dataset_name: Order Books, Inventories and Capacity Utilisation Survey
+  homepage_url: https://rbi.org.in/
+  endpoint_url: https://rbi.org.in/SCRIPts/PublicationsView.aspx?id=24087
+  access_method: html / excel
+  licence_or_terms: RBI, as published
+  machine_readable: false
+  notes: Official source for DEM-005, IND-003 and IND-010. No machine-readable ingest in Sprint 1.
+- id: RBI-WALR
+  institution: Reserve Bank of India
+  dataset_name: Lending and Deposit Rates of Scheduled Commercial Banks
+  homepage_url: https://rbi.org.in/
+  endpoint_url: ''
+  access_method: press / table
+  licence_or_terms: RBI, as published
+  machine_readable: false
+  notes: Official source for CAP-002. Ingest not confirmed in Sprint 1.
+- id: RBI-BULLETIN
+  institution: Reserve Bank of India
+  dataset_name: RBI Bulletin (including staff CPI-excluding-food-and-fuel memo)
+  homepage_url: https://rbi.org.in/
+  endpoint_url: ''
+  access_method: pdf / html
+  licence_or_terms: RBI, as published
+  machine_readable: false
+  notes: FIN-003 is an RBI staff calculation, not a MoSPI official series.
+- id: MOSPI-SUT
+  institution: National Accounts Division, MoSPI
+  dataset_name: Supply and Use Tables
+  homepage_url: https://www.mospi.gov.in/publications-reports/innerpage/847
+  endpoint_url: ''
+  access_method: xlsx
+  licence_or_terms: Government of India, as published
+  machine_readable: true
+  notes: TRA-007 is an industry-level annual matrix (SUT 2023-24). No scalar all-India observation is
+    stored in Sprint 1.
+- id: ECB-FRANKFURTER
+  institution: European Central Bank, via the Frankfurter public API
+  dataset_name: USD/INR daily reference rates
+  homepage_url: https://www.frankfurter.app/
+  endpoint_url: https://api.frankfurter.dev/v1/2000-01-01..?base=USD&symbols=INR
+  access_method: api
+  licence_or_terms: Frankfurter / ECB reference rates, as published
+  machine_readable: true
+  notes: Optional daily USD/INR alternate to FRED EXINUS. Not the primary Sprint 1 series.
+- id: CGA
+  institution: Controller General of Accounts
+  dataset_name: Union Government monthly accounts
+  homepage_url: https://cga.nic.in/
+  endpoint_url: ''
+  access_method: press / table
+  licence_or_terms: Government of India, as published
+  machine_readable: false
+  notes: Candidate source for DEM-010 and GOV-009.
+- id: CEA
+  institution: Central Electricity Authority
+  dataset_name: Electricity generation and consumption statistics
+  homepage_url: https://cea.nic.in/
+  endpoint_url: ''
+  access_method: pdf / xlsx
+  licence_or_terms: Government of India, as published
+  machine_readable: false
+  notes: Candidate source for ENE-007 and ENE-009.
+- id: IMD
+  institution: India Meteorological Department
+  dataset_name: Rainfall departure from normal
+  homepage_url: https://mausam.imd.gov.in/
+  endpoint_url: ''
+  access_method: pdf / dashboard
+  licence_or_terms: Government of India, as published
+  machine_readable: false
+  notes: Official construct exists; a stable machine-readable ingest is not confirmed.
+- id: NONE
+  institution: None identified
+  dataset_name: No official series registered
+  homepage_url: ''
+  endpoint_url: ''
+  access_method: none
+  licence_or_terms: ''
+  machine_readable: false
+  notes: Placeholder source for variables whose availability is unknown.

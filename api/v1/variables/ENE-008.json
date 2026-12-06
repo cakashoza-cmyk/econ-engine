@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENE-008",
+"name": "Power supply reliability",
+"family": "ENE",
+"definition": "A named official reliability metric (for example SAIDI/SAIFI or a CEA outage series). No clean national industrial series was identified.",
+"economic_meaning": "Whether industry can run continuously, distinct from the tariff.",
+"unit": "Unknown",
+"measurement_frequency": "unknown",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "unknown",
+"data_reliability": "unvalidated",
+"update_frequency": "unknown",
+"transformation_method": "Not applicable until a series is identified.",
+"historical_coverage": "Unknown. No official series identified.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"No reliable public official series has been identified for this variable.",
+"Current value is Unknown — not zero."
+]
+}

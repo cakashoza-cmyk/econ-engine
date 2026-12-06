@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "DEM-003",
+"name": "Urban consumption growth",
+"family": "DEM",
+"definition": "No official monthly 'urban consumption' series is registered. Urban CPI or durables sales are not this construct and may be shown only as labelled proxies.",
+"economic_meaning": "Growth of consumption in urban India, as a named official construct if one is later mapped.",
+"unit": "Unknown as named",
+"measurement_frequency": "unknown as named",
+"geographic_applicability": "India, urban",
+"product_or_grade": "",
+"data_availability": "proxy_only",
+"data_reliability": "low",
+"update_frequency": "unknown as named",
+"transformation_method": "Do not treat urban CPI as consumption growth.",
+"historical_coverage": "No direct official series identified.",
+"is_proxy": 1,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"Only a labelled proxy series exists; it is not the underlying construct.",
+"Current value is Unknown — not zero."
+]
+}

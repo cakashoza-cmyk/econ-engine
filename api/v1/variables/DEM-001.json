@@ -1,0 +1,103 @@
+{
+"example": false,
+"variable": {
+"variable_id": "DEM-001",
+"name": "Private final consumption expenditure",
+"family": "DEM",
+"definition": "MoSPI National Accounts private final consumption expenditure, real or nominal as labelled on the series. Quarterly, not monthly.",
+"economic_meaning": "Household and NPISH consumption in the official national accounts.",
+"unit": "INR crore, or growth, as labelled",
+"measurement_frequency": "quarterly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "quarterly",
+"transformation_method": "None. Real and nominal are separate series if both are mapped.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"pfce\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"pfce"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-CAP002-DEM001",
+"source_variable_id": "CAP-002",
+"dest_variable_id": "DEM-001",
+"source_name": "Weighted average lending rate",
+"dest_name": "Private final consumption expenditure",
+"direction": "negative",
+"mechanism": "Higher borrowing costs can weigh on interest-sensitive private consumption, with a lag.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to four quarters",
+"time_lag_min_days": 90,
+"time_lag_max_days": 365,
+"conditions": [],
+"classification": "outcome",
+"network": "monetary_credit",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard consumption channel. Many other drivers of PFCE exist."
+}
+],
+"downstream": [
+{
+"edge_id": "E-DEM001-DEM005",
+"source_variable_id": "DEM-001",
+"dest_variable_id": "DEM-005",
+"source_name": "Private final consumption expenditure",
+"dest_name": "Manufacturing order growth",
+"direction": "positive",
+"mechanism": "Stronger private consumption supports manufacturing orders, with a lag and only for consumption-facing industry.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to six months",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [],
+"classification": "root",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Demand-to-orders channel. DEM-005 is a manufacturing survey, not a census."
+},
+{
+"edge_id": "E-DEM001-IND010",
+"source_variable_id": "DEM-001",
+"dest_variable_id": "IND-010",
+"source_name": "Private final consumption expenditure",
+"dest_name": "Inventory-to-sales ratio",
+"direction": "negative",
+"mechanism": "A rise in demand tends to draw down the inventory-to-sales ratio; a demand slowdown tends to raise it, if production adjusts slowly.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to two quarters",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [],
+"classification": "intermediate",
+"network": "demand_capacity",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard inventory cycle. IND-010 is a survey ratio."
+}
+],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

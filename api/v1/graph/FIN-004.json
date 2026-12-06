@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "FIN-004",
+"from_name": "M3 money supply growth",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

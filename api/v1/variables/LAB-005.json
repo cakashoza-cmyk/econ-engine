@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LAB-005",
+"name": "Manufacturing employment",
+"family": "LAB",
+"definition": "Employment in manufacturing from one named source (PLFS, ASI, or EPFO payroll). The sources are not interchangeable.",
+"economic_meaning": "How many people work in manufacturing, as measured by the chosen official source.",
+"unit": "persons or as published",
+"measurement_frequency": "quarterly or annual",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "medium",
+"update_frequency": "quarterly or annual",
+"transformation_method": "None, once the source is chosen.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

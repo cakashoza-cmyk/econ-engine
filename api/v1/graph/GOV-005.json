@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "GOV-005",
+"from_name": "PLI incentive disbursement",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

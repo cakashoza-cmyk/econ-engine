@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "GOV-009",
+"from_name": "Fiscal deficit",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

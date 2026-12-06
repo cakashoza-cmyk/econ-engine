@@ -1,0 +1,67 @@
+{
+"example": false,
+"from_variable": "FIN-010",
+"from_name": "Corporate payment delays",
+"paths": [
+{
+"edges": [
+"E-FIN010-CAP003"
+],
+"nodes": [
+"FIN-010",
+"CAP-003"
+],
+"names": [
+"Corporate payment delays",
+"MSME credit growth"
+],
+"directions": [
+"conditional"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "CAP-003",
+"destination_name": "MSME credit growth",
+"direction": "conditional",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"Sign is conditional; origin series is Unknown."
+],
+"overlap_group": "liquidity_wc"
+},
+{
+"edges": [
+"E-FIN010-FIN008"
+],
+"nodes": [
+"FIN-010",
+"FIN-008"
+],
+"names": [
+"Corporate payment delays",
+"Corporate interest coverage"
+],
+"directions": [
+"negative"
+],
+"accumulated_lag_label": "30-180 days",
+"destination": "FIN-008",
+"destination_name": "Corporate interest coverage",
+"direction": "negative",
+"qualitative_strength": "low",
+"evidence_class": "inference",
+"conditions_applied": [
+"Neither end has an official timely series; the edge is recorded for the network and remains unvalidated."
+],
+"overlap_group": "liquidity_wc"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "low",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENV-005",
+"name": "Air pollution levels",
+"family": "ENV",
+"definition": "CPCB / CAQMS air quality, with the pollutant named (for example PM2.5) and the station or city average stated.",
+"economic_meaning": "Measured outdoor air pollution, relevant for health and some environmental compliance.",
+"unit": "micrograms per cubic metre, or official AQI, as labelled",
+"measurement_frequency": "daily",
+"geographic_applicability": "India, station or city as specified",
+"product_or_grade": "Named pollutant",
+"data_availability": "available_unverified",
+"data_reliability": "medium",
+"update_frequency": "daily",
+"transformation_method": "None, once mapped. Do not invent a national composite.",
+"historical_coverage": "CPCB; no ingest in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

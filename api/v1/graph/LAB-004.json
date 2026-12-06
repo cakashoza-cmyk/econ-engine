@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LAB-004",
+"from_name": "Unemployment rate",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

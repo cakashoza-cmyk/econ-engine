@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "DEM-003",
+"from_name": "Urban consumption growth",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

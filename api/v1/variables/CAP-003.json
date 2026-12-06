@@ -1,0 +1,83 @@
+{
+"example": false,
+"variable": {
+"variable_id": "CAP-003",
+"name": "MSME credit growth",
+"family": "CAP",
+"definition": "Year-on-year growth of Priority Sector 'Micro and Small Enterprises' plus 'Medium Enterprises' from the RBI Sectoral Deployment of Bank Credit (SIBC return, about 95 percent of SCB non-food credit). Not total bank credit (FIN-007) and not only 'micro and small' under Industry.",
+"economic_meaning": "How fast bank credit to MSMEs is growing, on the official priority-sector definition.",
+"unit": "percent y/y",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_verified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "Sum of the two official outstanding legs, then official or derived y/y; the method is recorded on the series. Sprint 1 may not ingest this until a machine-readable table is confirmed.",
+"historical_coverage": "RBI Sectoral Deployment monthly releases.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"msme_credit\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"msme_credit"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-CAP002-CAP003",
+"source_variable_id": "CAP-002",
+"dest_variable_id": "CAP-003",
+"source_name": "Weighted average lending rate",
+"dest_name": "MSME credit growth",
+"direction": "negative",
+"mechanism": "Higher lending rates raise the cost of MSME borrowing and can slow MSME credit growth, with a lag.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to three quarters",
+"time_lag_min_days": 90,
+"time_lag_max_days": 270,
+"conditions": [],
+"classification": "intermediate",
+"network": "monetary_credit",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard credit-demand channel. Other supply and guarantee-scheme conditions also bind."
+},
+{
+"edge_id": "E-FIN010-CAP003",
+"source_variable_id": "FIN-010",
+"dest_variable_id": "CAP-003",
+"source_name": "Corporate payment delays",
+"dest_name": "MSME credit growth",
+"direction": "conditional",
+"mechanism": "Payment delays can raise working-capital borrowing need among MSMEs and show up in MSME credit, or they can lead to tighter lending if risk rises. The sign is therefore conditional.",
+"strength": "low",
+"sensitivity_coefficient": null,
+"lag_label": "about one to two quarters",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"Sign is conditional; origin series is Unknown."
+],
+"classification": "intermediate",
+"network": "liquidity_wc",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Working-capital borrowing channel in the PRD. Origin series is Unknown."
+}
+],
+"downstream": [],
+"gaps": [
+"The official source is verified, but this build stored no live observation (the fetcher failed or the source is not machine-readable).",
+"Current value is Unknown — not zero."
+]
+}

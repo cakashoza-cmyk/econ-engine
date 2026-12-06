@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LOG-005",
+"from_name": "Port container throughput",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,123 @@
+{
+"example": false,
+"from_variable": "ENE-001",
+"from_name": "Brent crude price",
+"paths": [
+{
+"edges": [
+"E-ENE001-COM006"
+],
+"nodes": [
+"ENE-001",
+"COM-006"
+],
+"names": [
+"Brent crude price",
+"Polyester filament yarn prices"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "30-90 days",
+"destination": "COM-006",
+"destination_name": "Polyester filament yarn prices",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"PTA and MEG have no official India Rs/kg series; this path is incomplete as official evidence."
+],
+"overlap_group": "energy_commodity"
+},
+{
+"edges": [
+"E-ENE001-COM008"
+],
+"nodes": [
+"ENE-001",
+"COM-008"
+],
+"names": [
+"Brent crude price",
+"Industrial chemical input prices"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "30-90 days",
+"destination": "COM-008",
+"destination_name": "Industrial chemical input prices",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"Transmission runs through intermediates (including PTA and MEG) that have no official India Rs/kg series in this register."
+],
+"overlap_group": "energy_commodity"
+},
+{
+"edges": [
+"E-ENE001-COM008",
+"E-COM008-COM006"
+],
+"nodes": [
+"ENE-001",
+"COM-008",
+"COM-006"
+],
+"names": [
+"Brent crude price",
+"Industrial chemical input prices",
+"Polyester filament yarn prices"
+],
+"directions": [
+"positive",
+"positive"
+],
+"accumulated_lag_label": "37-150 days",
+"destination": "COM-006",
+"destination_name": "Polyester filament yarn prices",
+"direction": "positive",
+"qualitative_strength": "medium",
+"evidence_class": "inference",
+"conditions_applied": [
+"Transmission runs through intermediates (including PTA and MEG) that have no official India Rs/kg series in this register."
+],
+"overlap_group": "energy_commodity"
+},
+{
+"edges": [
+"E-ENE001-ENE010"
+],
+"nodes": [
+"ENE-001",
+"ENE-010"
+],
+"names": [
+"Brent crude price",
+"Petroleum product prices"
+],
+"directions": [
+"positive"
+],
+"accumulated_lag_label": "0-30 days",
+"destination": "ENE-010",
+"destination_name": "Petroleum product prices",
+"direction": "positive",
+"qualitative_strength": "high",
+"evidence_class": "inference",
+"conditions_applied": [
+"Pass-through is not automatic; official taxes and pricing policy can delay or mute the move."
+],
+"overlap_group": "energy_commodity"
+}
+],
+"combined_impact": {
+"method": "max_ordinal_within_overlap_group",
+"score": "high",
+"numeric_coefficient": null,
+"note": "Qualitative only. Overlapping paths are not added together."
+},
+"feedback_loops": [],
+"skipped_edges": []
+}

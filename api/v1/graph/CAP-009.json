@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "CAP-009",
+"from_name": "Equity capital raised",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

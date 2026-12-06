@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "CAP-004",
+"from_name": "Industrial credit growth",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

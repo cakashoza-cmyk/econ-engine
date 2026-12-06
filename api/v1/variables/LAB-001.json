@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LAB-001",
+"name": "Average industrial wages",
+"family": "LAB",
+"definition": "Average wages in industry, from a named official survey (ASI annual or PLFS earnings quarterly). Not a monthly factory-gate series unless one is mapped.",
+"economic_meaning": "Labour-cost pressure in industry.",
+"unit": "INR, as published",
+"measurement_frequency": "annual or quarterly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "medium",
+"update_frequency": "annual or quarterly",
+"transformation_method": "None, once the survey is chosen and mapped.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"wages\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"wages"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENV-010",
+"name": "Crop yield",
+"family": "ENV",
+"definition": "Ministry of Agriculture / DES crop yield, distinct from production (ENV-009), with the crop and season named.",
+"economic_meaning": "Official output per area, a productivity and monsoon-outcome measure.",
+"unit": "kg per hectare, or as published",
+"measurement_frequency": "seasonal",
+"geographic_applicability": "India",
+"product_or_grade": "Named crop",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "seasonal",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "Official estimates; no ingest in Sprint 1.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"crop_yield\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"crop_yield"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

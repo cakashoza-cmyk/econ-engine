@@ -1,0 +1,2362 @@
+{
+"generated_ist": "2026-12-06 09:14",
+"counts": {
+"variables": 120,
+"available_verified": 28,
+"available_unverified": 47,
+"proxy_only": 14,
+"unknown": 31,
+"with_live_data": 20,
+"series": 24,
+"edges": 32
+},
+"variables": [
+{
+"id": "CAP-001",
+"name": "RBI repo rate",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "percent per annum",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"repo"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-19",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 5.5,
+"unit": "percent per annum",
+"quality_flag": "publication_date_unknown,stale",
+"is_missing": 0
+},
+"primary_series_id": "BIS-IN-REPO",
+"n_series": 1,
+"upstream": [
+"FIN-001"
+],
+"downstream": [
+"CAP-002"
+]
+},
+{
+"id": "CAP-002",
+"name": "Weighted average lending rate",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "percent per annum",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"walr"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-001"
+],
+"downstream": [
+"CAP-003",
+"CAP-004",
+"DEM-001",
+"DEM-002",
+"DEM-009",
+"FIN-007",
+"FIN-008"
+]
+},
+{
+"id": "CAP-003",
+"name": "MSME credit growth",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "percent y/y",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"msme_credit"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-002",
+"FIN-010"
+],
+"downstream": []
+},
+{
+"id": "CAP-004",
+"name": "Industrial credit growth",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "percent y/y",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"industrial_credit"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-002"
+],
+"downstream": []
+},
+{
+"id": "CAP-005",
+"name": "Corporate bond yield",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "percent per annum",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "CAP-006",
+"name": "Credit-deposit ratio",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "percent",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"cd_ratio"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "CAP-007",
+"name": "Banking system liquidity",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "INR crore, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"liquidity"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "CAP-008",
+"name": "External commercial borrowing cost",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "Unknown as official",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [
+"ecb_cost"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "CAP-009",
+"name": "Equity capital raised",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "INR crore",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "CAP-010",
+"name": "Corporate debt issuance",
+"family": "CAP",
+"family_name": "Capital and credit",
+"unit": "INR crore",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-001",
+"name": "Steel prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "index (WPI)",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"steel",
+"hrc_steel"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 98.6,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-HRC",
+"n_series": 1,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-002",
+"name": "Aluminium prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "USD per tonne",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"alu",
+"aluminium"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 3093.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WB-PINK-ALUMINUM",
+"n_series": 1,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-003",
+"name": "Copper prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "USD per tonne",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"copper"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 13109.0,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+"primary_series_id": "WB-PINK-COPPER",
+"n_series": 1,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-004",
+"name": "Cotton prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "index (WPI) or USD (Cotton A), as labelled on the series",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"cotton",
+"raw_cotton"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-RAW-COTTON",
+"n_series": 2,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-005",
+"name": "Polyester staple fibre prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "Unknown as official (proxy: WPI yarn index)",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [
+"psf"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-POLY-YARN-PROXY-PSF",
+"n_series": 1,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-006",
+"name": "Polyester filament yarn prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "index (WPI)",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"polyester",
+"polyester_yarn",
+"poy_fdy"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 122.2,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-POLY-YARN",
+"n_series": 1,
+"upstream": [
+"COM-008",
+"ENE-001"
+],
+"downstream": []
+},
+{
+"id": "COM-007",
+"name": "Viscose staple fibre prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [
+"vsf"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-008",
+"name": "Industrial chemical input prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "index (WPI basket proxy)",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [
+"chemicals"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 121.7,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-PP",
+"n_series": 1,
+"upstream": [
+"ENE-001"
+],
+"downstream": [
+"COM-006"
+]
+},
+{
+"id": "COM-009",
+"name": "Cement prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "index (WPI)",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"cement"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 98.1,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-OPC",
+"n_series": 1,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "COM-010",
+"name": "Fertiliser prices",
+"family": "COM",
+"family_name": "Commodities",
+"unit": "USD per tonne",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"fertiliser"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 414.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WB-PINK-UREA",
+"n_series": 2,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "DEM-001",
+"name": "Private final consumption expenditure",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "INR crore, or growth, as labelled",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"pfce"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-002"
+],
+"downstream": [
+"DEM-005",
+"IND-010"
+]
+},
+{
+"id": "DEM-002",
+"name": "Gross fixed capital formation",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "INR crore, or growth, as labelled",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"gfcf"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-002"
+],
+"downstream": [
+"IND-006"
+]
+},
+{
+"id": "DEM-003",
+"name": "Urban consumption growth",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "Unknown as named",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "DEM-004",
+"name": "Rural consumption growth",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "Unknown as named",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "DEM-005",
+"name": "Manufacturing order growth",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "percent",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"orders"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"DEM-001"
+],
+"downstream": [
+"IND-003",
+"IND-010"
+]
+},
+{
+"id": "DEM-006",
+"name": "Consumer durables sales",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "as published on the chosen series",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "DEM-007",
+"name": "Passenger vehicle sales",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "units, or growth",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"pv_sales"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "DEM-008",
+"name": "Two-wheeler sales",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "units, or growth",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "DEM-009",
+"name": "Retail credit growth",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "percent y/y",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"retail_credit"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-002"
+],
+"downstream": []
+},
+{
+"id": "DEM-010",
+"name": "Government capital expenditure",
+"family": "DEM",
+"family_name": "Demand",
+"unit": "INR crore",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"gov_capex"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENE-001",
+"name": "Brent crude price",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "USD per barrel",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"brent",
+"brent_crude"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 95.3,
+"unit": "USD per barrel",
+"quality_flag": "publication_date_unknown,outlier",
+"is_missing": 0
+},
+"primary_series_id": "WB-PINK-BRENT",
+"n_series": 2,
+"upstream": [],
+"downstream": [
+"COM-006",
+"COM-008",
+"ENE-010"
+]
+},
+{
+"id": "ENE-002",
+"name": "Indian crude basket",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "USD per barrel",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"indian_crude_basket"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": "PPAC-ICB",
+"n_series": 1,
+"upstream": [],
+"downstream": [
+"ENE-010"
+]
+},
+{
+"id": "ENE-003",
+"name": "Natural gas price",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "USD per million BTU",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"natgas",
+"lng"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 16.66,
+"unit": "USD per million BTU",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WB-PINK-LNG-JAPAN",
+"n_series": 1,
+"upstream": [],
+"downstream": [
+"ENE-006"
+]
+},
+{
+"id": "ENE-004",
+"name": "Domestic coal price",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "index (WPI, base labelled on the series)",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"coal"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 97.0,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-NONCOKING-COAL",
+"n_series": 1,
+"upstream": [
+"ENE-005"
+],
+"downstream": [
+"ENE-006"
+]
+},
+{
+"id": "ENE-005",
+"name": "International coal price",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "USD per tonne",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"coal_international"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 146.4,
+"unit": "USD per tonne",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WB-PINK-COAL-AUS",
+"n_series": 1,
+"upstream": [],
+"downstream": [
+"ENE-004"
+]
+},
+{
+"id": "ENE-006",
+"name": "Industrial electricity tariff",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "index (WPI proxy)",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [
+"power"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 93.9,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "WPI-THERMAL-POWER",
+"n_series": 1,
+"upstream": [
+"ENE-003",
+"ENE-004"
+],
+"downstream": []
+},
+{
+"id": "ENE-007",
+"name": "Industrial power consumption",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "GWh or as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENE-008",
+"name": "Power supply reliability",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENE-009",
+"name": "Renewable share in electricity generation",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "percent of generation",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENE-010",
+"name": "Petroleum product prices",
+"family": "ENE",
+"family_name": "Energy",
+"unit": "INR per litre",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"petroleum_products"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"ENE-001",
+"ENE-002"
+],
+"downstream": []
+},
+{
+"id": "ENV-001",
+"name": "Rainfall deviation",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "percent departure from normal, or mm vs normal, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"monsoon",
+"rainfall"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-002",
+"name": "Reservoir storage",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "percent of live capacity, or BCM, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"reservoirs"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-003",
+"name": "Groundwater levels",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "as published (metres below ground level, or official index)",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-004",
+"name": "Water stress index",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "Unknown as a regular official series",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-005",
+"name": "Air pollution levels",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "micrograms per cubic metre, or official AQI, as labelled",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-006",
+"name": "Industrial pollution compliance",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-007",
+"name": "Carbon emission intensity",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "Unknown as a monthly official series",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-008",
+"name": "Extreme weather disruption days",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-009",
+"name": "Agricultural production",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "tonnes, or as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"agri_production"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "ENV-010",
+"name": "Crop yield",
+"family": "ENV",
+"family_name": "Environment",
+"unit": "kg per hectare, or as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"crop_yield"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "FIN-001",
+"name": "CPI inflation",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "index, or percent y/y as labelled on the series",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"cpi"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 6.093432,
+"unit": "percent y/y",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "OECD-IND-CPI-YOY",
+"n_series": 1,
+"upstream": [],
+"downstream": [
+"CAP-001"
+]
+},
+{
+"id": "FIN-002",
+"name": "WPI inflation",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "index, or percent y/y as labelled",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"wpi"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "FIN-003",
+"name": "Core inflation",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "percent y/y",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"core_inflation"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "FIN-004",
+"name": "M3 money supply growth",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "percent y/y",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"m3"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "FIN-005",
+"name": "Current account deficit",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "USD billion, or percent of GDP, as labelled",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"cad"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "FIN-006",
+"name": "Banking system deposit growth",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "percent y/y",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"deposit_growth"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "FIN-007",
+"name": "Banking system credit growth",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "percent y/y",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"bank_credit"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-002"
+],
+"downstream": []
+},
+{
+"id": "FIN-008",
+"name": "Corporate interest coverage",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "Unknown as official",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"CAP-002",
+"FIN-010"
+],
+"downstream": []
+},
+{
+"id": "FIN-009",
+"name": "Corporate leverage",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "Unknown as official",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "FIN-010",
+"name": "Corporate payment delays",
+"family": "FIN",
+"family_name": "Financial conditions",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [
+"payment_delays"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"IND-010"
+],
+"downstream": [
+"CAP-003",
+"FIN-008"
+]
+},
+{
+"id": "GOV-001",
+"name": "GST collection",
+"family": "GOV",
+"family_name": "Government",
+"unit": "INR crore",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"gst"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-002",
+"name": "GST rate changes",
+"family": "GOV",
+"family_name": "Government",
+"unit": "event",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-003",
+"name": "Customs duty changes",
+"family": "GOV",
+"family_name": "Government",
+"unit": "event",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-004",
+"name": "Industrial subsidy disbursement",
+"family": "GOV",
+"family_name": "Government",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-005",
+"name": "PLI incentive disbursement",
+"family": "GOV",
+"family_name": "Government",
+"unit": "INR crore, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"pli"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-006",
+"name": "Environmental compliance cost",
+"family": "GOV",
+"family_name": "Government",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-007",
+"name": "Industrial approvals timeline",
+"family": "GOV",
+"family_name": "Government",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-008",
+"name": "Government infrastructure spending",
+"family": "GOV",
+"family_name": "Government",
+"unit": "INR crore",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"infra_spending"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-009",
+"name": "Fiscal deficit",
+"family": "GOV",
+"family_name": "Government",
+"unit": "INR crore, or percent of GDP if officially published as such",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"fiscal_deficit"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "GOV-010",
+"name": "Government procurement orders",
+"family": "GOV",
+"family_name": "Government",
+"unit": "INR crore, as on the series",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "IND-001",
+"name": "Index of Industrial Production",
+"family": "IND",
+"family_name": "Industry",
+"unit": "index, or y/y percent if a growth series is mapped",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"iip"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 126.3,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "MOSPI-IIP-GENERAL",
+"n_series": 1,
+"upstream": [
+"IND-003"
+],
+"downstream": []
+},
+{
+"id": "IND-002",
+"name": "Manufacturing production index",
+"family": "IND",
+"family_name": "Industry",
+"unit": "index, or y/y percent if a growth series is mapped",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "IND-003",
+"name": "Manufacturing capacity utilisation",
+"family": "IND",
+"family_name": "Industry",
+"unit": "percent",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"capacity_utilisation"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"DEM-005"
+],
+"downstream": [
+"IND-001",
+"IND-006"
+]
+},
+{
+"id": "IND-004",
+"name": "New industrial capacity commissioned",
+"family": "IND",
+"family_name": "Industry",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "IND-005",
+"name": "Announced industrial investment",
+"family": "IND",
+"family_name": "Industry",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "IND-006",
+"name": "Actual industrial capital expenditure",
+"family": "IND",
+"family_name": "Industry",
+"unit": "INR crore, as on the proxy series",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"DEM-002",
+"IND-003"
+],
+"downstream": []
+},
+{
+"id": "IND-007",
+"name": "Manufacturing PMI",
+"family": "IND",
+"family_name": "Industry",
+"unit": "diffusion index, 50 = no change, as published by the compiler",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [
+"pmi"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "IND-008",
+"name": "Industrial closures",
+"family": "IND",
+"family_name": "Industry",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "IND-009",
+"name": "Machinery imports",
+"family": "IND",
+"family_name": "Industry",
+"unit": "USD million, or INR, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "IND-010",
+"name": "Inventory-to-sales ratio",
+"family": "IND",
+"family_name": "Industry",
+"unit": "percent",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"inventory_sales"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"DEM-001",
+"DEM-005"
+],
+"downstream": [
+"FIN-010"
+]
+},
+{
+"id": "LAB-001",
+"name": "Average industrial wages",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "INR, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"wages"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-002",
+"name": "Minimum wages",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "INR per day or month, as notified",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-003",
+"name": "Labour force participation rate",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "percent",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"lfpr"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-004",
+"name": "Unemployment rate",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "percent",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"unemployment"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-005",
+"name": "Manufacturing employment",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "persons or as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-006",
+"name": "Industrial labour productivity",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "derived ratio",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-007",
+"name": "Skilled labour availability",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [
+"skilled_labour"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-008",
+"name": "Labour turnover",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-009",
+"name": "Employee compensation growth",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "percent or INR, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LAB-010",
+"name": "Contract labour share",
+"family": "LAB",
+"family_name": "Labour",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-001",
+"name": "Road freight cost",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "Unknown as official",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [
+"road_freight"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-002",
+"name": "Rail freight cost",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "as in the tariff (for example INR per tonne-km), by class",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"rail_freight"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-003",
+"name": "Container freight index",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "index, as published",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [
+"container_freight",
+"freight"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 572.968,
+"unit": "index",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "FRED-PCU483111483111",
+"n_series": 1,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-004",
+"name": "Port cargo throughput",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "tonnes",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-005",
+"name": "Port container throughput",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "TEU",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-006",
+"name": "Railway freight volume",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "tonnes",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-007",
+"name": "Logistics cost as percentage of GDP",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "percent of GDP",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-008",
+"name": "Industrial water tariff",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "Unknown as a national series",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-009",
+"name": "Industrial water availability",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "as on the proxy series, if used",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "LOG-010",
+"name": "Industrial infrastructure occupancy",
+"family": "LOG",
+"family_name": "Logistics",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-001",
+"name": "Industrial automation penetration",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-002",
+"name": "Capital expenditure per unit of capacity",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-003",
+"name": "Machinery energy efficiency",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-004",
+"name": "Production yield",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-005",
+"name": "Manufacturing defect rate",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-006",
+"name": "R&D expenditure",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "INR crore",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-007",
+"name": "Technology import dependence",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "as on the proxy series",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-008",
+"name": "Machinery replacement cycle",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-009",
+"name": "Digital adoption in manufacturing",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TEC-010",
+"name": "Output per machine-hour",
+"family": "TEC",
+"family_name": "Technology",
+"unit": "Unknown",
+"data_availability": "unknown",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TRA-001",
+"name": "USD/INR",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "INR per USD",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"usdinr",
+"usd_inr"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 93.9027,
+"unit": "INR per USD",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+"primary_series_id": "FRED-EXINUS",
+"n_series": 1,
+"upstream": [],
+"downstream": [
+"TRA-002",
+"TRA-003",
+"TRA-004"
+]
+},
+{
+"id": "TRA-002",
+"name": "Real effective exchange rate",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "index",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"reer"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"TRA-001"
+],
+"downstream": []
+},
+{
+"id": "TRA-003",
+"name": "Merchandise exports",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "USD, as published on the series",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"exports",
+"india_exports"
+],
+"has_live_data": true,
+"latest": {
+"observation_date": "2026-09-30",
+"publication_date": "2026-12-06",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 44367690000.0,
+"unit": "USD",
+"quality_flag": "publication_date_unknown,stale",
+"is_missing": 0
+},
+"primary_series_id": "FRED-XTEXVA01INM667S",
+"n_series": 1,
+"upstream": [
+"TRA-001"
+],
+"downstream": [
+"TRA-005"
+]
+},
+{
+"id": "TRA-004",
+"name": "Merchandise imports",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "USD, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"imports"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"TRA-001"
+],
+"downstream": [
+"TRA-005"
+]
+},
+{
+"id": "TRA-005",
+"name": "Trade deficit",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "USD, as on the parent series",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"trade_deficit"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [
+"TRA-003",
+"TRA-004"
+],
+"downstream": []
+},
+{
+"id": "TRA-006",
+"name": "Import dependency by commodity",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "percent, derived",
+"data_availability": "proxy_only",
+"is_proxy": true,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TRA-007",
+"name": "Export dependency by industry",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "share of industry output",
+"data_availability": "available_verified",
+"is_proxy": false,
+"aliases": [
+"export_dependency"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TRA-008",
+"name": "Customs duty rates",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "percent ad valorem, or as notified",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"customs_duty"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TRA-009",
+"name": "Trade restrictions and tariffs",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "event / qualitative",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+},
+{
+"id": "TRA-010",
+"name": "FDI inflows",
+"family": "TRA",
+"family_name": "Trade and currency",
+"unit": "USD million, or INR, as published",
+"data_availability": "available_unverified",
+"is_proxy": false,
+"aliases": [
+"fdi"
+],
+"has_live_data": false,
+"latest": null,
+"primary_series_id": null,
+"n_series": 0,
+"upstream": [],
+"downstream": []
+}
+]
+}

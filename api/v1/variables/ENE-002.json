@@ -1,0 +1,85 @@
+{
+"example": false,
+"variable": {
+"variable_id": "ENE-002",
+"name": "Indian crude basket",
+"family": "ENE",
+"definition": "PPAC Indian Basket crude price, distinct from Brent.",
+"economic_meaning": "The official India-relevant crude cost benchmark. Do not treat ENE-001 as a substitute without labelling it a proxy.",
+"unit": "USD per barrel",
+"measurement_frequency": "daily",
+"geographic_applicability": "India (import basket)",
+"product_or_grade": "Indian Basket (PPAC composition)",
+"data_availability": "available_verified",
+"data_reliability": "high",
+"update_frequency": "daily / monthly averages",
+"transformation_method": "None. Official publication date may be Unknown if the page does not expose it; the pull date is then stored as publication_date and flagged.",
+"historical_coverage": "PPAC publishes a current-year monthly table; a stable machine-readable history is not confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"indian_crude_basket\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"indian_crude_basket"
+],
+"series": [
+{
+"source_series_id": "PPAC-ICB",
+"variable_id": "ENE-002",
+"source_id": "PPAC",
+"series_identifier": "Indian Basket",
+"series_name": "PPAC Indian Crude Basket",
+"unit_native": "USD per barrel",
+"frequency": "daily",
+"geography": "India",
+"product_or_grade": "Indian Basket",
+"is_primary": 1,
+"is_proxy": 0,
+"transformation_to_canonical": "None, if a table can be parsed; otherwise no observations are stored",
+"ingest_adapter": "ppac_icb",
+"ingest_key": "Indian Basket",
+"start_date": null,
+"end_date": null,
+"status": "active",
+"last_updated_at": "2026-12-06 09:14",
+"n": 0,
+"latest": null
+}
+],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [
+{
+"edge_id": "E-ENE002-ENE010",
+"source_variable_id": "ENE-002",
+"dest_variable_id": "ENE-010",
+"source_name": "Indian crude basket",
+"dest_name": "Petroleum product prices",
+"direction": "positive",
+"mechanism": "The Indian Basket is the official India-relevant crude cost benchmark and is the more direct crude driver of Indian product prices than Brent.",
+"strength": "high",
+"sensitivity_coefficient": null,
+"lag_label": "days to about one month",
+"time_lag_min_days": 0,
+"time_lag_max_days": 30,
+"conditions": [
+"Same policy-mute condition as the Brent-to-product link."
+],
+"classification": "root",
+"network": "energy_commodity",
+"evidence_class": "inference",
+"confidence": "medium",
+"validation_status": "pending",
+"source_reference": "PPAC publishes both the Indian Basket and RSP series. No coefficient is estimated."
+}
+],
+"gaps": [
+"The official source is verified, but this build stored no live observation (the fetcher failed or the source is not machine-readable).",
+"Current value is Unknown — not zero."
+]
+}

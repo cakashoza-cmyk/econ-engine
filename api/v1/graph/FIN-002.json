@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "FIN-002",
+"from_name": "WPI inflation",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TEC-010",
+"from_name": "Output per machine-hour",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

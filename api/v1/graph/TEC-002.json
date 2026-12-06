@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TEC-002",
+"from_name": "Capital expenditure per unit of capacity",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

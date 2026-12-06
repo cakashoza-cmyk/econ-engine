@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "TRA-008",
+"from_name": "Customs duty rates",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

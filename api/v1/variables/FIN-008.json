@@ -1,0 +1,83 @@
+{
+"example": false,
+"variable": {
+"variable_id": "FIN-008",
+"name": "Corporate interest coverage",
+"family": "FIN",
+"definition": "Aggregate corporate interest coverage. No official timely all-India series was identified. A listed-firm sample would be a labelled proxy, not the construct.",
+"economic_meaning": "How comfortably firms can pay interest from earnings.",
+"unit": "Unknown as official",
+"measurement_frequency": "unknown",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "unknown",
+"data_reliability": "unvalidated",
+"update_frequency": "unknown",
+"transformation_method": "Not applicable as an official aggregate.",
+"historical_coverage": "Unknown. No official timely series identified.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-CAP002-FIN008",
+"source_variable_id": "CAP-002",
+"dest_variable_id": "FIN-008",
+"source_name": "Weighted average lending rate",
+"dest_name": "Corporate interest coverage",
+"direction": "negative",
+"mechanism": "Higher lending rates raise interest expense and, other things equal, can lower interest coverage.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to two quarters",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"FIN-008 has no official timely series."
+],
+"classification": "outcome",
+"network": "liquidity_wc",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard coverage-ratio arithmetic, if official coverage existed. FIN-008 is Unknown as an official aggregate."
+},
+{
+"edge_id": "E-FIN010-FIN008",
+"source_variable_id": "FIN-010",
+"dest_variable_id": "FIN-008",
+"source_name": "Corporate payment delays",
+"dest_name": "Corporate interest coverage",
+"direction": "negative",
+"mechanism": "Payment delays tighten cash and can weaken interest coverage. Both variables lack official timely aggregates in this register.",
+"strength": "low",
+"sensitivity_coefficient": null,
+"lag_label": "about one to two quarters",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"Neither end has an official timely series; the edge is recorded for the network and remains unvalidated."
+],
+"classification": "outcome",
+"network": "liquidity_wc",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Working-capital chain in the PRD. Both ends are Unknown as official series."
+}
+],
+"downstream": [],
+"gaps": [
+"No reliable public official series has been identified for this variable.",
+"Current value is Unknown — not zero."
+]
+}

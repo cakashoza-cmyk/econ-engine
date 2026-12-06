@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENV-009",
+"from_name": "Agricultural production",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "IND-005",
+"from_name": "Announced industrial investment",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

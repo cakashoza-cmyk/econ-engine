@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENV-004",
+"from_name": "Water stress index",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

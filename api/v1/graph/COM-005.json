@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "COM-005",
+"from_name": "Polyester staple fibre prices",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

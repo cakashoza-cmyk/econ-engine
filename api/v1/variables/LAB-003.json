@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LAB-003",
+"name": "Labour force participation rate",
+"family": "LAB",
+"definition": "MoSPI Periodic Labour Force Survey labour-force participation rate, with the official definition (usual status or current weekly status) stated on the series.",
+"economic_meaning": "Share of the working-age population in the labour force.",
+"unit": "percent",
+"measurement_frequency": "quarterly",
+"geographic_applicability": "India (rural/urban if specified on the series)",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "quarterly / annual",
+"transformation_method": "None.",
+"historical_coverage": "PLFS from the start of the official series, once ingested.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"lfpr\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"lfpr"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

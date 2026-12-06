@@ -1,0 +1,36 @@
+{
+"example": false,
+"variable": {
+"variable_id": "CAP-010",
+"name": "Corporate debt issuance",
+"family": "CAP",
+"definition": "Corporate bond or debenture issuance, from a named official compiler, with the market stated.",
+"economic_meaning": "How much debt companies are raising in the bond market.",
+"unit": "INR crore",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "medium",
+"update_frequency": "monthly",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

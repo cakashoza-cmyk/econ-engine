@@ -1,0 +1,2611 @@
+title: Economic Intelligence Engine — canonical variable register
+version: '1.0'
+updated: '2026-12-06'
+note: 'Taxonomy and availability only. This file contains no observations. Availability: available_verified,
+  available_unverified, proxy_only, unknown.'
+variables:
+- id: ENE-001
+  name: Brent crude price
+  family: ENE
+  definition: Spot price of Brent crude oil, international market.
+  economic_meaning: Benchmark for seaborne crude; a root driver of fuel and petrochemical feedstock costs.
+  unit: USD per barrel
+  measurement_frequency: monthly
+  geographic_applicability: international
+  product_or_grade: Brent
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly (daily EIA series also exists)
+  transformation_method: None for the USD series. An INR conversion, if published, is a separate mapped
+    series using a named FX series.
+  historical_coverage: World Bank Pink Sheet monthly history is long-running; exact start stored at ingest.
+  is_proxy: false
+  aliases:
+  - brent
+  - brent_crude
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-002
+  name: Indian crude basket
+  family: ENE
+  definition: PPAC Indian Basket crude price, distinct from Brent.
+  economic_meaning: The official India-relevant crude cost benchmark. Do not treat ENE-001 as a substitute
+    without labelling it a proxy.
+  unit: USD per barrel
+  measurement_frequency: daily
+  geographic_applicability: India (import basket)
+  product_or_grade: Indian Basket (PPAC composition)
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: daily / monthly averages
+  transformation_method: None. Official publication date may be Unknown if the page does not expose it;
+    the pull date is then stored as publication_date and flagged.
+  historical_coverage: PPAC publishes a current-year monthly table; a stable machine-readable history
+    is not confirmed.
+  is_proxy: false
+  aliases:
+  - indian_crude_basket
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-003
+  name: Natural gas price
+  family: ENE
+  definition: Asia liquefied natural gas price (Japan), World Bank Pink Sheet. The PPAC domestic Indian
+    gas price is a second, distinct series under this variable.
+  economic_meaning: Imported LNG and contracted gas costs for industry and power. Not the same construct
+    as the notified domestic Indian gas price.
+  unit: USD per million BTU
+  measurement_frequency: monthly
+  geographic_applicability: Asia (Japan LNG) / India (PPAC series)
+  product_or_grade: LNG, Japan (primary); PPAC domestic price (alternate series)
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly (WB); notified period (PPAC)
+  transformation_method: None. Do not average the Japan LNG and PPAC domestic series.
+  historical_coverage: Pink Sheet LNG Japan is long-running.
+  is_proxy: false
+  aliases:
+  - natgas
+  - lng
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-004
+  name: Domestic coal price
+  family: ENE
+  definition: India non-coking coal, Office of the Economic Adviser WPI item index, not a Rs/tonne pithead
+    price.
+  economic_meaning: Domestic thermal-coal cost pressure as measured by the official wholesale price index
+    item.
+  unit: index (WPI, base labelled on the series)
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Non-coking coal
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: WPI item index as published. Base 2011-12 history, if joined, uses a documented
+    overlap ratio and is flagged spliced.
+  historical_coverage: WPI item from the available official bases.
+  is_proxy: false
+  aliases:
+  - coal
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-005
+  name: International coal price
+  family: ENE
+  definition: Australian thermal coal, World Bank Pink Sheet, not an India pithead price.
+  economic_meaning: International seaborne thermal-coal benchmark; a reference for import-parity coal
+    costs.
+  unit: USD per tonne
+  measurement_frequency: monthly
+  geographic_applicability: international (Australia)
+  product_or_grade: Coal, Australian
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None.
+  historical_coverage: Pink Sheet history, stored at ingest.
+  is_proxy: false
+  aliases:
+  - coal_international
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-006
+  name: Industrial electricity tariff
+  family: ENE
+  definition: No single all-India industrial tariff series is registered. The mapped official proxy is
+    the OEA WPI thermal-electricity item index. State SERC tariff orders are event/PDF series, not a national
+    monthly tariff.
+  economic_meaning: Power cost for industry. The WPI series is a price index, not a Rs/kWh industrial
+    tariff.
+  unit: index (WPI proxy)
+  measurement_frequency: monthly
+  geographic_applicability: India (index); state-level for actual tariffs
+  product_or_grade: Thermal electricity (WPI proxy)
+  data_availability: proxy_only
+  data_reliability: medium
+  update_frequency: monthly (index); annual/event (tariffs)
+  transformation_method: The WPI series is labelled a proxy and is not converted into a tariff.
+  historical_coverage: WPI thermal electricity item, where available.
+  is_proxy: true
+  aliases:
+  - power
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-007
+  name: Industrial power consumption
+  family: ENE
+  definition: CEA electricity consumption, all-India, with an industry split only if CEA publishes one.
+  economic_meaning: Physical offtake of electricity by industry, a quantity not a price.
+  unit: GWh or as published
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: None, once an official series is mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-008
+  name: Power supply reliability
+  family: ENE
+  definition: A named official reliability metric (for example SAIDI/SAIFI or a CEA outage series). No
+    clean national industrial series was identified.
+  economic_meaning: Whether industry can run continuously, distinct from the tariff.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable until a series is identified.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-009
+  name: Renewable share in electricity generation
+  family: ENE
+  definition: CEA generation from renewable sources divided by total generation, if both legs are official.
+  economic_meaning: The mix of electricity supply; a derived official ratio, not a third-party score.
+  unit: percent of generation
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: Derived only from official CEA legs, with both legs cited.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENE-010
+  name: Petroleum product prices
+  family: ENE
+  definition: 'Retail selling price of a named product at a named location, official PPAC/IOCL series
+    (canonical starting series: Delhi petrol and diesel RSP).'
+  economic_meaning: The fuel price paid in India, distinct from crude benchmarks.
+  unit: INR per litre
+  measurement_frequency: daily
+  geographic_applicability: India, Delhi (starting series)
+  product_or_grade: Petrol (MS) and diesel (HSD), IOCL Delhi RSP, as separate series
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: as notified / daily
+  transformation_method: None. Petrol and diesel are not averaged into one number.
+  historical_coverage: PPAC publishes current RSP; historical machine-readable coverage is not confirmed.
+  is_proxy: false
+  aliases:
+  - petroleum_products
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-001
+  name: Steel prices
+  family: COM
+  definition: India WPI hot-rolled coils/sheets/strips, Office of the Economic Adviser. Not a generic
+    'steel' price and not a Rs/tonne spot.
+  economic_meaning: Domestic flat-steel wholesale price pressure.
+  unit: index (WPI)
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Hot rolled steel coils/sheets/strips
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: WPI item as published; splice flagged if bases are joined.
+  historical_coverage: WPI item history from available official bases.
+  is_proxy: false
+  aliases:
+  - steel
+  - hrc_steel
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-002
+  name: Aluminium prices
+  family: COM
+  definition: World Bank Pink Sheet Aluminum (LME-linked international price). India WPI aluminium ingot,
+    if mapped, is a second series and is not mixed with the WB series without a documented link.
+  economic_meaning: International aluminium price, a cost driver for metal-using industry.
+  unit: USD per tonne
+  measurement_frequency: monthly
+  geographic_applicability: international
+  product_or_grade: Aluminum (World Bank / LME-linked)
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None for the USD series.
+  historical_coverage: Pink Sheet history, stored at ingest.
+  is_proxy: false
+  aliases:
+  - alu
+  - aluminium
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-003
+  name: Copper prices
+  family: COM
+  definition: World Bank Pink Sheet Copper. India WPI copper bar/rod, if mapped, is a second series.
+  economic_meaning: International copper price, also used as a proxy for global/China industrial demand
+    in other products — here it is the metal price itself.
+  unit: USD per tonne
+  measurement_frequency: monthly
+  geographic_applicability: international
+  product_or_grade: Copper (World Bank)
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None.
+  historical_coverage: Pink Sheet history, stored at ingest.
+  is_proxy: false
+  aliases:
+  - copper
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-004
+  name: Cotton prices
+  family: COM
+  definition: 'Two official series are allowed: India WPI raw cotton, and the World Bank Cotton A Index.
+    They are different markets and must not be silently mixed.'
+  economic_meaning: Raw-cotton cost for spinning and textile units.
+  unit: index (WPI) or USD (Cotton A), as labelled on the series
+  measurement_frequency: monthly
+  geographic_applicability: India (WPI) and international (Cotton A)
+  product_or_grade: Raw cotton (India WPI, primary); Cotton A Index (alternate)
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None. Do not convert the index into a Rs/candy price without a documented official
+    method.
+  historical_coverage: Both series have official monthly history.
+  is_proxy: false
+  aliases:
+  - cotton
+  - raw_cotton
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-005
+  name: Polyester staple fibre prices
+  family: COM
+  definition: India PSF list or wholesale price in Rs/kg. No official Rs/kg series was identified. The
+    WPI synthetic polyester yarn item is a labelled proxy only and is not PSF.
+  economic_meaning: Staple-fibre cost for spun polyester and blends, distinct from filament yarn.
+  unit: 'Unknown as official (proxy: WPI yarn index)'
+  measurement_frequency: unknown as official
+  geographic_applicability: India
+  product_or_grade: Polyester staple fibre
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: unknown as official
+  transformation_method: If the WPI yarn series is shown here, it is labelled a proxy and is not converted
+    to Rs/kg.
+  historical_coverage: No official PSF Rs/kg history identified.
+  is_proxy: true
+  aliases:
+  - psf
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-006
+  name: Polyester filament yarn prices
+  family: COM
+  definition: OEA WPI item 'synthetic polyster yarn' (official spelling). This is an index and does not
+    split POY, FDY or DTY, and is not a Rs/kg list price.
+  economic_meaning: Official wholesale-price-index measure of polyester filament yarn, a core input for
+    man-made-fibre weaving.
+  unit: index (WPI)
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Synthetic polyester yarn (WPI; POY/FDY/DTY not distinguished)
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: WPI item as published.
+  historical_coverage: WPI item history from available official bases.
+  is_proxy: false
+  aliases:
+  - polyester
+  - polyester_yarn
+  - poy_fdy
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-007
+  name: Viscose staple fibre prices
+  family: COM
+  definition: India VSF price. No official series was identified this turn; a WPI item code must be found
+    before mapping.
+  economic_meaning: Viscose fibre cost, a substitute/complement to polyester and cotton in some textiles.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: Viscose staple fibre
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable until a series is identified.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases:
+  - vsf
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-008
+  name: Industrial chemical input prices
+  family: COM
+  definition: Too broad for one construct. Until decomposed, a labelled WPI chemicals-item basket may
+    be used as a proxy, not as 'the' chemical price.
+  economic_meaning: Broad chemical-input cost pressure for manufacturing.
+  unit: index (WPI basket proxy)
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Basket of named WPI chemical items, if mapped
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: monthly
+  transformation_method: A basket, if used, must list its members and weights; no invented weights. Sprint
+    1 maps individual items (for example polypropylene) as member series only.
+  historical_coverage: Member item history where official WPI exists.
+  is_proxy: true
+  aliases:
+  - chemicals
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-009
+  name: Cement prices
+  family: COM
+  definition: India WPI ordinary Portland cement (OPC).
+  economic_meaning: Domestic cement wholesale price pressure, a construction cost driver.
+  unit: index (WPI)
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Ordinary Portland cement (OPC)
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: WPI item as published.
+  historical_coverage: WPI item history from available official bases.
+  is_proxy: false
+  aliases:
+  - cement
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: COM-010
+  name: Fertiliser prices
+  family: COM
+  definition: World prices of urea and DAP (World Bank Pink Sheet), as separate series. India MRP is administered
+    and is a different construct; it must not be mixed into these series.
+  economic_meaning: International fertiliser prices, relevant for import cost and subsidy gaps, not the
+    same as the farm-gate MRP.
+  unit: USD per tonne
+  measurement_frequency: monthly
+  geographic_applicability: international
+  product_or_grade: Urea and DAP, separate series
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None. Urea and DAP are not averaged unless a documented, labelled basket series
+    is added later.
+  historical_coverage: Pink Sheet history, stored at ingest.
+  is_proxy: false
+  aliases:
+  - fertiliser
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-001
+  name: Average industrial wages
+  family: LAB
+  definition: Average wages in industry, from a named official survey (ASI annual or PLFS earnings quarterly).
+    Not a monthly factory-gate series unless one is mapped.
+  economic_meaning: Labour-cost pressure in industry.
+  unit: INR, as published
+  measurement_frequency: annual or quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: annual or quarterly
+  transformation_method: None, once the survey is chosen and mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - wages
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-002
+  name: Minimum wages
+  family: LAB
+  definition: State-notified minimum wage floors, not one national monthly series.
+  economic_meaning: Statutory wage floor, event-driven and jurisdiction-specific.
+  unit: INR per day or month, as notified
+  measurement_frequency: event
+  geographic_applicability: India, state-level
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: event
+  transformation_method: Not applicable as a single national series.
+  historical_coverage: Unknown as a compiled official time series.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-003
+  name: Labour force participation rate
+  family: LAB
+  definition: MoSPI Periodic Labour Force Survey labour-force participation rate, with the official definition
+    (usual status or current weekly status) stated on the series.
+  economic_meaning: Share of the working-age population in the labour force.
+  unit: percent
+  measurement_frequency: quarterly
+  geographic_applicability: India (rural/urban if specified on the series)
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: quarterly / annual
+  transformation_method: None.
+  historical_coverage: PLFS from the start of the official series, once ingested.
+  is_proxy: false
+  aliases:
+  - lfpr
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-004
+  name: Unemployment rate
+  family: LAB
+  definition: MoSPI PLFS unemployment rate, same definitional choices as LAB-003.
+  economic_meaning: Official unemployment rate, not a private-sector jobless claim count.
+  unit: percent
+  measurement_frequency: quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: quarterly / annual
+  transformation_method: None.
+  historical_coverage: PLFS history, once ingested.
+  is_proxy: false
+  aliases:
+  - unemployment
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-005
+  name: Manufacturing employment
+  family: LAB
+  definition: Employment in manufacturing from one named source (PLFS, ASI, or EPFO payroll). The sources
+    are not interchangeable.
+  economic_meaning: How many people work in manufacturing, as measured by the chosen official source.
+  unit: persons or as published
+  measurement_frequency: quarterly or annual
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: quarterly or annual
+  transformation_method: None, once the source is chosen.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-006
+  name: Industrial labour productivity
+  family: LAB
+  definition: A derived ratio of real GVA to employment, not a primary official series.
+  economic_meaning: Output per worker in industry, computed from official legs if both exist.
+  unit: derived ratio
+  measurement_frequency: annual or quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: medium
+  update_frequency: annual or quarterly
+  transformation_method: Computed only from named official NAS and employment series.
+  historical_coverage: Depends on the official legs.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-007
+  name: Skilled labour availability
+  family: LAB
+  definition: No reliable public time series was identified. RBI OBICUS records a 'shortage of skilled
+    labour' tick as a survey constraint, not a series.
+  economic_meaning: Whether industry can hire the skills it needs.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases:
+  - skilled_labour
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-008
+  name: Labour turnover
+  family: LAB
+  definition: Plant- or firm-level turnover. No national official series was identified.
+  economic_meaning: How quickly workers leave industrial employment.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-009
+  name: Employee compensation growth
+  family: LAB
+  definition: Growth in compensation of employees from MoSPI National Accounts, or ASI emoluments, as
+    named on the series.
+  economic_meaning: Growth of labour compensation, distinct from a wage-rate series.
+  unit: percent or INR, as published
+  measurement_frequency: quarterly or annual
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: quarterly or annual
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LAB-010
+  name: Contract labour share
+  family: LAB
+  definition: Share of contract labour in industrial employment. No regular official public series was
+    identified.
+  economic_meaning: How much industrial work is contracted rather than regular.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown as a regular official series.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-001
+  name: RBI repo rate
+  family: CAP
+  definition: Reserve Bank of India policy repo rate. Distinct from the weighted average lending rate
+    (CAP-002).
+  economic_meaning: The policy rate that anchors bank funding and lending-rate setting.
+  unit: percent per annum
+  measurement_frequency: event
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: event (recorded daily in the BIS series)
+  transformation_method: None.
+  historical_coverage: BIS and RBI history from the start of the official series.
+  is_proxy: false
+  aliases:
+  - repo
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-002
+  name: Weighted average lending rate
+  family: CAP
+  definition: RBI weighted average lending rate on rupee loans of scheduled commercial banks. Outstanding
+    and fresh loans are different series; the primary series is named on the mapping. Not the repo rate.
+  economic_meaning: The rate borrowers actually pay, on average, distinct from the policy rate.
+  unit: percent per annum
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: WALR, outstanding rupee loans (primary proposed); WALR on fresh loans as a second
+    series
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None.
+  historical_coverage: RBI monthly lending-rate releases; machine-readable ingest not confirmed in Sprint
+    1.
+  is_proxy: false
+  aliases:
+  - walr
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-003
+  name: MSME credit growth
+  family: CAP
+  definition: Year-on-year growth of Priority Sector 'Micro and Small Enterprises' plus 'Medium Enterprises'
+    from the RBI Sectoral Deployment of Bank Credit (SIBC return, about 95 percent of SCB non-food credit).
+    Not total bank credit (FIN-007) and not only 'micro and small' under Industry.
+  economic_meaning: How fast bank credit to MSMEs is growing, on the official priority-sector definition.
+  unit: percent y/y
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: Sum of the two official outstanding legs, then official or derived y/y; the method
+    is recorded on the series. Sprint 1 may not ingest this until a machine-readable table is confirmed.
+  historical_coverage: RBI Sectoral Deployment monthly releases.
+  is_proxy: false
+  aliases:
+  - msme_credit
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-004
+  name: Industrial credit growth
+  family: CAP
+  definition: Year-on-year growth of RBI Sectoral Deployment 'Credit to industry (Micro and Small, Medium
+    and Large)'. Distinct from CAP-003 and from FIN-007.
+  economic_meaning: How fast bank credit to industry is growing.
+  unit: percent y/y
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: As published in the official press/table. Sprint 1 may not ingest this until
+    a machine-readable table is confirmed.
+  historical_coverage: RBI Sectoral Deployment monthly releases.
+  is_proxy: false
+  aliases:
+  - industrial_credit
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-005
+  name: Corporate bond yield
+  family: CAP
+  definition: A named official benchmark (for example a FBIL AAA corporate bond yield of a stated tenor).
+  economic_meaning: Market cost of unsecured corporate debt, distinct from bank WALR.
+  unit: percent per annum
+  measurement_frequency: daily
+  geographic_applicability: India
+  product_or_grade: Tenor and rating to be stated on the series
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: daily / monthly
+  transformation_method: None, once the benchmark is named.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-006
+  name: Credit-deposit ratio
+  family: CAP
+  definition: RBI credit-deposit ratio of scheduled commercial banks, with the bank-set stated on the
+    series (all SCBs or a subset).
+  economic_meaning: How fully bank deposits are deployed as credit.
+  unit: percent
+  measurement_frequency: fortnightly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: weekly / fortnightly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - cd_ratio
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-007
+  name: Banking system liquidity
+  family: CAP
+  definition: RBI LAF net injection or surplus, as published, not a vague tight/loose label.
+  economic_meaning: Whether the banking system is in surplus or deficit liquidity at the Reserve Bank.
+  unit: INR crore, as published
+  measurement_frequency: daily
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: daily
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - liquidity
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-008
+  name: External commercial borrowing cost
+  family: CAP
+  definition: All-in cost of Indian external commercial borrowing. The RBI publishes ECB amounts, not
+    a single all-in cost index. A US-yield-plus-spread construct would be a labelled proxy only.
+  economic_meaning: The cost of foreign-currency borrowing for Indian firms.
+  unit: Unknown as official
+  measurement_frequency: unknown as official
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: unknown as official
+  transformation_method: No official all-in series identified.
+  historical_coverage: Unknown as official.
+  is_proxy: true
+  aliases:
+  - ecb_cost
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-009
+  name: Equity capital raised
+  family: CAP
+  definition: Equity capital raised in the primary market, from a named official compiler (SEBI or an
+    official exchange report), with issue types stated.
+  economic_meaning: How much equity finance companies are raising.
+  unit: INR crore
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: CAP-010
+  name: Corporate debt issuance
+  family: CAP
+  definition: Corporate bond or debenture issuance, from a named official compiler, with the market stated.
+  economic_meaning: How much debt companies are raising in the bond market.
+  unit: INR crore
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-001
+  name: Private final consumption expenditure
+  family: DEM
+  definition: MoSPI National Accounts private final consumption expenditure, real or nominal as labelled
+    on the series. Quarterly, not monthly.
+  economic_meaning: Household and NPISH consumption in the official national accounts.
+  unit: INR crore, or growth, as labelled
+  measurement_frequency: quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: quarterly
+  transformation_method: None. Real and nominal are separate series if both are mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - pfce
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-002
+  name: Gross fixed capital formation
+  family: DEM
+  definition: MoSPI National Accounts GFCF. Not the same as Union budget capex (DEM-010).
+  economic_meaning: Economy-wide investment in fixed assets.
+  unit: INR crore, or growth, as labelled
+  measurement_frequency: quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: quarterly
+  transformation_method: None.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - gfcf
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-003
+  name: Urban consumption growth
+  family: DEM
+  definition: No official monthly 'urban consumption' series is registered. Urban CPI or durables sales
+    are not this construct and may be shown only as labelled proxies.
+  economic_meaning: Growth of consumption in urban India, as a named official construct if one is later
+    mapped.
+  unit: Unknown as named
+  measurement_frequency: unknown as named
+  geographic_applicability: India, urban
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: unknown as named
+  transformation_method: Do not treat urban CPI as consumption growth.
+  historical_coverage: No direct official series identified.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-004
+  name: Rural consumption growth
+  family: DEM
+  definition: No official monthly 'rural consumption' series is registered. Proxies must be labelled.
+  economic_meaning: Growth of consumption in rural India, as a named official construct if one is later
+    mapped.
+  unit: Unknown as named
+  measurement_frequency: unknown as named
+  geographic_applicability: India, rural
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: unknown as named
+  transformation_method: Do not treat rural wages or tractor sales as this construct.
+  historical_coverage: No direct official series identified.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-005
+  name: Manufacturing order growth
+  family: DEM
+  definition: RBI OBICUS new-order-book growth, a quarterly survey of manufacturing companies, not a census
+    of all factories.
+  economic_meaning: Surveyed growth of new manufacturing orders.
+  unit: percent
+  measurement_frequency: quarterly
+  geographic_applicability: India (survey sample)
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: medium
+  update_frequency: quarterly
+  transformation_method: As published by RBI. Sprint 1 may not ingest this until a machine-readable table
+    is confirmed.
+  historical_coverage: OBICUS from 2008, subject to official Excel availability.
+  is_proxy: false
+  aliases:
+  - orders
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-006
+  name: Consumer durables sales
+  family: DEM
+  definition: Sales of consumer durables. MoSPI IIP consumer durables is production, not sales, and is
+    a labelled proxy only. Industry-association sales (for example SIAM) are not MoSPI official data.
+  economic_meaning: Selling-side demand for durables, not factory output.
+  unit: as published on the chosen series
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: monthly
+  transformation_method: If IIP durables is shown, it is labelled a production proxy.
+  historical_coverage: Depends on the mapped proxy.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-007
+  name: Passenger vehicle sales
+  family: DEM
+  definition: Passenger-vehicle unit sales. The usual compiler is SIAM, an industry association, not a
+    MoSPI official series, and must be labelled as such if mapped.
+  economic_meaning: Demand for passenger vehicles.
+  unit: units, or growth
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Passenger vehicles, as defined by the compiler
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: None, with the compiler labelled.
+  historical_coverage: Unknown until a series is mapped.
+  is_proxy: false
+  aliases:
+  - pv_sales
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-008
+  name: Two-wheeler sales
+  family: DEM
+  definition: Two-wheeler unit sales. Same compiler caveat as DEM-007 (typically SIAM, labelled non-official
+    government).
+  economic_meaning: Demand for two-wheelers, often watched as a rural/urban demand indicator — that use
+    is an interpretation, not the construct.
+  unit: units, or growth
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Two-wheelers, as defined by the compiler
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: None, with the compiler labelled.
+  historical_coverage: Unknown until a series is mapped.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-009
+  name: Retail credit growth
+  family: DEM
+  definition: RBI Sectoral Deployment 'personal loans' year-on-year growth, distinct from MSME and industry
+    credit.
+  economic_meaning: How fast bank credit to households (personal loans) is growing.
+  unit: percent y/y
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Personal loans, official RBI definition
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: As published. Sprint 1 may not ingest this until a machine-readable table is
+    confirmed.
+  historical_coverage: RBI Sectoral Deployment monthly releases.
+  is_proxy: false
+  aliases:
+  - retail_credit
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: DEM-010
+  name: Government capital expenditure
+  family: DEM
+  definition: Union Government capital expenditure from the Controller General of Accounts monthly accounts.
+    Not state capex, and not GOV-008 infrastructure-ministry spending.
+  economic_meaning: How much the Union government is spending on capital account.
+  unit: INR crore
+  measurement_frequency: monthly
+  geographic_applicability: India (Union government)
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once the CGA table is mapped. Year-to-date and monthly are separate presentations
+    and must be labelled.
+  historical_coverage: CGA monthly accounts; ingest not confirmed in Sprint 1.
+  is_proxy: false
+  aliases:
+  - gov_capex
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-001
+  name: Index of Industrial Production
+  family: IND
+  definition: MoSPI Index of Industrial Production, General, with the base year labelled on the series
+    (a 2011-12 to 2022-23 join, if used, is flagged spliced).
+  economic_meaning: Official monthly measure of industrial output volume.
+  unit: index, or y/y percent if a growth series is mapped
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: General IIP
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: Prefer the official index level. A y/y growth series may be mapped as an additional
+    series and must be labelled growth, not the index.
+  historical_coverage: MoSPI IIP from the available official bases.
+  is_proxy: false
+  aliases:
+  - iip
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-002
+  name: Manufacturing production index
+  family: IND
+  definition: MoSPI IIP Manufacturing component, distinct from IIP General (IND-001).
+  economic_meaning: Official monthly measure of manufacturing output, a subset of IIP.
+  unit: index, or y/y percent if a growth series is mapped
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: IIP Manufacturing
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: Same family as IND-001, manufacturing category only.
+  historical_coverage: Same publication as IND-001; not separately mapped in the first ingest pass unless
+    the API returns the category.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-003
+  name: Manufacturing capacity utilisation
+  family: IND
+  definition: RBI OBICUS manufacturing capacity utilisation. The seasonally adjusted series is a second
+    series. This is a survey, not plant-level utilisation.
+  economic_meaning: How fully surveyed manufacturers are using installed capacity.
+  unit: percent
+  measurement_frequency: quarterly
+  geographic_applicability: India (survey sample)
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: medium
+  update_frequency: quarterly
+  transformation_method: As published (CU and CU-SA as separate series). Sprint 1 may not ingest this
+    until a machine-readable table is confirmed.
+  historical_coverage: OBICUS from 2008, subject to official Excel availability.
+  is_proxy: false
+  aliases:
+  - capacity_utilisation
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-004
+  name: New industrial capacity commissioned
+  family: IND
+  definition: Newly commissioned industrial capacity. No clean official monthly series was identified.
+  economic_meaning: Additions to the installed industrial capital stock that have come on stream.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-005
+  name: Announced industrial investment
+  family: IND
+  definition: Announced, not commissioned, industrial investment. No reliable timely official series was
+    confirmed. Announcements are not capacity.
+  economic_meaning: Intentions or filings for new industrial investment.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown as a reliable official monthly series.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-006
+  name: Actual industrial capital expenditure
+  family: IND
+  definition: Realised industrial capex. The closest official stand-in is NAS GFCF (machinery and equipment)
+    or a corporate-sample survey, both labelled proxies.
+  economic_meaning: What industry actually spent on capacity, not what it announced.
+  unit: INR crore, as on the proxy series
+  measurement_frequency: quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: medium
+  update_frequency: quarterly
+  transformation_method: If NAS GFCF is used, it is labelled a proxy for this construct.
+  historical_coverage: Depends on the official proxy.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-007
+  name: Manufacturing PMI
+  family: IND
+  definition: A commercial manufacturing purchasing-managers' survey (HSBC / S&P Global India Manufacturing
+    PMI). It is not manufacturing output (IND-001 or IND-002) and is not an official government series.
+  economic_meaning: A survey indicator of manufacturing conditions.
+  unit: diffusion index, 50 = no change, as published by the compiler
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: Not ingested in Sprint 1 (commercial). If added later it remains labelled commercial.
+  historical_coverage: Not stored until a licensed official or delayed official reprint is mapped.
+  is_proxy: true
+  aliases:
+  - pmi
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-008
+  name: Industrial closures
+  family: IND
+  definition: Count or rate of industrial unit closures. No official timely national series was identified.
+  economic_meaning: Exit of industrial capacity or firms.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-009
+  name: Machinery imports
+  family: IND
+  definition: Merchandise imports of machinery, Ministry of Commerce / DGCI&S, with HS chapters stated
+    on the series (typically 84–85).
+  economic_meaning: Imported capital goods, a window on capacity addition and technology dependence.
+  unit: USD million, or INR, as published
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: HS chapters as stated on the series
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once the HS scope is documented.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: IND-010
+  name: Inventory-to-sales ratio
+  family: IND
+  definition: RBI OBICUS inventory-to-sales ratio (total, finished goods, and raw material are separate
+    series). A survey, not a census.
+  economic_meaning: How much inventory surveyed manufacturers hold relative to sales.
+  unit: percent
+  measurement_frequency: quarterly
+  geographic_applicability: India (survey sample)
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: medium
+  update_frequency: quarterly
+  transformation_method: As published. Sprint 1 may not ingest this until a machine-readable table is
+    confirmed.
+  historical_coverage: OBICUS history, subject to official Excel availability.
+  is_proxy: false
+  aliases:
+  - inventory_sales
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-001
+  name: Road freight cost
+  family: LOG
+  definition: All-India road freight or truck rate. No official national series was identified. Private
+    or association indices would be labelled proxies only.
+  economic_meaning: The cost of moving goods by road.
+  unit: Unknown as official
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable until an official series is identified.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases:
+  - road_freight
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-002
+  name: Rail freight cost
+  family: LOG
+  definition: Indian Railways freight rate notifications, by commodity class — a tariff schedule, not
+    a market price index.
+  economic_meaning: Official rail freight tariffs.
+  unit: as in the tariff (for example INR per tonne-km), by class
+  measurement_frequency: event
+  geographic_applicability: India
+  product_or_grade: Commodity class as stated
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: event
+  transformation_method: None. A schedule, not an index.
+  historical_coverage: Rate circulars; no automated ingest in Sprint 1.
+  is_proxy: false
+  aliases:
+  - rail_freight
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-003
+  name: Container freight index
+  family: LOG
+  definition: A named global container freight index is not India inland freight. A US BLS deep-sea freight
+    PPI, if mapped, is a labelled foreign proxy.
+  economic_meaning: International ocean container or deep-sea freight cost pressure, not domestic trucking.
+  unit: index, as published
+  measurement_frequency: monthly
+  geographic_applicability: international (not India inland)
+  product_or_grade: Named index or PPI on the series
+  data_availability: proxy_only
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: If FRED PCU483111483111 is mapped, it is labelled a US PPI proxy.
+  historical_coverage: Depends on the mapped proxy.
+  is_proxy: true
+  aliases:
+  - container_freight
+  - freight
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-004
+  name: Port cargo throughput
+  family: LOG
+  definition: All-India major-port cargo throughput in tonnes, Ministry of Ports or Indian Ports Association,
+    as published.
+  economic_meaning: Physical volume of cargo through official ports.
+  unit: tonnes
+  measurement_frequency: monthly
+  geographic_applicability: India, major ports as defined
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-005
+  name: Port container throughput
+  family: LOG
+  definition: Port container throughput in TEUs, distinct from total cargo tonnes (LOG-004).
+  economic_meaning: Containerised trade volume through official ports.
+  unit: TEU
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-006
+  name: Railway freight volume
+  family: LOG
+  definition: Indian Railways originating freight loading, tonnes.
+  economic_meaning: How much freight the railways actually moved.
+  unit: tonnes
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-007
+  name: Logistics cost as percentage of GDP
+  family: LOG
+  definition: Logistics cost as a share of GDP. Occasional studies exist; no regular official time series
+    was identified.
+  economic_meaning: The macroeconomic burden of logistics, if officially measured on a regular basis.
+  unit: percent of GDP
+  measurement_frequency: irregular
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: irregular
+  transformation_method: Not applicable as a regular series.
+  historical_coverage: No regular official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-008
+  name: Industrial water tariff
+  family: LOG
+  definition: Industrial water tariff. State or local; no national official series was identified.
+  economic_meaning: The price industry pays for water.
+  unit: Unknown as a national series
+  measurement_frequency: unknown
+  geographic_applicability: India, state or local
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable as a national series.
+  historical_coverage: Unknown.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-009
+  name: Industrial water availability
+  family: LOG
+  definition: Water available to industry. No industrial-specific official series was identified. Reservoir
+    storage (ENV-002) is a labelled proxy only.
+  economic_meaning: Physical availability of water for industrial use, distinct from the tariff.
+  unit: as on the proxy series, if used
+  measurement_frequency: weekly if using ENV-002
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: weekly if using ENV-002
+  transformation_method: If ENV-002 is shown, it is labelled a proxy and is not 'industrial water availability'.
+  historical_coverage: Depends on the proxy.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: LOG-010
+  name: Industrial infrastructure occupancy
+  family: LOG
+  definition: Occupancy of industrial parks or similar official infrastructure. No official series was
+    identified.
+  economic_meaning: How fully industrial infrastructure is used.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-001
+  name: USD/INR
+  family: TRA
+  definition: Rupees per US dollar. The Federal Reserve H.10 series EXINUS (via FRED) is a working official-source
+    ingest. The RBI reference rate is the preferred India official series and may be mapped as a second
+    or later primary series.
+  economic_meaning: The bilateral rupee-dollar exchange rate.
+  unit: INR per USD
+  measurement_frequency: monthly
+  geographic_applicability: India / United States (bilateral)
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: daily / monthly
+  transformation_method: None. Daily and monthly averages are separate series if both are mapped.
+  historical_coverage: FRED EXINUS has a long official history.
+  is_proxy: false
+  aliases:
+  - usdinr
+  - usd_inr
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-002
+  name: Real effective exchange rate
+  family: TRA
+  definition: RBI 40-currency real effective exchange rate, with the official base year stated. Not the
+    same as TRA-001.
+  economic_meaning: The rupee's inflation-adjusted value against a basket of currencies.
+  unit: index
+  measurement_frequency: monthly
+  geographic_applicability: India vs trading partners, official basket
+  product_or_grade: RBI 40-currency REER
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once mapped.
+  historical_coverage: RBI monthly REER; ingest not confirmed in Sprint 1.
+  is_proxy: false
+  aliases:
+  - reer
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-003
+  name: Merchandise exports
+  family: TRA
+  definition: India merchandise exports. The preferred official compiler is the Ministry of Commerce /
+    DGCI&S. A working alternate ingest is the OECD/FRED series XTEXVA01INM667S (goods exports, US dollars,
+    seasonally adjusted), labelled as such.
+  economic_meaning: The value of goods India sells abroad.
+  unit: USD, as published on the series
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Merchandise goods
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None. Prefer the MoC official series as canonical when that ingest is built;
+    until then the OECD/FRED series is the working official-source ingest.
+  historical_coverage: OECD/FRED history is long-running.
+  is_proxy: false
+  aliases:
+  - exports
+  - india_exports
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-004
+  name: Merchandise imports
+  family: TRA
+  definition: India merchandise imports, Ministry of Commerce / DGCI&S (preferred), same family as TRA-003.
+  economic_meaning: The value of goods India buys from abroad.
+  unit: USD, as published
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Merchandise goods
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - imports
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-005
+  name: Trade deficit
+  family: TRA
+  definition: Merchandise imports minus merchandise exports, from the same official vintage and the same
+    compiler. A derived official relationship, not a separately collected series.
+  economic_meaning: The goods-trade balance, deficit when imports exceed exports.
+  unit: USD, as on the parent series
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: Derived only from TRA-003 and TRA-004 at the same vintage. Not computed in Sprint
+    1 until both official legs are stored.
+  historical_coverage: Depends on the official legs.
+  is_proxy: false
+  aliases:
+  - trade_deficit
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-006
+  name: Import dependency by commodity
+  family: TRA
+  definition: A computed ratio of imports to apparent consumption for a named commodity, not a single
+    official series.
+  economic_meaning: How much of a commodity's use is imported.
+  unit: percent, derived
+  measurement_frequency: monthly or annual
+  geographic_applicability: India, by commodity
+  product_or_grade: Named commodity on each derived series
+  data_availability: proxy_only
+  data_reliability: medium
+  update_frequency: monthly or annual
+  transformation_method: Derived from official trade and production legs, when both exist.
+  historical_coverage: Depends on the official legs. Not a scalar national series in Sprint 1.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-007
+  name: Export dependency by industry
+  family: TRA
+  definition: Industry export share of output from the MoSPI Supply-Use Table. Annual, not monthly. This
+    is a matrix by industry, not a single all-India number, so Sprint 1 does not invent a scalar observation.
+  economic_meaning: How exposed an industry is to export demand, at the official SUT vintage.
+  unit: share of industry output
+  measurement_frequency: annual
+  geographic_applicability: India, by industry
+  product_or_grade: ''
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: annual (when a new SUT is released)
+  transformation_method: SUT export share as published. No single headline observation is stored in Sprint
+    1; industry shares belong with industry mappings in a later sprint.
+  historical_coverage: MoSPI SUT 2023-24 is the current official table.
+  is_proxy: false
+  aliases:
+  - export_dependency
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-008
+  name: Customs duty rates
+  family: TRA
+  definition: CBIC customs tariff schedule, by HS code. Event-based. The schedule lives here; rate-change
+    events are GOV-003.
+  economic_meaning: The statutory duty applied to a given import.
+  unit: percent ad valorem, or as notified
+  measurement_frequency: event
+  geographic_applicability: India
+  product_or_grade: HS code, as notified
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: event
+  transformation_method: None. A schedule, not a monthly index.
+  historical_coverage: CBIC notifications; no automated ingest in Sprint 1.
+  is_proxy: false
+  aliases:
+  - customs_duty
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-009
+  name: Trade restrictions and tariffs
+  family: TRA
+  definition: A qualitative or event log of trade restrictions (QCO, export bans, safeguard duties). Not
+    a numeric index unless a documented method is added later.
+  economic_meaning: Non-rate official interventions that change the terms of trade.
+  unit: event / qualitative
+  measurement_frequency: event
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: event
+  transformation_method: Event log only in later sprints.
+  historical_coverage: DGFT / CBIC notifications.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TRA-010
+  name: FDI inflows
+  family: TRA
+  definition: Foreign direct investment inflows, DPIIT or RBI, with equity, reinvested earnings and the
+    period convention stated on the series.
+  economic_meaning: Recorded foreign direct investment into India.
+  unit: USD million, or INR, as published
+  measurement_frequency: monthly or quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly or quarterly
+  transformation_method: None, once the compiler and definition are named.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - fdi
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-001
+  name: Industrial automation penetration
+  family: TEC
+  definition: Share or intensity of industrial automation. No reliable public series was identified.
+  economic_meaning: How widely automation is used in industry.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-002
+  name: Capital expenditure per unit of capacity
+  family: TEC
+  definition: Capex required per unit of installed capacity. A unit-level construct; no official national
+    series was identified.
+  economic_meaning: The capital intensity of adding capacity.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-003
+  name: Machinery energy efficiency
+  family: TEC
+  definition: Energy used per unit of machine output. No regular official industrial series was identified.
+  economic_meaning: How much energy machinery uses to produce a unit of output.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-004
+  name: Production yield
+  family: TEC
+  definition: Plant-level yield. No public official series was identified.
+  economic_meaning: Usable output as a share of input, at the plant.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: plant-level
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-005
+  name: Manufacturing defect rate
+  family: TEC
+  definition: Plant-level defect or rejection rate. No public official series was identified.
+  economic_meaning: Quality performance of manufacturing, at the plant.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: plant-level
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-006
+  name: R&D expenditure
+  family: TEC
+  definition: Research and development expenditure, official NAS, DST or ASI annual figures, not a monthly
+    monitor.
+  economic_meaning: Measured spending on research and development.
+  unit: INR crore
+  measurement_frequency: annual
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: annual
+  transformation_method: None, once the compiler is named.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-007
+  name: Technology import dependence
+  family: TEC
+  definition: Dependence on imported technology. A derived idea. Machinery imports (IND-009) may be shown
+    only as a labelled proxy.
+  economic_meaning: How much industrial technology is imported rather than produced domestically.
+  unit: as on the proxy series
+  measurement_frequency: monthly if using IND-009
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: proxy_only
+  data_reliability: low
+  update_frequency: monthly if using IND-009
+  transformation_method: If IND-009 is shown, it is labelled a proxy.
+  historical_coverage: Depends on the proxy.
+  is_proxy: true
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-008
+  name: Machinery replacement cycle
+  family: TEC
+  definition: Typical or observed machinery replacement period. No official series was identified.
+  economic_meaning: How often industry replaces machines.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-009
+  name: Digital adoption in manufacturing
+  family: TEC
+  definition: Digital adoption in manufacturing. Occasional surveys exist; no regular official series
+    was identified.
+  economic_meaning: How widely digital tools are used on the shop floor.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown as a regular official series.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: TEC-010
+  name: Output per machine-hour
+  family: TEC
+  definition: Plant-level output per machine-hour. No public official series was identified.
+  economic_meaning: Machine productivity at the plant.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: plant-level
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-001
+  name: GST collection
+  family: GOV
+  definition: Gross GST collections, all-India, from the official monthly press (PIB / Ministry of Finance).
+  economic_meaning: Indirect-tax collections under GST, a high-frequency fiscal and activity indicator.
+  unit: INR crore
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: Gross collections, as officially defined
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once the official press table is mapped. Sprint 1 does not invent a figure
+    from news reports.
+  historical_coverage: Monthly official press notes; ingest not confirmed in Sprint 1.
+  is_proxy: false
+  aliases:
+  - gst
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-002
+  name: GST rate changes
+  family: GOV
+  definition: Event log of GST Council or notification rate changes, not a monthly index.
+  economic_meaning: Statutory changes in GST rates.
+  unit: event
+  measurement_frequency: event
+  geographic_applicability: India
+  product_or_grade: Tax rate and item, as notified
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: event
+  transformation_method: Event log, later sprint.
+  historical_coverage: GST Council / CBIC notifications.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-003
+  name: Customs duty changes
+  family: GOV
+  definition: Event log of customs duty changes, distinct from the TRA-008 rate schedule.
+  economic_meaning: Official changes to the customs tariff.
+  unit: event
+  measurement_frequency: event
+  geographic_applicability: India
+  product_or_grade: HS code, as notified
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: event
+  transformation_method: Event log, later sprint.
+  historical_coverage: CBIC notifications.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-004
+  name: Industrial subsidy disbursement
+  family: GOV
+  definition: Disbursement of industrial subsidies, all-India. No timely official series was identified.
+  economic_meaning: Actual subsidy cash paid to industry, not budgeted amounts.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No timely official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-005
+  name: PLI incentive disbursement
+  family: GOV
+  definition: Production-Linked Incentive disbursements, as published by DPIIT or the concerned ministry.
+    Often irregular. Months are not interpolated.
+  economic_meaning: Incentives actually paid under PLI schemes.
+  unit: INR crore, as published
+  measurement_frequency: irregular
+  geographic_applicability: India
+  product_or_grade: Scheme, as named
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: irregular
+  transformation_method: None. Do not interpolate missing months.
+  historical_coverage: Occasional official releases; no ingest in Sprint 1.
+  is_proxy: false
+  aliases:
+  - pli
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-006
+  name: Environmental compliance cost
+  family: GOV
+  definition: The cost to industry of environmental compliance. No reliable public series was identified.
+  economic_meaning: What compliance with environmental rules costs firms.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-007
+  name: Industrial approvals timeline
+  family: GOV
+  definition: Time taken to obtain industrial approvals. No reliable public series was identified.
+  economic_meaning: How long official permissions take, a constraint on capacity addition.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-008
+  name: Government infrastructure spending
+  family: GOV
+  definition: Union expenditure of named infrastructure ministries (Roads, Railways, Power, Jal Shakti,
+    and any others listed on the series). Distinct from DEM-010 total Union capex.
+  economic_meaning: Public spending specifically on infrastructure, not all government capital expenditure.
+  unit: INR crore
+  measurement_frequency: monthly or annual
+  geographic_applicability: India (Union government)
+  product_or_grade: Named ministries on the series
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: monthly or annual
+  transformation_method: A documented ministry list; no undocumented residual.
+  historical_coverage: CGA ministry-wise accounts, if the cut can be documented. Not ingested in Sprint
+    1.
+  is_proxy: false
+  aliases:
+  - infra_spending
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-009
+  name: Fiscal deficit
+  family: GOV
+  definition: Union Government fiscal deficit, CGA monthly accounts, with year-to-date and the official
+    comparator labelled.
+  economic_meaning: The Union government's fiscal gap as officially reported.
+  unit: INR crore, or percent of GDP if officially published as such
+  measurement_frequency: monthly
+  geographic_applicability: India (Union government)
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None, once the CGA table is mapped. Do not annualise a year-to-date number silently.
+  historical_coverage: CGA monthly accounts; ingest not confirmed in Sprint 1.
+  is_proxy: false
+  aliases:
+  - fiscal_deficit
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: GOV-010
+  name: Government procurement orders
+  family: GOV
+  definition: Government procurement. GeM GMV, if used, is not the whole of government procurement and
+    must be labelled as such.
+  economic_meaning: Official demand through government buying.
+  unit: INR crore, as on the series
+  measurement_frequency: monthly if GeM
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: low
+  update_frequency: monthly if GeM
+  transformation_method: Coverage limits must stay on the series.
+  historical_coverage: Unknown until a series is mapped.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-001
+  name: CPI inflation
+  family: FIN
+  definition: MoSPI CPI Combined, all items, with the official base year labelled (base 2024=100 in the
+    2026 releases). Distinct from core (FIN-003). An OECD CPI year-on-year series sourced from MoSPI is
+    a working alternate ingest and is labelled as such.
+  economic_meaning: Official headline consumer-price inflation.
+  unit: index, or percent y/y as labelled on the series
+  measurement_frequency: monthly
+  geographic_applicability: India, all-India combined
+  product_or_grade: All items
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: None. Index and y/y are separate series if both are mapped.
+  historical_coverage: Official CPI history; the OECD y/y ingest covers the period returned by that API.
+  is_proxy: false
+  aliases:
+  - cpi
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-002
+  name: WPI inflation
+  family: FIN
+  definition: Office of the Economic Adviser headline wholesale price inflation, with the base year labelled.
+    Distinct from the commodity item indices used under COM and ENE.
+  economic_meaning: Official headline wholesale-price inflation.
+  unit: index, or percent y/y as labelled
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: All commodities, official headline
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: monthly
+  transformation_method: Prefer the official headline series. Item indices are not a substitute for the
+    headline.
+  historical_coverage: OEA / MoSPI WPI history; Sprint 1 stores the headline if the official API returns
+    it.
+  is_proxy: false
+  aliases:
+  - wpi
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-003
+  name: Core inflation
+  family: FIN
+  definition: CPI excluding food and fuel. MoSPI does not publish an official core rate. The canonical
+    official presentation is the RBI staff series in the RBI Bulletin memo, or an in-engine calculation
+    from MoSPI item indices with a documented method. It is never presented as a MoSPI official series.
+  economic_meaning: Underlying consumer-price inflation excluding food and fuel, as defined by the chosen
+    official or documented method.
+  unit: percent y/y
+  measurement_frequency: monthly
+  geographic_applicability: India
+  product_or_grade: CPI excluding food and fuel, RBI staff definition unless another method is documented
+  data_availability: available_verified
+  data_reliability: medium
+  update_frequency: monthly
+  transformation_method: No machine-readable Bulletin ingest in Sprint 1; no in-engine calculation is
+    performed until the method is coded and reviewed. No values are stored until then.
+  historical_coverage: RBI Bulletin memo series; not stored in Sprint 1 without a machine-readable source.
+  is_proxy: false
+  aliases:
+  - core_inflation
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-004
+  name: M3 money supply growth
+  family: FIN
+  definition: RBI money supply (M3) year-on-year growth, as defined in the RBI weekly statistical supplement.
+  economic_meaning: Growth of broad money.
+  unit: percent y/y
+  measurement_frequency: fortnightly
+  geographic_applicability: India
+  product_or_grade: M3, official RBI definition
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: weekly / fortnightly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - m3
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-005
+  name: Current account deficit
+  family: FIN
+  definition: RBI Balance of Payments current-account balance, in USD billion or percent of GDP as officially
+    published. Quarterly.
+  economic_meaning: The official current-account position.
+  unit: USD billion, or percent of GDP, as labelled
+  measurement_frequency: quarterly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: quarterly
+  transformation_method: None. Deficit is the official sign convention, labelled.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - cad
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-006
+  name: Banking system deposit growth
+  family: FIN
+  definition: Year-on-year growth of aggregate deposits of all scheduled commercial banks, RBI Section
+    42.
+  economic_meaning: How fast bank deposits are growing.
+  unit: percent y/y
+  measurement_frequency: fortnightly
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: fortnightly
+  transformation_method: None, once mapped.
+  historical_coverage: Unknown until ingest is confirmed.
+  is_proxy: false
+  aliases:
+  - deposit_growth
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-007
+  name: Banking system credit growth
+  family: FIN
+  definition: Year-on-year growth of RBI Section 42 non-food bank credit of all scheduled commercial banks.
+    Broader coverage than CAP-003 or CAP-004, which use the SIBC return of select banks.
+  economic_meaning: How fast bank credit, all scheduled commercial banks, is growing.
+  unit: percent y/y
+  measurement_frequency: fortnightly
+  geographic_applicability: India
+  product_or_grade: Non-food bank credit, all SCBs
+  data_availability: available_verified
+  data_reliability: high
+  update_frequency: fortnightly / monthly
+  transformation_method: As published. Sprint 1 may not ingest this until a machine-readable table is
+    confirmed.
+  historical_coverage: RBI Section 42 / Sectoral Deployment press.
+  is_proxy: false
+  aliases:
+  - bank_credit
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-008
+  name: Corporate interest coverage
+  family: FIN
+  definition: Aggregate corporate interest coverage. No official timely all-India series was identified.
+    A listed-firm sample would be a labelled proxy, not the construct.
+  economic_meaning: How comfortably firms can pay interest from earnings.
+  unit: Unknown as official
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable as an official aggregate.
+  historical_coverage: Unknown. No official timely series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-009
+  name: Corporate leverage
+  family: FIN
+  definition: Aggregate corporate leverage. No official timely all-India series was identified.
+  economic_meaning: How much debt firms carry relative to equity or assets.
+  unit: Unknown as official
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable as an official aggregate.
+  historical_coverage: Unknown. No official timely series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: FIN-010
+  name: Corporate payment delays
+  family: FIN
+  definition: Delays in corporate trade payments. No official series was identified. Reported trade-credit
+    behaviour is not a national statistic.
+  economic_meaning: Whether firms are paying later than contracted or legal terms.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases:
+  - payment_delays
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-001
+  name: Rainfall deviation
+  family: ENV
+  definition: IMD rainfall departure from normal, with geography (all-India or meteorological subdivision)
+    and the season window stated on the series. A stable machine-readable ingest is not confirmed.
+  economic_meaning: How far rainfall is from its official normal, a driver of agriculture and some rural
+    demand.
+  unit: percent departure from normal, or mm vs normal, as published
+  measurement_frequency: daily / seasonal
+  geographic_applicability: India, as specified on the series
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: daily / seasonal
+  transformation_method: None, once a machine-readable official series is mapped. Sprint 1 does not scrape
+    PDF maps into numbers.
+  historical_coverage: IMD and data.gov.in catalogues exist; automated ingest is unconfirmed.
+  is_proxy: false
+  aliases:
+  - monsoon
+  - rainfall
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-002
+  name: Reservoir storage
+  family: ENV
+  definition: Central Water Commission weekly reservoir storage, as percent of live capacity or as published,
+    all-India or basin as specified.
+  economic_meaning: Stored surface water, relevant for irrigation, hydropower and some industrial water.
+  unit: percent of live capacity, or BCM, as published
+  measurement_frequency: weekly
+  geographic_applicability: India, CWC monitored reservoirs
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: weekly
+  transformation_method: None, once mapped.
+  historical_coverage: CWC weekly bulletins; no ingest in Sprint 1.
+  is_proxy: false
+  aliases:
+  - reservoirs
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-003
+  name: Groundwater levels
+  family: ENV
+  definition: Central Ground Water Board groundwater levels. Typically infrequent; not a monthly monitor
+    unless the official release is monthly.
+  economic_meaning: The state of groundwater, a constraint in water-stressed industrial clusters.
+  unit: as published (metres below ground level, or official index)
+  measurement_frequency: seasonal / irregular
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: seasonal / irregular
+  transformation_method: None. Do not treat it as monthly.
+  historical_coverage: CGWB; sparse; no ingest in Sprint 1.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-004
+  name: Water stress index
+  family: ENV
+  definition: A composite water-stress index. Occasional studies exist; no regular official series was
+    identified.
+  economic_meaning: A composite view of water stress, if officially produced on a regular basis.
+  unit: Unknown as a regular official series
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable as a regular official series.
+  historical_coverage: No regular official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-005
+  name: Air pollution levels
+  family: ENV
+  definition: CPCB / CAQMS air quality, with the pollutant named (for example PM2.5) and the station or
+    city average stated.
+  economic_meaning: Measured outdoor air pollution, relevant for health and some environmental compliance.
+  unit: micrograms per cubic metre, or official AQI, as labelled
+  measurement_frequency: daily
+  geographic_applicability: India, station or city as specified
+  product_or_grade: Named pollutant
+  data_availability: available_unverified
+  data_reliability: medium
+  update_frequency: daily
+  transformation_method: None, once mapped. Do not invent a national composite.
+  historical_coverage: CPCB; no ingest in Sprint 1.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-006
+  name: Industrial pollution compliance
+  family: ENV
+  definition: Industrial pollution compliance. No clean national official time series was identified.
+  economic_meaning: Whether industrial units meet official pollution norms.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-007
+  name: Carbon emission intensity
+  family: ENV
+  definition: Carbon emission intensity. Official inventories are occasional, not monthly.
+  economic_meaning: Emissions per unit of output, if officially measured.
+  unit: Unknown as a monthly official series
+  measurement_frequency: irregular
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: irregular
+  transformation_method: Not applicable as a monthly series.
+  historical_coverage: No monthly official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-008
+  name: Extreme weather disruption days
+  family: ENV
+  definition: Days of industrial disruption from extreme weather. No official industrial-disruption series
+    was identified.
+  economic_meaning: Physical interruption of industry by weather.
+  unit: Unknown
+  measurement_frequency: unknown
+  geographic_applicability: India
+  product_or_grade: ''
+  data_availability: unknown
+  data_reliability: unvalidated
+  update_frequency: unknown
+  transformation_method: Not applicable.
+  historical_coverage: Unknown. No official series identified.
+  is_proxy: false
+  aliases: []
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-009
+  name: Agricultural production
+  family: ENV
+  definition: Ministry of Agriculture / DES agricultural production estimates, with the crop and season
+    named.
+  economic_meaning: Official crop production, a driver of food prices, rural incomes and some agro-industry.
+  unit: tonnes, or as published
+  measurement_frequency: seasonal
+  geographic_applicability: India
+  product_or_grade: Named crop, or official aggregate, as labelled
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: seasonal (advance and final estimates)
+  transformation_method: None, once mapped.
+  historical_coverage: Official estimates; no ingest in Sprint 1.
+  is_proxy: false
+  aliases:
+  - agri_production
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'
+- id: ENV-010
+  name: Crop yield
+  family: ENV
+  definition: Ministry of Agriculture / DES crop yield, distinct from production (ENV-009), with the crop
+    and season named.
+  economic_meaning: Official output per area, a productivity and monsoon-outcome measure.
+  unit: kg per hectare, or as published
+  measurement_frequency: seasonal
+  geographic_applicability: India
+  product_or_grade: Named crop
+  data_availability: available_unverified
+  data_reliability: high
+  update_frequency: seasonal
+  transformation_method: None, once mapped.
+  historical_coverage: Official estimates; no ingest in Sprint 1.
+  is_proxy: false
+  aliases:
+  - crop_yield
+  version: 1
+  effective_from: '2026-12-06'
+  retired_on: null
+  last_updated_at: '2026-12-06'

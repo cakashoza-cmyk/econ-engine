@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "GOV-008",
+"from_name": "Government infrastructure spending",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

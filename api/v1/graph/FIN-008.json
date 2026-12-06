@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "FIN-008",
+"from_name": "Corporate interest coverage",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

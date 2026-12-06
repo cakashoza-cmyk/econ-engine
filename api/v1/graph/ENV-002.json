@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENV-002",
+"from_name": "Reservoir storage",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

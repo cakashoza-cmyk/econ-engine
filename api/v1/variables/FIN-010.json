@@ -1,0 +1,109 @@
+{
+"example": false,
+"variable": {
+"variable_id": "FIN-010",
+"name": "Corporate payment delays",
+"family": "FIN",
+"definition": "Delays in corporate trade payments. No official series was identified. Reported trade-credit behaviour is not a national statistic.",
+"economic_meaning": "Whether firms are paying later than contracted or legal terms.",
+"unit": "Unknown",
+"measurement_frequency": "unknown",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "unknown",
+"data_reliability": "unvalidated",
+"update_frequency": "unknown",
+"transformation_method": "Not applicable.",
+"historical_coverage": "Unknown. No official series identified.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"payment_delays\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"payment_delays"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-IND010-FIN010",
+"source_variable_id": "IND-010",
+"dest_variable_id": "FIN-010",
+"source_name": "Inventory-to-sales ratio",
+"dest_name": "Corporate payment delays",
+"direction": "positive",
+"mechanism": "Inventory accumulation and a rising inventory-to-sales ratio can coincide with receivable pressure and slower customer payments. FIN-010 has no official series; the destination is unobserved in this register.",
+"strength": "low",
+"sensitivity_coefficient": null,
+"lag_label": "about one to two quarters",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"FIN-010 has no official series; this edge cannot be validated against an official destination until one exists."
+],
+"classification": "intermediate",
+"network": "liquidity_wc",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Working-capital chain in the PRD. Destination series is Unknown. No coefficient is estimated."
+}
+],
+"downstream": [
+{
+"edge_id": "E-FIN010-CAP003",
+"source_variable_id": "FIN-010",
+"dest_variable_id": "CAP-003",
+"source_name": "Corporate payment delays",
+"dest_name": "MSME credit growth",
+"direction": "conditional",
+"mechanism": "Payment delays can raise working-capital borrowing need among MSMEs and show up in MSME credit, or they can lead to tighter lending if risk rises. The sign is therefore conditional.",
+"strength": "low",
+"sensitivity_coefficient": null,
+"lag_label": "about one to two quarters",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"Sign is conditional; origin series is Unknown."
+],
+"classification": "intermediate",
+"network": "liquidity_wc",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Working-capital borrowing channel in the PRD. Origin series is Unknown."
+},
+{
+"edge_id": "E-FIN010-FIN008",
+"source_variable_id": "FIN-010",
+"dest_variable_id": "FIN-008",
+"source_name": "Corporate payment delays",
+"dest_name": "Corporate interest coverage",
+"direction": "negative",
+"mechanism": "Payment delays tighten cash and can weaken interest coverage. Both variables lack official timely aggregates in this register.",
+"strength": "low",
+"sensitivity_coefficient": null,
+"lag_label": "about one to two quarters",
+"time_lag_min_days": 30,
+"time_lag_max_days": 180,
+"conditions": [
+"Neither end has an official timely series; the edge is recorded for the network and remains unvalidated."
+],
+"classification": "outcome",
+"network": "liquidity_wc",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Working-capital chain in the PRD. Both ends are Unknown as official series."
+}
+],
+"gaps": [
+"No reliable public official series has been identified for this variable.",
+"Current value is Unknown — not zero."
+]
+}

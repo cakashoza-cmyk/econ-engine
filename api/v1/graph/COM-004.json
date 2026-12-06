@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "COM-004",
+"from_name": "Cotton prices",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

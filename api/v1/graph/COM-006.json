@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "COM-006",
+"from_name": "Polyester filament yarn prices",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

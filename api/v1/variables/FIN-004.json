@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "FIN-004",
+"name": "M3 money supply growth",
+"family": "FIN",
+"definition": "RBI money supply (M3) year-on-year growth, as defined in the RBI weekly statistical supplement.",
+"economic_meaning": "Growth of broad money.",
+"unit": "percent y/y",
+"measurement_frequency": "fortnightly",
+"geographic_applicability": "India",
+"product_or_grade": "M3, official RBI definition",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "weekly / fortnightly",
+"transformation_method": "None, once mapped.",
+"historical_coverage": "Unknown until ingest is confirmed.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"m3\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"m3"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

@@ -1,0 +1,60 @@
+{
+"example": false,
+"variable": {
+"variable_id": "DEM-009",
+"name": "Retail credit growth",
+"family": "DEM",
+"definition": "RBI Sectoral Deployment 'personal loans' year-on-year growth, distinct from MSME and industry credit.",
+"economic_meaning": "How fast bank credit to households (personal loans) is growing.",
+"unit": "percent y/y",
+"measurement_frequency": "monthly",
+"geographic_applicability": "India",
+"product_or_grade": "Personal loans, official RBI definition",
+"data_availability": "available_verified",
+"data_reliability": "high",
+"update_frequency": "monthly",
+"transformation_method": "As published. Sprint 1 may not ingest this until a machine-readable table is confirmed.",
+"historical_coverage": "RBI Sectoral Deployment monthly releases.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"retail_credit\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"retail_credit"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [
+{
+"edge_id": "E-CAP002-DEM009",
+"source_variable_id": "CAP-002",
+"dest_variable_id": "DEM-009",
+"source_name": "Weighted average lending rate",
+"dest_name": "Retail credit growth",
+"direction": "negative",
+"mechanism": "Higher lending rates raise the cost of personal loans and can slow retail credit growth.",
+"strength": "medium",
+"sensitivity_coefficient": null,
+"lag_label": "about one to three quarters",
+"time_lag_min_days": 90,
+"time_lag_max_days": 270,
+"conditions": [],
+"classification": "intermediate",
+"network": "monetary_credit",
+"evidence_class": "inference",
+"confidence": "low",
+"validation_status": "pending",
+"source_reference": "Standard household-credit channel."
+}
+],
+"downstream": [],
+"gaps": [
+"The official source is verified, but this build stored no live observation (the fetcher failed or the source is not machine-readable).",
+"Current value is Unknown — not zero."
+]
+}

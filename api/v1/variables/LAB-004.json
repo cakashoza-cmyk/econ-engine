@@ -1,0 +1,38 @@
+{
+"example": false,
+"variable": {
+"variable_id": "LAB-004",
+"name": "Unemployment rate",
+"family": "LAB",
+"definition": "MoSPI PLFS unemployment rate, same definitional choices as LAB-003.",
+"economic_meaning": "Official unemployment rate, not a private-sector jobless claim count.",
+"unit": "percent",
+"measurement_frequency": "quarterly",
+"geographic_applicability": "India",
+"product_or_grade": "",
+"data_availability": "available_unverified",
+"data_reliability": "high",
+"update_frequency": "quarterly / annual",
+"transformation_method": "None.",
+"historical_coverage": "PLFS history, once ingested.",
+"is_proxy": 0,
+"proxy_of_variable_id": null,
+"aliases": "[\"unemployment\"]",
+"version": 1,
+"effective_from": "2026-12-06",
+"retired_on": null,
+"last_updated_at": "2026-12-06 09:14"
+},
+"aliases": [
+"unemployment"
+],
+"series": [],
+"latest": null,
+"history": [],
+"upstream": [],
+"downstream": [],
+"gaps": [
+"A candidate official series is named, but a Sprint 1 ingest has not been confirmed.",
+"Current value is Unknown — not zero."
+]
+}

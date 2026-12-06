@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "LOG-009",
+"from_name": "Industrial water availability",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "IND-008",
+"from_name": "Industrial closures",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

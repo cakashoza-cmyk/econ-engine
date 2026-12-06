@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENE-009",
+"from_name": "Renewable share in electricity generation",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

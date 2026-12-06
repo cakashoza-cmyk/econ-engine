@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "ENV-006",
+"from_name": "Industrial pollution compliance",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}

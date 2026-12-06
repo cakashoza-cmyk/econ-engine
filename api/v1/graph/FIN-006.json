@@ -1,0 +1,9 @@
+{
+"example": false,
+"from_variable": "FIN-006",
+"from_name": "Banking system deposit growth",
+"paths": [],
+"combined_impact": null,
+"feedback_loops": [],
+"skipped_edges": []
+}
