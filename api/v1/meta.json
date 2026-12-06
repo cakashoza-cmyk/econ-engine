@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-06 09:14",
+  "generated_ist": "2026-12-06 09:19",
   "schema_version": "1.0",
   "method_version": 1,
   "counts": {
@@ -17,141 +17,141 @@
   },
   "ingest_stats": {
     "WB-PINK-BRENT": {
-      "inserted": 803,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 803,
       "points": 803
     },
     "WB-PINK-LNG-JAPAN": {
-      "inserted": 599,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 599,
       "points": 599
     },
     "WB-PINK-COAL-AUS": {
-      "inserted": 683,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 683,
       "points": 683
     },
     "WB-PINK-ALUMINUM": {
-      "inserted": 803,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 803,
       "points": 803
     },
     "WB-PINK-COPPER": {
-      "inserted": 803,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 803,
       "points": 803
     },
     "WB-PINK-COTTON-A": {
-      "inserted": 803,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 803,
       "points": 803
     },
     "WB-PINK-UREA": {
-      "inserted": 803,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 803,
       "points": 803
     },
     "WB-PINK-DAP": {
-      "inserted": 719,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 719,
       "points": 719
     },
     "FRED-DCOILBRENTEU": {
-      "inserted": 9142,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 9142,
       "points": 9142
     },
     "FRED-EXINUS": {
-      "inserted": 647,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 647,
       "points": 647
     },
     "FRED-XTEXVA01INM667S": {
-      "inserted": 441,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 441,
       "points": 441
     },
     "FRED-PCU483111483111": {
-      "inserted": 461,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 461,
       "points": 461
     },
     "BIS-IN-REPO": {
-      "inserted": 4030,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 1363,
+      "skipped": 5393,
       "points": 4030
     },
     "OECD-IND-CPI-YOY": {
-      "inserted": 166,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 166,
       "points": 166
     },
     "WPI-NONCOKING-COAL": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "WPI-THERMAL-POWER": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "WPI-HRC": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "WPI-RAW-COTTON": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "WPI-POLY-YARN": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "WPI-POLY-YARN-PROXY-PSF": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "WPI-PP": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "WPI-OPC": {
-      "inserted": 43,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 43,
       "points": 43
     },
     "MOSPI-IIP-GENERAL": {
-      "inserted": 166,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 0,
+      "skipped": 166,
       "points": 166
     }
   },
