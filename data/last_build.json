@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-08 17:54",
+  "generated_ist": "2026-12-09 19:13",
   "errors": {
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
   },

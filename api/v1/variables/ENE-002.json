@@ -21,7 +21,7 @@
 "version": 1,
 "effective_from": "2026-12-06",
 "retired_on": null,
-"last_updated_at": "2026-12-08 17:54"
+"last_updated_at": "2026-12-09 19:13"
 },
 "aliases": [
 "indian_crude_basket"
@@ -45,7 +45,7 @@
 "start_date": null,
 "end_date": null,
 "status": "active",
-"last_updated_at": "2026-12-08 17:54",
+"last_updated_at": "2026-12-09 19:13",
 "n": 0,
 "latest": null
 }
