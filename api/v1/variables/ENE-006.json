@@ -21,7 +21,7 @@
 "version": 1,
 "effective_from": "2026-12-06",
 "retired_on": null,
-"last_updated_at": "2026-12-09 19:13"
+"last_updated_at": "2026-12-10 21:30"
 },
 "aliases": [
 "power"
@@ -45,7 +45,7 @@
 "start_date": null,
 "end_date": null,
 "status": "active",
-"last_updated_at": "2026-12-09 19:13",
+"last_updated_at": "2026-12-10 21:30",
 "n": 43,
 "latest": {
 "observation_date": "2026-10-31",
