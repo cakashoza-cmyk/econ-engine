@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-11 22:42",
+  "generated_ist": "2026-12-12 21:37",
   "sources": [
     {
       "source_id": "BIS-CBPOL",
@@ -11,8 +11,8 @@
       "licence_or_terms": "BIS statistics terms",
       "machine_readable": 1,
       "notes": "India policy rate (RBI repo) is the D.IN series.",
-      "last_successful_pull": "2026-12-11 22:42",
-      "last_updated_at": "2026-12-11 22:42"
+      "last_successful_pull": "2026-12-12 21:37",
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "CEA",
@@ -25,7 +25,7 @@
       "machine_readable": 0,
       "notes": "Candidate source for ENE-007 and ENE-009.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "CGA",
@@ -38,7 +38,7 @@
       "machine_readable": 0,
       "notes": "Candidate source for DEM-010 and GOV-009.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "ECB-FRANKFURTER",
@@ -51,7 +51,7 @@
       "machine_readable": 1,
       "notes": "Optional daily USD/INR alternate to FRED EXINUS. Not the primary Sprint 1 series.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "FRED",
@@ -63,8 +63,8 @@
       "licence_or_terms": "FRED terms of use",
       "machine_readable": 1,
       "notes": "Individual series identifiers are on source_series_mapping.",
-      "last_successful_pull": "2026-12-11 22:42",
-      "last_updated_at": "2026-12-11 22:42"
+      "last_successful_pull": "2026-12-12 21:37",
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "IMD",
@@ -77,7 +77,7 @@
       "machine_readable": 0,
       "notes": "Official construct exists; a stable machine-readable ingest is not confirmed.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "MOSPI-CPI",
@@ -90,7 +90,7 @@
       "machine_readable": 0,
       "notes": "Canonical compiler for FIN-001. Direct MoSPI ingest is not in the first Sprint 1 adapter set; OECD y/y is the working ingest.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "MOSPI-IIP",
@@ -102,8 +102,8 @@
       "licence_or_terms": "Government of India open data, as published",
       "machine_readable": 1,
       "notes": "General and manufacturing categories, base year as labelled.",
-      "last_successful_pull": "2026-12-11 22:42",
-      "last_updated_at": "2026-12-11 22:42"
+      "last_successful_pull": "2026-12-12 21:37",
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "MOSPI-SUT",
@@ -116,7 +116,7 @@
       "machine_readable": 1,
       "notes": "TRA-007 is an industry-level annual matrix (SUT 2023-24). No scalar all-India observation is stored in Sprint 1.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "MOSPI-WPI",
@@ -128,8 +128,8 @@
       "licence_or_terms": "Government of India open data, as published",
       "machine_readable": 1,
       "notes": "Item keys are group|sub_group|item as returned by the official API.",
-      "last_successful_pull": "2026-12-11 22:42",
-      "last_updated_at": "2026-12-11 22:42"
+      "last_successful_pull": "2026-12-12 21:37",
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "NONE",
@@ -142,7 +142,7 @@
       "machine_readable": 0,
       "notes": "Placeholder source for variables whose availability is unknown.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "OECD-PRICES",
@@ -154,8 +154,8 @@
       "licence_or_terms": "OECD data terms",
       "machine_readable": 1,
       "notes": "An official-source republish of India CPI y/y. MoSPI remains the canonical compiler for FIN-001.",
-      "last_successful_pull": "2026-12-11 22:42",
-      "last_updated_at": "2026-12-11 22:42"
+      "last_successful_pull": "2026-12-12 21:37",
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "PPAC",
@@ -168,7 +168,7 @@
       "machine_readable": 0,
       "notes": "Official pages confirmed. The Indian Basket page is dynamically rendered; Sprint 1 attempts a fetch and records a gap if a table cannot be parsed. No values are invented.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "RBI-BULLETIN",
@@ -181,7 +181,7 @@
       "machine_readable": 0,
       "notes": "FIN-003 is an RBI staff calculation, not a MoSPI official series.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "RBI-OBICUS",
@@ -194,7 +194,7 @@
       "machine_readable": 0,
       "notes": "Official source for DEM-005, IND-003 and IND-010. No machine-readable ingest in Sprint 1.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "RBI-SIBC",
@@ -207,7 +207,7 @@
       "machine_readable": 0,
       "notes": "Official source for CAP-003, CAP-004, DEM-009 and the Section-42 context for FIN-007. No machine-readable ingest in Sprint 1.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "RBI-WALR",
@@ -220,7 +220,7 @@
       "machine_readable": 0,
       "notes": "Official source for CAP-002. Ingest not confirmed in Sprint 1.",
       "last_successful_pull": null,
-      "last_updated_at": "2026-12-11 22:42"
+      "last_updated_at": "2026-12-12 21:37"
     },
     {
       "source_id": "WB-PINK",
@@ -232,8 +232,8 @@
       "licence_or_terms": "World Bank open data, as published",
       "machine_readable": 1,
       "notes": "The live URL is resolved from the World Bank commodity-markets page when possible; the thedocs URL is the documented fallback.",
-      "last_successful_pull": "2026-12-11 22:42",
-      "last_updated_at": "2026-12-11 22:42"
+      "last_successful_pull": "2026-12-12 21:37",
+      "last_updated_at": "2026-12-12 21:37"
     }
   ]
 }
