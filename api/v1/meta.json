@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-13 20:34",
+  "generated_ist": "2026-12-14 21:54",
   "schema_version": "1.0",
   "method_version": 1,
   "counts": {
@@ -101,52 +101,52 @@
       "points": 166
     },
     "WPI-NONCOKING-COAL": {
-      "inserted": 0,
+      "inserted": 1,
       "revised": 0,
       "skipped": 43,
-      "points": 43
+      "points": 44
     },
     "WPI-THERMAL-POWER": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 43,
-      "points": 43
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 42,
+      "points": 44
     },
     "WPI-HRC": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 43,
-      "points": 43
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 42,
+      "points": 44
     },
     "WPI-RAW-COTTON": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 43,
-      "points": 43
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 42,
+      "points": 44
     },
     "WPI-POLY-YARN": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 43,
-      "points": 43
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 42,
+      "points": 44
     },
     "WPI-POLY-YARN-PROXY-PSF": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 43,
-      "points": 43
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 42,
+      "points": 44
     },
     "WPI-PP": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 43,
-      "points": 43
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 42,
+      "points": 44
     },
     "WPI-OPC": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 43,
-      "points": 43
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 42,
+      "points": 44
     },
     "MOSPI-IIP-GENERAL": {
       "inserted": 0,

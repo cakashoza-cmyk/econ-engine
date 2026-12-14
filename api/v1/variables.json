@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_ist": "2026-12-13 20:34",
+"generated_ist": "2026-12-14 21:54",
 "schema_version": "1.0",
 "method_version": 1,
 "counts": {
@@ -102,52 +102,52 @@
 "points": 166
 },
 "WPI-NONCOKING-COAL": {
-"inserted": 0,
+"inserted": 1,
 "revised": 0,
 "skipped": 43,
-"points": 43
+"points": 44
 },
 "WPI-THERMAL-POWER": {
-"inserted": 0,
-"revised": 0,
-"skipped": 43,
-"points": 43
+"inserted": 1,
+"revised": 1,
+"skipped": 42,
+"points": 44
 },
 "WPI-HRC": {
-"inserted": 0,
-"revised": 0,
-"skipped": 43,
-"points": 43
+"inserted": 1,
+"revised": 1,
+"skipped": 42,
+"points": 44
 },
 "WPI-RAW-COTTON": {
-"inserted": 0,
-"revised": 0,
-"skipped": 43,
-"points": 43
+"inserted": 1,
+"revised": 1,
+"skipped": 42,
+"points": 44
 },
 "WPI-POLY-YARN": {
-"inserted": 0,
-"revised": 0,
-"skipped": 43,
-"points": 43
+"inserted": 1,
+"revised": 1,
+"skipped": 42,
+"points": 44
 },
 "WPI-POLY-YARN-PROXY-PSF": {
-"inserted": 0,
-"revised": 0,
-"skipped": 43,
-"points": 43
+"inserted": 1,
+"revised": 1,
+"skipped": 42,
+"points": 44
 },
 "WPI-PP": {
-"inserted": 0,
-"revised": 0,
-"skipped": 43,
-"points": 43
+"inserted": 1,
+"revised": 1,
+"skipped": 42,
+"points": 44
 },
 "WPI-OPC": {
-"inserted": 0,
-"revised": 0,
-"skipped": 43,
-"points": 43
+"inserted": 1,
+"revised": 1,
+"skipped": 42,
+"points": 44
 },
 "MOSPI-IIP-GENERAL": {
 "inserted": 0,
@@ -376,11 +376,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 98.6,
+"value": 98.3,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
@@ -459,11 +459,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 95.2,
+"value": 95.6,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
@@ -486,11 +486,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 122.2,
+"value": 118.5,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
@@ -515,11 +515,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 122.2,
+"value": 118.5,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
@@ -563,11 +563,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 121.7,
+"value": 121.4,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
@@ -594,11 +594,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 98.1,
+"value": 98.3,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
@@ -918,11 +918,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 97.0,
+"value": 95.7,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
@@ -978,11 +978,11 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-10-31",
-"publication_date": "2026-12-06",
+"observation_date": "2026-11-30",
+"publication_date": "2026-12-14",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 93.9,
+"value": 95.0,
 "unit": "index",
 "quality_flag": "publication_date_unknown",
 "is_missing": 0
