@@ -1661,7 +1661,7 @@
 "revision_status": "first_release",
 "value": 126.3,
 "unit": "index",
-"quality_flag": "publication_date_unknown",
+"quality_flag": "publication_date_unknown,stale",
 "is_missing": 0
 }
 ]

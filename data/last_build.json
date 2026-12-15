@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-14 21:54",
+  "generated_ist": "2026-12-16 02:24",
   "errors": {
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
   },
@@ -71,10 +71,10 @@
       "points": 441
     },
     "FRED-PCU483111483111": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 461,
-      "points": 461
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 460,
+      "points": 462
     },
     "BIS-IN-REPO": {
       "inserted": 0,
@@ -89,51 +89,51 @@
       "points": 166
     },
     "WPI-NONCOKING-COAL": {
-      "inserted": 1,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 43,
+      "skipped": 44,
       "points": 44
     },
     "WPI-THERMAL-POWER": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 42,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 44,
       "points": 44
     },
     "WPI-HRC": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 42,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 44,
       "points": 44
     },
     "WPI-RAW-COTTON": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 42,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 44,
       "points": 44
     },
     "WPI-POLY-YARN": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 42,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 44,
       "points": 44
     },
     "WPI-POLY-YARN-PROXY-PSF": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 42,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 44,
       "points": 44
     },
     "WPI-PP": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 42,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 44,
       "points": 44
     },
     "WPI-OPC": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 42,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 44,
       "points": 44
     },
     "MOSPI-IIP-GENERAL": {
@@ -143,5 +143,5 @@
       "points": 166
     }
   },
-  "observations": 22796
+  "observations": 22798
 }

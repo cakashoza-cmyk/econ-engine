@@ -21,7 +21,7 @@
 "version": 1,
 "effective_from": "2026-12-06",
 "retired_on": null,
-"last_updated_at": "2026-12-14 21:54"
+"last_updated_at": "2026-12-16 02:24"
 },
 "aliases": [
 "iip"
@@ -45,7 +45,7 @@
 "start_date": null,
 "end_date": null,
 "status": "active",
-"last_updated_at": "2026-12-14 21:54",
+"last_updated_at": "2026-12-16 02:24",
 "n": 166,
 "latest": {
 "observation_date": "2026-10-31",
@@ -54,7 +54,7 @@
 "revision_status": "first_release",
 "value": 126.3,
 "unit": "index",
-"quality_flag": "publication_date_unknown",
+"quality_flag": "publication_date_unknown,stale",
 "is_missing": 0
 }
 }
@@ -66,7 +66,7 @@
 "revision_status": "first_release",
 "value": 126.3,
 "unit": "index",
-"quality_flag": "publication_date_unknown",
+"quality_flag": "publication_date_unknown,stale",
 "is_missing": 0
 },
 "history": [
@@ -1727,7 +1727,7 @@
 "revision_status": "first_release",
 "value": 126.3,
 "unit": "index",
-"quality_flag": "publication_date_unknown",
+"quality_flag": "publication_date_unknown,stale",
 "is_missing": 0
 }
 ],
