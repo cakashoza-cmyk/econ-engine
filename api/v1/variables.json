@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_ist": "2026-12-16 02:24",
+"generated_ist": "2026-12-16 18:24",
 "schema_version": "1.0",
 "method_version": 1,
 "counts": {
@@ -78,15 +78,15 @@
 "points": 647
 },
 "FRED-XTEXVA01INM667S": {
-"inserted": 0,
+"inserted": 1,
 "revised": 0,
 "skipped": 441,
-"points": 441
+"points": 442
 },
 "FRED-PCU483111483111": {
-"inserted": 1,
-"revised": 1,
-"skipped": 460,
+"inserted": 0,
+"revised": 0,
+"skipped": 462,
 "points": 462
 },
 "BIS-IN-REPO": {
@@ -2360,13 +2360,13 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-09-30",
-"publication_date": "2026-12-06",
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-16",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 44367690000.0,
+"value": 51538390000.0,
 "unit": "USD",
-"quality_flag": "publication_date_unknown,stale",
+"quality_flag": "publication_date_unknown,outlier,stale",
 "is_missing": 0
 },
 "primary_series_id": "FRED-XTEXVA01INM667S",

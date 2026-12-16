@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-16 02:24",
+  "generated_ist": "2026-12-16 18:24",
   "errors": {
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
   },
@@ -65,15 +65,15 @@
       "points": 647
     },
     "FRED-XTEXVA01INM667S": {
-      "inserted": 0,
+      "inserted": 1,
       "revised": 0,
       "skipped": 441,
-      "points": 441
+      "points": 442
     },
     "FRED-PCU483111483111": {
-      "inserted": 1,
-      "revised": 1,
-      "skipped": 460,
+      "inserted": 0,
+      "revised": 0,
+      "skipped": 462,
       "points": 462
     },
     "BIS-IN-REPO": {
@@ -143,5 +143,5 @@
       "points": 166
     }
   },
-  "observations": 22798
+  "observations": 22799
 }

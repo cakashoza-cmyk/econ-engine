@@ -21,7 +21,7 @@
 "version": 1,
 "effective_from": "2026-12-06",
 "retired_on": null,
-"last_updated_at": "2026-12-16 02:24"
+"last_updated_at": "2026-12-16 18:24"
 },
 "aliases": [
 "exports",
@@ -46,28 +46,28 @@
 "start_date": null,
 "end_date": null,
 "status": "active",
-"last_updated_at": "2026-12-16 02:24",
-"n": 441,
+"last_updated_at": "2026-12-16 18:24",
+"n": 442,
 "latest": {
-"observation_date": "2026-09-30",
-"publication_date": "2026-12-06",
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-16",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 44367690000.0,
+"value": 51538390000.0,
 "unit": "USD",
-"quality_flag": "publication_date_unknown,stale",
+"quality_flag": "publication_date_unknown,outlier,stale",
 "is_missing": 0
 }
 }
 ],
 "latest": {
-"observation_date": "2026-09-30",
-"publication_date": "2026-12-06",
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-16",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 44367690000.0,
+"value": 51538390000.0,
 "unit": "USD",
-"quality_flag": "publication_date_unknown,stale",
+"quality_flag": "publication_date_unknown,outlier,stale",
 "is_missing": 0
 },
 "history": [
@@ -4478,7 +4478,17 @@
 "revision_status": "first_release",
 "value": 44367690000.0,
 "unit": "USD",
-"quality_flag": "publication_date_unknown,stale",
+"quality_flag": "publication_date_unknown",
+"is_missing": 0
+},
+{
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-16",
+"revision_no": 1,
+"revision_status": "first_release",
+"value": 51538390000.0,
+"unit": "USD",
+"quality_flag": "publication_date_unknown,outlier,stale",
 "is_missing": 0
 }
 ],

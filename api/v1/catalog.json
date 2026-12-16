@@ -1,5 +1,5 @@
 {
-"generated_ist": "2026-12-16 02:24",
+"generated_ist": "2026-12-16 18:24",
 "counts": {
 "variables": 120,
 "available_verified": 28,
@@ -2211,13 +2211,13 @@
 ],
 "has_live_data": true,
 "latest": {
-"observation_date": "2026-09-30",
-"publication_date": "2026-12-06",
+"observation_date": "2026-10-31",
+"publication_date": "2026-12-16",
 "revision_no": 1,
 "revision_status": "first_release",
-"value": 44367690000.0,
+"value": 51538390000.0,
 "unit": "USD",
-"quality_flag": "publication_date_unknown,stale",
+"quality_flag": "publication_date_unknown,outlier,stale",
 "is_missing": 0
 },
 "primary_series_id": "FRED-XTEXVA01INM667S",
