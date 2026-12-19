@@ -1,6 +1,10 @@
 {
-  "generated_ist": "2026-12-18 12:48",
+  "generated_ist": "2026-12-19 12:31",
   "errors": {
+    "FRED-DCOILBRENTEU": "HTTPError: HTTP Error 403: Forbidden",
+    "FRED-EXINUS": "HTTPError: HTTP Error 403: Forbidden",
+    "FRED-XTEXVA01INM667S": "HTTPError: HTTP Error 403: Forbidden",
+    "FRED-PCU483111483111": "HTTPError: HTTP Error 403: Forbidden",
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
   },
   "stats": {
@@ -51,30 +55,6 @@
       "revised": 0,
       "skipped": 719,
       "points": 719
-    },
-    "FRED-DCOILBRENTEU": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 9152,
-      "points": 9152
-    },
-    "FRED-EXINUS": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 647,
-      "points": 647
-    },
-    "FRED-XTEXVA01INM667S": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 442,
-      "points": 442
-    },
-    "FRED-PCU483111483111": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 462,
-      "points": 462
     },
     "BIS-IN-REPO": {
       "inserted": 0,
