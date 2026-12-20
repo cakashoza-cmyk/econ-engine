@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-19 12:31",
+  "generated_ist": "2026-12-20 12:38",
   "errors": {
     "FRED-DCOILBRENTEU": "HTTPError: HTTP Error 403: Forbidden",
     "FRED-EXINUS": "HTTPError: HTTP Error 403: Forbidden",
