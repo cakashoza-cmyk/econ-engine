@@ -1,0 +1,2492 @@
+{
+"2013-12": {
+"value": 110.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "110.9",
+"growth_rate": "3.5"
+},
+"base": "2011-12"
+},
+"2013-11": {
+"value": 101.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "101.9",
+"growth_rate": "3.7"
+},
+"base": "2011-12"
+},
+"2013-10": {
+"value": 105.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "105.7",
+"growth_rate": "1.9"
+},
+"base": "2011-12"
+},
+"2013-09": {
+"value": 105.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "105.7",
+"growth_rate": "6.8"
+},
+"base": "2011-12"
+},
+"2013-08": {
+"value": 104.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "104.3",
+"growth_rate": "4.4"
+},
+"base": "2011-12"
+},
+"2013-07": {
+"value": 104.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "104.7",
+"growth_rate": "3.2"
+},
+"base": "2011-12"
+},
+"2013-06": {
+"value": 101.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "101.3",
+"growth_rate": "-1.0"
+},
+"base": "2011-12"
+},
+"2013-05": {
+"value": 106.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "106.0",
+"growth_rate": "1.0"
+},
+"base": "2011-12"
+},
+"2013-04": {
+"value": 102.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "102.6",
+"growth_rate": "3.3"
+},
+"base": "2011-12"
+},
+"2013-03": {
+"value": 115.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "115.2",
+"growth_rate": "15.2"
+},
+"base": "2011-12"
+},
+"2013-02": {
+"value": 101.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "101.4",
+"growth_rate": "1.4"
+},
+"base": "2011-12"
+},
+"2013-01": {
+"value": 107.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2013,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "107.2",
+"growth_rate": "7.2"
+},
+"base": "2011-12"
+},
+"2014-12": {
+"value": 115.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "115.3",
+"growth_rate": "4.0"
+},
+"base": "2011-12"
+},
+"2014-11": {
+"value": 109.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "109.4",
+"growth_rate": "7.4"
+},
+"base": "2011-12"
+},
+"2014-10": {
+"value": 106.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "106.0",
+"growth_rate": "0.3"
+},
+"base": "2011-12"
+},
+"2014-09": {
+"value": 110.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "110.2",
+"growth_rate": "4.3"
+},
+"base": "2011-12"
+},
+"2014-08": {
+"value": 108.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "108.0",
+"growth_rate": "3.5"
+},
+"base": "2011-12"
+},
+"2014-07": {
+"value": 110.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "110.4",
+"growth_rate": "5.4"
+},
+"base": "2011-12"
+},
+"2014-06": {
+"value": 109.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "109.7",
+"growth_rate": "8.3"
+},
+"base": "2011-12"
+},
+"2014-05": {
+"value": 111.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "111.0",
+"growth_rate": "4.7"
+},
+"base": "2011-12"
+},
+"2014-04": {
+"value": 106.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "106.6",
+"growth_rate": "3.9"
+},
+"base": "2011-12"
+},
+"2014-03": {
+"value": 118.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "118.5",
+"growth_rate": "2.9"
+},
+"base": "2011-12"
+},
+"2014-02": {
+"value": 106.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "106.7",
+"growth_rate": "5.2"
+},
+"base": "2011-12"
+},
+"2014-01": {
+"value": 112.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2014,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.3",
+"growth_rate": "4.8"
+},
+"base": "2011-12"
+},
+"2015-12": {
+"value": 118.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "118.9",
+"growth_rate": "3.1"
+},
+"base": "2011-12"
+},
+"2015-11": {
+"value": 110.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "110.3",
+"growth_rate": "0.8"
+},
+"base": "2011-12"
+},
+"2015-10": {
+"value": 115.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "115.5",
+"growth_rate": "9.0"
+},
+"base": "2011-12"
+},
+"2015-09": {
+"value": 112.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.6",
+"growth_rate": "2.2"
+},
+"base": "2011-12"
+},
+"2015-08": {
+"value": 112.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.0",
+"growth_rate": "3.7"
+},
+"base": "2011-12"
+},
+"2015-07": {
+"value": 111.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "111.8",
+"growth_rate": "1.3"
+},
+"base": "2011-12"
+},
+"2015-06": {
+"value": 110.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "110.8",
+"growth_rate": "1.0"
+},
+"base": "2011-12"
+},
+"2015-05": {
+"value": 113.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "113.0",
+"growth_rate": "1.8"
+},
+"base": "2011-12"
+},
+"2015-04": {
+"value": 107.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "107.3",
+"growth_rate": "0.7"
+},
+"base": "2011-12"
+},
+"2015-03": {
+"value": 121.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "121.3",
+"growth_rate": "2.4"
+},
+"base": "2011-12"
+},
+"2015-02": {
+"value": 109.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "109.9",
+"growth_rate": "3.0"
+},
+"base": "2011-12"
+},
+"2015-01": {
+"value": 114.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2015,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "114.3",
+"growth_rate": "1.8"
+},
+"base": "2011-12"
+},
+"2016-12": {
+"value": 121.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "121.7",
+"growth_rate": "2.4"
+},
+"base": "2011-12"
+},
+"2016-11": {
+"value": 115.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "115.9",
+"growth_rate": "5.1"
+},
+"base": "2011-12"
+},
+"2016-10": {
+"value": 120.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "120.3",
+"growth_rate": "4.2"
+},
+"base": "2011-12"
+},
+"2016-09": {
+"value": 118.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "118.2",
+"growth_rate": "5.0"
+},
+"base": "2011-12"
+},
+"2016-08": {
+"value": 116.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "116.5",
+"growth_rate": "4.0"
+},
+"base": "2011-12"
+},
+"2016-07": {
+"value": 116.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "116.8",
+"growth_rate": "4.5"
+},
+"base": "2011-12"
+},
+"2016-06": {
+"value": 119.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "119.7",
+"growth_rate": "8.0"
+},
+"base": "2011-12"
+},
+"2016-05": {
+"value": 121.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "121.3",
+"growth_rate": "7.3"
+},
+"base": "2011-12"
+},
+"2016-04": {
+"value": 113.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "113.7",
+"growth_rate": "6.0"
+},
+"base": "2011-12"
+},
+"2016-03": {
+"value": 127.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "127.6",
+"growth_rate": "5.2"
+},
+"base": "2011-12"
+},
+"2016-02": {
+"value": 117.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "117.8",
+"growth_rate": "7.2"
+},
+"base": "2011-12"
+},
+"2016-01": {
+"value": 118.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2016,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "118.9",
+"growth_rate": "4.0"
+},
+"base": "2011-12"
+},
+"2017-12": {
+"value": 130.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "130.6",
+"growth_rate": "7.3"
+},
+"base": "2011-12"
+},
+"2017-11": {
+"value": 125.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "125.8",
+"growth_rate": "8.5"
+},
+"base": "2011-12"
+},
+"2017-10": {
+"value": 122.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "122.5",
+"growth_rate": "1.8"
+},
+"base": "2011-12"
+},
+"2017-09": {
+"value": 123.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "123.1",
+"growth_rate": "4.1"
+},
+"base": "2011-12"
+},
+"2017-08": {
+"value": 122.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "122.1",
+"growth_rate": "4.8"
+},
+"base": "2011-12"
+},
+"2017-07": {
+"value": 118.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "118.0",
+"growth_rate": "1.0"
+},
+"base": "2011-12"
+},
+"2017-06": {
+"value": 119.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "119.3",
+"growth_rate": "-0.3"
+},
+"base": "2011-12"
+},
+"2017-05": {
+"value": 124.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "124.8",
+"growth_rate": "2.9"
+},
+"base": "2011-12"
+},
+"2017-04": {
+"value": 117.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "117.3",
+"growth_rate": "3.2"
+},
+"base": "2011-12"
+},
+"2017-03": {
+"value": 133.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "133.2",
+"growth_rate": "4.4"
+},
+"base": "2011-12"
+},
+"2017-02": {
+"value": 119.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "119.2",
+"growth_rate": "1.2"
+},
+"base": "2011-12"
+},
+"2017-01": {
+"value": 123.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2017,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "123.1",
+"growth_rate": "3.5"
+},
+"base": "2011-12"
+},
+"2018-12": {
+"value": 133.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "133.9",
+"growth_rate": "2.5"
+},
+"base": "2011-12"
+},
+"2018-11": {
+"value": 126.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "126.1",
+"growth_rate": "0.2"
+},
+"base": "2011-12"
+},
+"2018-10": {
+"value": 132.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "132.8",
+"growth_rate": "8.4"
+},
+"base": "2011-12"
+},
+"2018-09": {
+"value": 128.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "128.8",
+"growth_rate": "4.6"
+},
+"base": "2011-12"
+},
+"2018-08": {
+"value": 128.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "128.0",
+"growth_rate": "4.8"
+},
+"base": "2011-12"
+},
+"2018-07": {
+"value": 125.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "125.7",
+"growth_rate": "6.5"
+},
+"base": "2011-12"
+},
+"2018-06": {
+"value": 127.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "127.7",
+"growth_rate": "7.0"
+},
+"base": "2011-12"
+},
+"2018-05": {
+"value": 129.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "129.6",
+"growth_rate": "3.8"
+},
+"base": "2011-12"
+},
+"2018-04": {
+"value": 122.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "122.6",
+"growth_rate": "4.5"
+},
+"base": "2011-12"
+},
+"2018-03": {
+"value": 140.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "140.3",
+"growth_rate": "5.3"
+},
+"base": "2011-12"
+},
+"2018-02": {
+"value": 127.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "127.4",
+"growth_rate": "6.9"
+},
+"base": "2011-12"
+},
+"2018-01": {
+"value": 132.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2018,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "132.3",
+"growth_rate": "7.5"
+},
+"base": "2011-12"
+},
+"2019-12": {
+"value": 134.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "134.5",
+"growth_rate": "0.4"
+},
+"base": "2011-12"
+},
+"2019-11": {
+"value": 128.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "128.8",
+"growth_rate": "2.1"
+},
+"base": "2011-12"
+},
+"2019-10": {
+"value": 124.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "124.0",
+"growth_rate": "-6.6"
+},
+"base": "2011-12"
+},
+"2019-09": {
+"value": 122.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "122.9",
+"growth_rate": "-4.6"
+},
+"base": "2011-12"
+},
+"2019-08": {
+"value": 126.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "126.2",
+"growth_rate": "-1.4"
+},
+"base": "2011-12"
+},
+"2019-07": {
+"value": 131.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "131.8",
+"growth_rate": "4.9"
+},
+"base": "2011-12"
+},
+"2019-06": {
+"value": 129.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "129.3",
+"growth_rate": "1.3"
+},
+"base": "2011-12"
+},
+"2019-05": {
+"value": 135.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "135.4",
+"growth_rate": "4.5"
+},
+"base": "2011-12"
+},
+"2019-04": {
+"value": 126.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "126.5",
+"growth_rate": "3.2"
+},
+"base": "2011-12"
+},
+"2019-03": {
+"value": 144.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "144.1",
+"growth_rate": "2.7"
+},
+"base": "2011-12"
+},
+"2019-02": {
+"value": 127.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "127.6",
+"growth_rate": "0.2"
+},
+"base": "2011-12"
+},
+"2019-01": {
+"value": 134.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2019,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "134.4",
+"growth_rate": "1.6"
+},
+"base": "2011-12"
+},
+"2020-12": {
+"value": 137.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "137.4",
+"growth_rate": "2.2"
+},
+"base": "2011-12"
+},
+"2020-11": {
+"value": 126.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "126.7",
+"growth_rate": "-1.6"
+},
+"base": "2011-12"
+},
+"2020-10": {
+"value": 129.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "129.6",
+"growth_rate": "4.5"
+},
+"base": "2011-12"
+},
+"2020-09": {
+"value": 124.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "124.1",
+"growth_rate": "1.0"
+},
+"base": "2011-12"
+},
+"2020-08": {
+"value": 117.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "117.2",
+"growth_rate": "-7.1"
+},
+"base": "2011-12"
+},
+"2020-07": {
+"value": 117.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "117.9",
+"growth_rate": "-10.5"
+},
+"base": "2011-12"
+},
+"2020-06": {
+"value": 107.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "107.9",
+"growth_rate": "-16.6"
+},
+"base": "2011-12"
+},
+"2020-05": {
+"value": 90.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "90.2",
+"growth_rate": "-33.4"
+},
+"base": "2011-12"
+},
+"2020-04": {
+"value": 54.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "54.0",
+"growth_rate": "-57.3"
+},
+"base": "2011-12"
+},
+"2020-03": {
+"value": 117.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "117.2",
+"growth_rate": "-18.7"
+},
+"base": "2011-12"
+},
+"2020-02": {
+"value": 134.2,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "134.2",
+"growth_rate": "5.2"
+},
+"base": "2011-12"
+},
+"2020-01": {
+"value": 137.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2020,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "137.4",
+"growth_rate": "2.2"
+},
+"base": "2011-12"
+},
+"2021-12": {
+"value": 138.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "138.8",
+"growth_rate": "1.0"
+},
+"base": "2011-12"
+},
+"2021-11": {
+"value": 128.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "128.0",
+"growth_rate": "1.0"
+},
+"base": "2011-12"
+},
+"2021-10": {
+"value": 135.0,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "135.0",
+"growth_rate": "4.2"
+},
+"base": "2011-12"
+},
+"2021-09": {
+"value": 129.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "129.5",
+"growth_rate": "4.4"
+},
+"base": "2011-12"
+},
+"2021-08": {
+"value": 132.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "132.4",
+"growth_rate": "13.0"
+},
+"base": "2011-12"
+},
+"2021-07": {
+"value": 131.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "131.5",
+"growth_rate": "11.5"
+},
+"base": "2011-12"
+},
+"2021-06": {
+"value": 122.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "122.8",
+"growth_rate": "13.8"
+},
+"base": "2011-12"
+},
+"2021-05": {
+"value": 115.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "115.1",
+"growth_rate": "27.6"
+},
+"base": "2011-12"
+},
+"2021-04": {
+"value": 126.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "126.1",
+"growth_rate": null
+},
+"base": "2011-12"
+},
+"2021-03": {
+"value": 145.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "145.6",
+"growth_rate": "24.2"
+},
+"base": "2011-12"
+},
+"2021-02": {
+"value": 129.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "129.9",
+"growth_rate": "-3.2"
+},
+"base": "2011-12"
+},
+"2021-01": {
+"value": 136.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2021,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "136.6",
+"growth_rate": "-0.6"
+},
+"base": "2011-12"
+},
+"2022-12": {
+"value": 145.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "145.9",
+"growth_rate": "5.1"
+},
+"base": "2011-12"
+},
+"2022-11": {
+"value": 137.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "137.7",
+"growth_rate": "7.6"
+},
+"base": "2011-12"
+},
+"2022-10": {
+"value": 129.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "129.5",
+"growth_rate": "-4.1"
+},
+"base": "2011-12"
+},
+"2022-09": {
+"value": 133.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "133.8",
+"growth_rate": "3.3"
+},
+"base": "2011-12"
+},
+"2022-08": {
+"value": 131.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "131.5",
+"growth_rate": "-0.7"
+},
+"base": "2011-12"
+},
+"2022-07": {
+"value": 134.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "134.4",
+"growth_rate": "2.2"
+},
+"base": "2011-12"
+},
+"2022-06": {
+"value": 138.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "138.3",
+"growth_rate": "12.6"
+},
+"base": "2011-12"
+},
+"2022-05": {
+"value": 137.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "137.8",
+"growth_rate": "19.7"
+},
+"base": "2011-12"
+},
+"2022-04": {
+"value": 134.5,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "134.5",
+"growth_rate": "6.7"
+},
+"base": "2011-12"
+},
+"2022-03": {
+"value": 148.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "148.8",
+"growth_rate": "2.2"
+},
+"base": "2011-12"
+},
+"2022-02": {
+"value": 131.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "131.4",
+"growth_rate": "1.2"
+},
+"base": "2011-12"
+},
+"2022-01": {
+"value": 139.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2022,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "139.3",
+"growth_rate": "2.0"
+},
+"base": "2011-12"
+},
+"2023-12": {
+"value": 152.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "152.3",
+"growth_rate": "4.4"
+},
+"base": "2011-12"
+},
+"2023-11": {
+"value": 141.1,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "141.1",
+"growth_rate": "2.5"
+},
+"base": "2011-12"
+},
+"2023-10": {
+"value": 144.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "144.9",
+"growth_rate": "11.9"
+},
+"base": "2011-12"
+},
+"2023-09": {
+"value": 142.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "142.3",
+"growth_rate": "6.4"
+},
+"base": "2011-12"
+},
+"2023-08": {
+"value": 145.8,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "145.8",
+"growth_rate": "10.9"
+},
+"base": "2011-12"
+},
+"2023-07": {
+"value": 142.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "142.7",
+"growth_rate": "6.2"
+},
+"base": "2011-12"
+},
+"2023-06": {
+"value": 143.9,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "143.9",
+"growth_rate": "4.0"
+},
+"base": "2011-12"
+},
+"2023-05": {
+"value": 145.6,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "145.6",
+"growth_rate": "5.7"
+},
+"base": "2011-12"
+},
+"2023-04": {
+"value": 140.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "140.7",
+"growth_rate": "4.6"
+},
+"base": "2011-12"
+},
+"2023-03": {
+"value": 151.7,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "151.7",
+"growth_rate": "1.9"
+},
+"base": "2011-12"
+},
+"2023-02": {
+"value": 139.3,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "139.3",
+"growth_rate": "6.0"
+},
+"base": "2011-12"
+},
+"2023-01": {
+"value": 147.4,
+"field": "index",
+"raw": {
+"base_year": "2011-12",
+"year": 2023,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "147.4",
+"growth_rate": "5.8"
+},
+"base": "2011-12"
+},
+"2024-03": {
+"value": 119.0,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "119.0",
+"growth_rate": "19.0"
+},
+"base": "2022-23"
+},
+"2024-02": {
+"value": 109.7,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "109.7",
+"growth_rate": "9.7"
+},
+"base": "2022-23"
+},
+"2024-01": {
+"value": 111.1,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "111.1",
+"growth_rate": "11.1"
+},
+"base": "2022-23"
+},
+"2024-12": {
+"value": 115.7,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "115.7",
+"growth_rate": "6.1"
+},
+"base": "2022-23"
+},
+"2024-11": {
+"value": 107.1,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "107.1",
+"growth_rate": "5.9"
+},
+"base": "2022-23"
+},
+"2024-10": {
+"value": 112.6,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.6",
+"growth_rate": "5.6"
+},
+"base": "2022-23"
+},
+"2024-09": {
+"value": 109.8,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "109.8",
+"growth_rate": "4.7"
+},
+"base": "2022-23"
+},
+"2024-08": {
+"value": 109.1,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "109.1",
+"growth_rate": "2.1"
+},
+"base": "2022-23"
+},
+"2024-07": {
+"value": 111.0,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "111.0",
+"growth_rate": "7.8"
+},
+"base": "2022-23"
+},
+"2024-06": {
+"value": 112.2,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.2",
+"growth_rate": "7.3"
+},
+"base": "2022-23"
+},
+"2024-05": {
+"value": 112.9,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.9",
+"growth_rate": "7.3"
+},
+"base": "2022-23"
+},
+"2024-04": {
+"value": 107.5,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2024,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "107.5",
+"growth_rate": "7.1"
+},
+"base": "2022-23"
+},
+"2025-12": {
+"value": 123.5,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "December",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "123.5",
+"growth_rate": "6.7"
+},
+"base": "2022-23"
+},
+"2025-11": {
+"value": 114.6,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "November",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "114.6",
+"growth_rate": "7.0"
+},
+"base": "2022-23"
+},
+"2025-10": {
+"value": 111.6,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "111.6",
+"growth_rate": "-0.9"
+},
+"base": "2022-23"
+},
+"2025-09": {
+"value": 116.5,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "116.5",
+"growth_rate": "6.1"
+},
+"base": "2022-23"
+},
+"2025-08": {
+"value": 114.2,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "114.2",
+"growth_rate": "4.7"
+},
+"base": "2022-23"
+},
+"2025-07": {
+"value": 117.0,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "117.0",
+"growth_rate": "5.4"
+},
+"base": "2022-23"
+},
+"2025-06": {
+"value": 114.7,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "114.7",
+"growth_rate": "2.2"
+},
+"base": "2022-23"
+},
+"2025-05": {
+"value": 116.7,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "116.7",
+"growth_rate": "3.4"
+},
+"base": "2022-23"
+},
+"2025-04": {
+"value": 112.7,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.7",
+"growth_rate": "4.8"
+},
+"base": "2022-23"
+},
+"2025-03": {
+"value": 125.9,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "125.9",
+"growth_rate": "5.8"
+},
+"base": "2022-23"
+},
+"2025-02": {
+"value": 112.9,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "112.9",
+"growth_rate": "2.9"
+},
+"base": "2022-23"
+},
+"2025-01": {
+"value": 118.1,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2025,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "118.1",
+"growth_rate": "6.3"
+},
+"base": "2022-23"
+},
+"2026-10": {
+"value": 126.3,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "October",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "126.3",
+"growth_rate": "13.2"
+},
+"base": "2022-23"
+},
+"2026-09": {
+"value": 123.8,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "September",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "123.8",
+"growth_rate": "6.3"
+},
+"base": "2022-23"
+},
+"2026-08": {
+"value": 123.1,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "August",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "123.1",
+"growth_rate": "7.8"
+},
+"base": "2022-23"
+},
+"2026-07": {
+"value": 125.6,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "July",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "125.6",
+"growth_rate": "7.4"
+},
+"base": "2022-23"
+},
+"2026-06": {
+"value": 124.8,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "June",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "124.8",
+"growth_rate": "8.8"
+},
+"base": "2022-23"
+},
+"2026-05": {
+"value": 122.5,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "May",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "122.5",
+"growth_rate": "5.0"
+},
+"base": "2022-23"
+},
+"2026-04": {
+"value": 118.2,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "April",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "118.2",
+"growth_rate": "4.9"
+},
+"base": "2022-23"
+},
+"2026-03": {
+"value": 129.7,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "March",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "129.7",
+"growth_rate": "3.0"
+},
+"base": "2022-23"
+},
+"2026-02": {
+"value": 117.9,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "February",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "117.9",
+"growth_rate": "4.4"
+},
+"base": "2022-23"
+},
+"2026-01": {
+"value": 123.0,
+"field": "index",
+"raw": {
+"base_year": "2022-23",
+"year": 2026,
+"month": "January",
+"type": "General",
+"category": "General",
+"sub_category": "",
+"index": "123.0",
+"growth_rate": "4.1"
+},
+"base": "2022-23"
+}
+}
