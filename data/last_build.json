@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-22 13:30",
+  "generated_ist": "2026-12-23 13:24",
   "errors": {
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
   },
@@ -60,8 +60,8 @@
     },
     "FRED-EXINUS": {
       "inserted": 0,
-      "revised": 1,
-      "skipped": 646,
+      "revised": 0,
+      "skipped": 647,
       "points": 647
     },
     "FRED-XTEXVA01INM667S": {
