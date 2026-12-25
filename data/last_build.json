@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-24 13:25",
+  "generated_ist": "2026-12-25 13:40",
   "errors": {
     "BIS-IN-REPO": "HTTPError: HTTP Error 503: Service Unavailable",
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
@@ -54,9 +54,9 @@
       "points": 719
     },
     "FRED-DCOILBRENTEU": {
-      "inserted": 5,
+      "inserted": 0,
       "revised": 0,
-      "skipped": 9152,
+      "skipped": 9157,
       "points": 9157
     },
     "FRED-EXINUS": {
