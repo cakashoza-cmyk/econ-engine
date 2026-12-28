@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-27 13:19",
+  "generated_ist": "2026-12-28 14:23",
   "errors": {
     "BIS-IN-REPO": "HTTPError: HTTP Error 503: Service Unavailable",
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
