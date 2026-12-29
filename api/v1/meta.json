@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-28 14:23",
+  "generated_ist": "2026-12-29 14:22",
   "schema_version": "1.0",
   "method_version": 1,
   "counts": {
@@ -144,10 +144,10 @@
       "points": 44
     },
     "MOSPI-IIP-GENERAL": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 166,
-      "points": 166
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 165,
+      "points": 167
     }
   },
   "vintage_rule": "observation_date and publication_date are stored separately; revisions are appended and never overwrite a prior row",

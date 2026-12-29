@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-12-28 14:23",
+  "generated_ist": "2026-12-29 14:22",
   "errors": {
     "BIS-IN-REPO": "HTTPError: HTTP Error 503: Service Unavailable",
     "PPAC-ICB": "ValueError: PPAC Indian Basket page did not yield a parseable official time series in this adapter"
@@ -132,11 +132,11 @@
       "points": 44
     },
     "MOSPI-IIP-GENERAL": {
-      "inserted": 0,
-      "revised": 0,
-      "skipped": 166,
-      "points": 166
+      "inserted": 1,
+      "revised": 1,
+      "skipped": 165,
+      "points": 167
     }
   },
-  "observations": 22810
+  "observations": 22812
 }
