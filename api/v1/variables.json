@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_ist": "2026-12-29 14:22",
+"generated_ist": "2026-12-30 14:12",
 "schema_version": "1.0",
 "method_version": 1,
 "counts": {
@@ -145,9 +145,9 @@
 "points": 44
 },
 "MOSPI-IIP-GENERAL": {
-"inserted": 1,
-"revised": 1,
-"skipped": 165,
+"inserted": 0,
+"revised": 0,
+"skipped": 167,
 "points": 167
 }
 },
